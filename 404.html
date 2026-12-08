@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pheeloa &amp; Brand OS Admin (admin.pheeloa.com) — Hardware Math, 1688/Email Factories &amp; Phone 5G Studio</title>
+  <link rel="stylesheet" href="/styles.css?v=15">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Clean SaaS Left Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="brand-block">
+        <div class="brand-mark">OS</div>
+        <div class="brand-copy">
+          <div class="brand-title">Brand &amp; Ad OS</div>
+          <div class="brand-sub">Stores &middot; Formats &middot; AI CRM</div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Close Menu">&times;</button>
+      </div>
+
+      <!-- Active Brand Switcher (Grouped by Umbrella Folder) -->
+      <div class="project-picker-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <label for="projectSelect" class="picker-label" style="margin:0;">Active Brand</label>
+          <button id="newBrandSidebarBtn" class="link-mini-btn" type="button">+ Start a Brand</button>
+        </div>
+        <select id="projectSelect" class="project-select" aria-label="Select active brand"></select>
+        <div id="projectQuickMeta" class="project-quick-meta"></div>
+      </div>
+
+      <nav class="nav-list" id="mainNav">
+        <div class="nav-group-label">Portfolio &amp; Owner CRM</div>
+        <button class="nav-item" data-view="portfolio">
+          <span class="nav-icon">&#128193;</span>
+          <span class="nav-text">Brands &amp; Folders</span>
+          <span class="nav-badge" id="navUmbrellasCount">1 Folder</span>
+        </button>
+        <button class="nav-item" data-view="personal-crm">
+          <span class="nav-icon">&#9787;</span>
+          <span class="nav-text">Revenue &amp; AI CRM</span>
+          <span class="nav-badge nav-badge-emerald" id="navGlobalCrmCount">$0</span>
+        </button>
+
+        <div class="nav-group-label" id="activeBrandNavHeading" style="margin-top:12px;">Brand Admin</div>
+        <button class="nav-item active" data-view="store-overview">
+          <span class="nav-icon">&#9673;</span>
+          <span class="nav-text">Brand Dashboard</span>
+          <span class="nav-badge" id="navCustomModsBadge" hidden>0</span>
+        </button>
+        <button class="nav-item" data-view="store-product">
+          <span class="nav-icon">&#9638;</span>
+          <span class="nav-text" id="navProductTabText">Website &amp; 3D QA</span>
+          <span class="nav-badge" id="navRenderQaBadge">31</span>
+        </button>
+        <button class="nav-item" data-view="ad-engine">
+          <span class="nav-icon">&#9654;</span>
+          <span class="nav-text">Ad Engine &amp; Formats</span>
+          <span class="nav-badge nav-badge-emerald" id="navAdsBadge">Ads</span>
+        </button>
+        <button class="nav-item" data-view="store-orders-crm">
+          <span class="nav-icon">&#9670;</span>
+          <span class="nav-text">Revenue, Data &amp; CRM</span>
+          <span class="nav-badge" id="navStoreCrmCount">$0</span>
+        </button>
+        <button class="nav-item" data-view="store-automations">
+          <span class="nav-icon">&#10003;</span>
+          <span class="nav-text">Brand Tasks</span>
+          <span class="nav-badge" id="navTasksCount">0</span>
+        </button>
+
+        <div class="nav-group-label" style="margin-top:12px;">System &amp; Brain</div>
+        <button class="nav-item" data-view="skills-library">
+          <span class="nav-icon">&#10022;</span>
+          <span class="nav-text">Foundational Docs &amp; Skills</span>
+          <span class="nav-badge nav-badge-emerald" id="navSkillsCount">53</span>
+        </button>
+        <button class="nav-item" data-view="storage-brain">
+          <span class="nav-icon">&#9729;</span>
+          <span class="nav-text">Storage &amp; Obsidian</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="storage-mini-row" id="sidebarStoragePills">
+          <span class="mini-pill active">Supabase DB</span>
+          <span class="mini-pill active">Obsidian &#10003;</span>
+          <span class="mini-pill active">30TB Drive</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Open Navigation">&#9776;</button>
+          <div id="topbarBreadcrumb" class="breadcrumb-bar"></div>
+        </div>
+
+        <div class="topbar-right">
+          <a id="topVisitSiteBtn" class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener" hidden>Live Website &nearr;</a>
+          <button id="topStartBrandBtn" class="btn btn-emerald btn-sm" type="button">+ Start a Brand</button>
+          <button id="refreshStateBtn" class="btn btn-secondary btn-sm" type="button" title="Sync Live Data">&#8635; Sync</button>
+        </div>
+      </header>
+
+      <main id="viewContainer" class="view-container" tabindex="-1">
+        <div class="loading-state">Loading Modular Brand Admin &amp; Personal AI CRM...</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Clean Modal Drawer -->
+  <div id="modalOverlay" class="modal-overlay" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle" class="modal-title">Details</h2>
+        <button id="modalCloseBtn" class="icon-btn" aria-label="Close Dialog">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+  <script type="module" src="/app.mjs?v=15"></script>
+</body>
+</html>
