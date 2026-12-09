@@ -1,90 +1,61 @@
 {
-  "brand": "Pheeloa",
-  "storeSlug": "floating-wall-pod",
-  "storeUrl": "https://pheeloa.com",
-  "adminUrl": "https://admin.pheeloa.com",
-  "batchId": "pheeloa-v5.2-launch-ads",
-  "createdAt": "2026-12-09T02:50:00Z",
-  "offer": {
-    "singleBarUsd": 89.0,
-    "twoBarBundleUsd": 149.52,
-    "photoBlockAddonUsd": 19.0,
-    "payloadRangeGrams": "45g-779g"
-  },
-  "hardwareLock": {
-    "dimensionsMm": "260x112x55",
-    "orientation": "straight-out perpendicular from wall",
-    "bottomLens": "100% smooth flush frosted white light lens, zero exterior magnet puck or hole",
-    "hiddenMagnets": "1-4x OD22x3mm N52 or 1x OD12x4mm N48 micro tucked completely inside item"
-  },
-  "provider": {
-    "engine": "google_flow_local_api",
-    "videoEndpoint": "http://127.0.0.1:4399/v1/flow/generate/video",
-    "model": "omni_1_2_flash",
-    "mode": "frames",
-    "resolution": "720p_upscaled_to_1080x1920_30fps",
-    "credits": "unavailable"
-  },
-  "packages": [
+  "version": "V5.3-RealRoom-UGC-Canonical",
+  "updatedAt": "2026-12-09T07:17:28.667Z",
+  "style": "Raw Handheld iPhone 14 / Google Pixel 8 1x Real-Room UGC (100% Outward 260x112x55mm Bar, Smooth Frosted Bottom Lens, Zero Shoe Swooshes)",
+  "videos": [
     {
-      "id": "AD-01",
-      "title": "Sneakerhead Wall-Magic Reveal",
-      "fileName": "AD01_Pheeloa_V52_SneakerWallMagic_9x16.mp4",
-      "posterFileName": "AD01_poster.jpg",
-      "mediaUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD01_Pheeloa_V52_SneakerWallMagic_9x16.mp4",
-      "posterUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD01_poster.jpg",
-      "durationSec": 13.5,
-      "aspectRatio": "9:16",
-      "textless": true,
-      "hook": "Nobody believes this wall shelf is real until they walk past it",
-      "utmUrl": "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad01_sneaker_wall_magic",
-      "sourceFlowJobs": ["flow_vid_38905eed862671b6", "flow_vid_2e29c373f4084b10"]
+      "id": "UGC-01",
+      "title": "Real-Room Bedroom Dresser Twin Float + RGB Remote & Hand-Under Proof",
+      "file": "UGC01_Pheeloa_BedroomDresser_ConceptClone_9x16.mp4",
+      "poster": "UGC01_poster.jpg",
+      "bytes": 8391076,
+      "hook": "Are my shoes actually floating off the wall? 🤯",
+      "midText": "Zero bulky C-stand on my dresser. Just a flush wall bar + wireless RGB remote.",
+      "caption": "Took the bulky C-stands off my dresser and mounted these flush floating bars straight onto the bedroom wall. Nothing underneath, zero fishing line—just pure mid-air light. Grab 1 bar ($89) or the 2-bar pair bundle ($149.52 w/ free shipping) at pheeloa.com #sneakerdisplay #floatingdisplay #sneakerroom #bedroomsetup #roomupgrade #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc01_bedroom_dresser_clone",
+      "paidAndOrganicSafe": true
     },
     {
-      "id": "AD-02",
-      "title": "Real 41-Piece Engineering Anti-Scam Proof",
-      "fileName": "AD02_Pheeloa_V52_41PieceEngineeringProof_9x16.mp4",
-      "posterFileName": "AD02_poster.jpg",
-      "mediaUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD02_Pheeloa_V52_41PieceEngineeringProof_9x16.mp4",
-      "posterUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD02_poster.jpg",
-      "durationSec": 16.0,
-      "aspectRatio": "9:16",
-      "textless": true,
-      "hook": "Everyone in the comments says it's fishing line—here's all 41 pieces inside.",
-      "utmUrl": "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad02_41piece_engineering_proof",
-      "sourceFlowJobs": ["flow_vid_38905eed862671b6", "flow_vid_890cc48700faf01f"],
-      "blenderRenders": ["exploded_hero_41_pieces.png", "exploded_internals_close.png"]
+      "id": "UGC-02",
+      "title": "Creator Desk Corner Finger-Tap 360° Spin + Top Air-Gap Swipe",
+      "file": "UGC02_Pheeloa_CreatorDesk_TapSpinAndAirGap_9x16.mp4",
+      "poster": "UGC02_poster.jpg",
+      "bytes": 9588096,
+      "hook": "Upgraded my desk wall to 3088—rate the setup 1–10",
+      "midText": "One light finger tap spins it 360° in empty air · Hand passes right through the gap",
+      "caption": "Everyone asks how it floats straight off the drywall without a stand: hidden disc magnets go inside the heel and the flush light bar auto-balances in 1 second. Works for sneakers, plushies & 4×6 family photos. Save 31% at pheeloa.com #desksetup #gamingsetup #sneakerhead #levitatingdisplay #techfinds #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=instagram&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc02_desk_tap_spin",
+      "paidAndOrganicSafe": true
     },
     {
-      "id": "AD-03",
-      "title": "+$19 Floating 4x6 Family Photo Gift",
-      "fileName": "AD03_Pheeloa_V52_FloatingFamilyPhotoGift_9x16.mp4",
-      "posterFileName": "AD03_poster.jpg",
-      "mediaUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD03_Pheeloa_V52_FloatingFamilyPhotoGift_9x16.mp4",
-      "posterUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD03_poster.jpg",
-      "durationSec": 12.0,
-      "aspectRatio": "9:16",
-      "textless": true,
-      "hook": "The wall gift that makes every guest stop mid-sentence",
-      "utmUrl": "https://pheeloa.com/?utm_source=instagram&utm_medium=reels&utm_campaign=pheeloa_v52_launch&utm_content=ad03_floating_family_photo_gift",
-      "sourceFlowJobs": ["flow_vid_93d9a42746de7b0e", "flow_vid_890cc48700faf01f"]
+      "id": "UGC-03",
+      "title": "TikTok \"No Fishing Line\" Top + Bottom Hand-Swipe Skeptic Killer",
+      "file": "UGC03_Pheeloa_TikTokNoStrings_HandSwipeProof_9x16.mp4",
+      "poster": "UGC03_poster.jpg",
+      "bytes": 10538978,
+      "hook": "Everyone in the comments says it's fishing line—watch my hand",
+      "midText": "Nothing above it. Nothing below it. Plus it floats 4×6 family photos too.",
+      "caption": "Replying to the comments saying there are wires—watch my hand pass clean through the gap above AND underneath. Zero strings, zero C-frame, floats 45g plushies & 4×6 photos up to 779g sneakers. Link in bio -> pheeloa.com #tiktokmademebuyit #floatingdisplay #sneakerwall #homedecor #giftideas #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc03_nostrings_handswipe",
+      "paidAndOrganicSafe": true
     },
     {
-      "id": "AD-04",
-      "title": "5G Phone Hybrid B-Roll Cut",
-      "fileName": "AD04_Pheeloa_V52_5GPhoneHybridBRoll_9x16.mp4",
-      "posterFileName": "AD04_poster.jpg",
-      "mediaUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD04_Pheeloa_V52_5GPhoneHybridBRoll_9x16.mp4",
-      "posterUrl": "/api/command-os/media?source=generatedAds&rel=moq-concepts%2Ffloating-wall-pod%2Fv5-launch-ads%2FAD04_poster.jpg",
-      "durationSec": 10.5,
-      "aspectRatio": "9:16",
-      "textless": true,
-      "hook": "Wait till you see the family photo version at the end",
-      "utmUrl": "https://pheeloa.com/?utm_source=tiktok&utm_medium=5g_phone_hybrid&utm_campaign=pheeloa_v52_launch&utm_content=ad04_5g_hybrid_broll",
-      "sourceFlowJobs": ["flow_vid_38905eed862671b6", "flow_vid_2e29c373f4084b10", "flow_vid_93d9a42746de7b0e"]
+      "id": "UGC-04",
+      "title": "4-Beat Real-Room Makeover Montage (Bedroom + Desk + Hallway Photo)",
+      "file": "UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4",
+      "poster": "UGC04_poster.jpg",
+      "bytes": 12580523,
+      "hook": "Stop putting your favorite kicks & family photos on flat shelves",
+      "midText": "60-second wall mount · 16M RGBIC remote + app · Floats 45g to 779g",
+      "caption": "From the bedroom sneaker wall to a floating 4×6 family photo in the hallway—one flush bar handles 45g to 779g just by dropping 1–4 included coin magnets inside your item. 31% off launch bundle at pheeloa.com #roommakeover #apartmenttherapy #sneakercollection #uniquehome #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=meta_tiktok&utm_medium=organic_and_paid&utm_campaign=pheeloa_v53_realroom&utm_content=ugc04_4beat_room_montage",
+      "paidAndOrganicSafe": true
     }
   ],
-  "scriptsDoc": "scripts-and-captions.md",
-  "qaScorecard": "qa/qa-scorecard.json",
-  "qaContactSheet": "qa/QA_Final_4Ads_ContactSheet.jpg"
+  "statics1x1": [
+    "STATIC01_PaidSafe_Hero_1x1.jpg",
+    "STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg",
+    "STATIC03_PaidSafe_XRayProof_1x1.jpg",
+    "STATIC04_PaidSafe_WhatsIncluded_1x1.jpg"
+  ]
 }

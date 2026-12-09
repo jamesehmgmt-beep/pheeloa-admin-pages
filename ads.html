@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pheeloa V5.2 — 9:16 Launch Ad Vault (5G Phone Download &amp; Copy Hub)</title>
-  <link rel="stylesheet" href="/pheeloa-admin.css?v=6">
+  <title>Pheeloa V5.3 — Real-Room UGC Ad Vault &amp; Pixel 8 / iPhone 14 5G Hub</title>
+  <link rel="stylesheet" href="/pheeloa-admin.css?v=7">
   <style>
     .ad-vault-grid {
       display: grid;
@@ -42,10 +42,6 @@
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 999px;
-      background: #f4f4f5;
-      color: #27272a;
-    }
-    .ad-meta-pill.clean {
       background: #dcfce7;
       color: #166534;
     }
@@ -69,6 +65,35 @@
       font-size: 12.5px;
       padding: 8px 10px;
     }
+    .phone-fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .phone-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 13px;
+      line-height: 1.52;
+    }
+    .status-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 6px;
+      background: #f59e0b;
+    }
+    .status-dot.ok { background: #16a34a; }
+    .pack-8-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
   </style>
 </head>
 <body>
@@ -77,13 +102,13 @@
       <div class="phl-brand">
         <div class="phl-mark">P</div>
         <div>
-          <div class="phl-title">Pheeloa V5.2 Launch Ad Vault <span class="phl-isolation-pill">9:16 &middot; 1080&times;1920 @ 30fps</span></div>
-          <div class="phl-sub">admin.pheeloa.com/ads.html &middot; Ready for 5G SIM Posting Phones ($0 Posted / $0 Spent)</div>
+          <div class="phl-title">Pheeloa V5.3 Real-Room UGC &amp; 5G Phone Hub <span class="phl-isolation-pill">Pixel 8 USB + iPhone 14 5G</span></div>
+          <div class="phl-sub">admin.pheeloa.com/ads.html &middot; Unrooted Zero-Shadowban Phone Fleet ($0 Posted / $0 Spent)</div>
         </div>
       </div>
       <div class="phl-actions">
         <a class="phl-btn" href="/?tab=phones">&larr; Back to Pheeloa Admin</a>
-        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">&#128297; 47-Piece 3D Teardown &nearr;</a>
+        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">&#128297; 41-Piece 3D Teardown &nearr;</a>
         <a class="phl-btn phl-btn-primary" href="https://pheeloa.com" target="_blank" rel="noopener">pheeloa.com &nearr;</a>
       </div>
     </div>
@@ -91,24 +116,59 @@
 
   <main class="phl-main">
     <div class="phl-card">
-      <div class="phl-kpi-label">4 Vertical 9:16 Launch Packages &middot; Clean Textless Master MP4s + Stereo Room Audio</div>
-      <h1 style="margin:4px 0 8px;font-size:21px;">Tap to Preview, Save MP4 to Your 5G Phone &amp; Copy Native Hook + Caption</h1>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <div class="phl-kpi-label">Unrooted Stock Phone Fleet Control &middot; Preserves Google Play Integrity &amp; Apple App Attest (Zero 0-View Shadowbans)</div>
+          <h2 style="margin:4px 0;font-size:19px;">Google Pixel 8 (USB ADB + Scrcpy) &amp; iPhone 14 (1-Tap 5G Safari Save-to-Photos)</h2>
+        </div>
+        <button type="button" id="refreshPhonesBtn" class="phl-btn phl-btn-primary">&#128268; Check Connected USB Phones</button>
+      </div>
+      <div class="phone-fleet-grid">
+        <div class="phone-box">
+          <strong><span id="pixelDot" class="status-dot"></span>Phone 1: Google Pixel 8 (Stock Unrooted USB Control)</strong>
+          <div id="pixelStatusLine" style="margin-top:5px;color:#334155;">Checking PC USB ADB bridge...</div>
+          <ol style="margin:8px 0 0;padding-left:18px;color:#475569;font-size:12.5px;">
+            <li>Keep Pixel 8 <strong>100% unrooted</strong> (rooting fails Play Integrity and triggers TikTok/IG 0-view blocks).</li>
+            <li>On Pixel 8: <strong>Settings &rarr; About phone &rarr; tap Build number 7&times;</strong>, then <strong>Settings &rarr; System &rarr; Developer options &rarr; turn ON USB debugging</strong>.</li>
+            <li>Turn <strong>Wi-Fi OFF</strong> on Pixel 8 (keep <strong>5G SIM</strong> active), plug USB-C into this PC, and tap <strong>Allow</strong> on screen.</li>
+          </ol>
+        </div>
+        <div class="phone-box">
+          <strong><span class="status-dot ok"></span>Phone 2: iPhone 14 (Stock Unrooted 5G Safari Flow)</strong>
+          <div style="margin-top:5px;color:#334155;">Ready right now over 5G Cellular (Wi-Fi OFF):</div>
+          <ol style="margin:8px 0 0;padding-left:18px;color:#475569;font-size:12.5px;">
+            <li>On iPhone 14, swipe Control Center and turn <strong>Wi-Fi OFF</strong> (white/off, 5G ON) and open <code>admin.pheeloa.com/ads.html</code> in Safari.</li>
+            <li>Tap <strong>&#128242; iPhone 14: Save Video + Copy Caption</strong> on any card below &rarr; tap <strong>Save Video</strong> in the iOS sheet (saves a fresh <code>IMG_xxxx.MP4</code> straight to Camera Roll!).</li>
+            <li>Tap <strong>Open TikTok</strong> or <strong>Open IG Reels</strong>, add the copied hook as native in-app text, paste caption, and post.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="phl-card">
+      <div class="phl-kpi-label">4 Real-Room Handheld Smartphone UGC Launch Videos &middot; 1080&times;1920 @ 30fps &middot; -16 LUFS Room Audio &middot; Zero Shoe Logos</div>
+      <h1 style="margin:4px 0 8px;font-size:21px;">Real Bedroom &amp; Creator Desk Wall-Mounted UGC (100% Organic + Paid-Ad Safe)</h1>
       <p style="margin:0;font-size:13.5px;color:#52525b;line-height:1.55;">
-        All 4 videos lock the verified <strong>260 &times; 112 &times; 55 mm outward perpendicular Pheeloa bar</strong> and <strong>100% smooth hole-free frosted bottom light lens</strong> (zero exterior bottom puck, zero strings).
-        <strong>Channel note:</strong> <code>AD-03</code> (Floating 4&times;6 Family Photo) is 100% brand-free for both paid Meta/TikTok Ad Manager and organic Reels; <code>AD-01</code>, <code>AD-02</code>, and <code>AD-04</code> show a recognizable prop sneaker silhouette tailored for organic 5G phone TikTok/Reels UGC (swap to the unbranded white sneaker clip before boosting in strict paid Ad Manager).
+        Modeled directly on viral TikTok floating-shoe room videos and your bedroom/desk concept Reels (<code>DceA5Oouwmh</code> &amp; <code>DgY5K0tRqeC</code>)—mounted flush onto real lived-in bedroom and creator-desk drywall with <strong>zero bulky C-frame</strong>, real human hands clicking the RGB remote, finger-tapping 360&deg; spins, and swiping through the empty air gap above and below the floating shoe.
       </p>
       <div id="adGrid" class="ad-vault-grid"></div>
     </div>
 
     <div class="phl-card">
-      <div class="phl-kpi-label">4× Native 1:1 (1080&times;1080) Paid-Ad Static Creatives &middot; 100% Brand-Free for Meta &amp; TikTok Feed Ads</div>
-      <h2 style="margin:4px 0 8px;font-size:18px;">1:1 Static Paid-Ad Test Pack (Hero, 1&ndash;4 Coin Strength Chart, X-Ray Cutaway &amp; What's Included)</h2>
+      <div class="phl-kpi-label">4&times; Agreeing 1:1 (1080&times;1080) Paid-Ad Static Creatives &middot; Synced From Canonical 8-Photo Pack</div>
+      <h2 style="margin:4px 0 8px;font-size:18px;">1:1 Static Paid-Ad Test Pack (Hero, Outward-Bar Strength Chart, V5.2 X-Ray &amp; What's Included)</h2>
       <div class="ad-vault-grid">
-        <div class="ad-card"><strong style="font-size:13px;">STATIC-01 &middot; 1:1 Hero Offer</strong><img src="/media/v5-launch-ads/STATIC01_PaidSafe_Hero_1x1.jpg" alt="1:1 Hero Static" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC01_PaidSafe_Hero_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
-        <div class="ad-card"><strong style="font-size:13px;">STATIC-02 &middot; 1&ndash;4 Coin Strength Chart</strong><img src="/media/v5-launch-ads/STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg" alt="1:1 Strength Chart" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
-        <div class="ad-card"><strong style="font-size:13px;">STATIC-03 &middot; V5.2 Aluminum X-Ray Proof</strong><img src="/media/v5-launch-ads/STATIC03_PaidSafe_XRayProof_1x1.jpg" alt="1:1 X-Ray Proof" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC03_PaidSafe_XRayProof_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
-        <div class="ad-card"><strong style="font-size:13px;">STATIC-04 &middot; What's Included Flat-Lay</strong><img src="/media/v5-launch-ads/STATIC04_PaidSafe_WhatsIncluded_1x1.jpg" alt="1:1 What's Included" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC04_PaidSafe_WhatsIncluded_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
+        <div class="ad-card"><strong style="font-size:13px;">STATIC-01 &middot; 1:1 Hero Offer</strong><img src="/media/v5-launch-ads/STATIC01_PaidSafe_Hero_1x1.jpg?v=53" alt="1:1 Hero Static" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC01_PaidSafe_Hero_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
+        <div class="ad-card"><strong style="font-size:13px;">STATIC-02 &middot; Outward Bar + 1&ndash;4 Coin Strength</strong><img src="/media/v5-launch-ads/STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg?v=53" alt="1:1 Strength Chart" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
+        <div class="ad-card"><strong style="font-size:13px;">STATIC-03 &middot; V5.2 Aluminum X-Ray Proof</strong><img src="/media/v5-launch-ads/STATIC03_PaidSafe_XRayProof_1x1.jpg?v=53" alt="1:1 X-Ray Proof" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC03_PaidSafe_XRayProof_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
+        <div class="ad-card"><strong style="font-size:13px;">STATIC-04 &middot; What's Included Flat-Lay</strong><img src="/media/v5-launch-ads/STATIC04_PaidSafe_WhatsIncluded_1x1.jpg?v=53" alt="1:1 What's Included" style="width:100%;aspect-ratio:1/1;border-radius:10px;object-fit:cover;"><a class="phl-btn phl-btn-primary" style="justify-content:center;" href="/media/v5-launch-ads/STATIC04_PaidSafe_WhatsIncluded_1x1.jpg" download>&#8681; Download 1080&times;1080 JPG</a></div>
       </div>
+    </div>
+
+    <div class="phl-card">
+      <div class="phl-kpi-label">Canonical 8-Photo 1:1 (1500&times;1500) Foundational Pack &middot; SHA-256 Identical Across Every Folder</div>
+      <h2 style="margin:4px 0 8px;font-size:18px;">Single Source of Truth (Mirrored Across Storefront, Admin, Stinkatron HQ, Brand Vault &amp; Foundational Docs)</h2>
+      <div class="pack-8-grid" id="canonicalPackGrid"></div>
     </div>
   </main>
 
@@ -117,117 +177,157 @@
   <script type="module">
     const ADS = [
       {
-        id: "AD-01",
-        title: "Sneakerhead Wall-Magic Reveal",
-        spec: "13.5s · 1080×1920 · 10.3 MB · -16.6 LUFS",
-        badge: "Organic TikTok / IG Reels",
-        badgeClean: false,
-        mp4: "/media/v5-launch-ads/AD01_Pheeloa_V52_SneakerWallMagic_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD01_poster.jpg",
-        hook: "Nobody believes this wall shelf is real until they walk past it",
-        midText: "Zero strings. Zero bulky C-frame. Just a flush RGBIC light bar.",
-        caption: "Your grails deserve better than a dusty shelf. Zero C-frame, zero visible magnets—just a flush matte-black wall bar floating your pair in mid-air. Single bar $89 or 2-bar pair bundle $149.52 (free shipping). #sneakerhead #sneakerwall #roomsetup #desksetup #floatingdisplay #pheeloa #roomupgrade",
-        utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad01_sneaker_wall_magic"
+        id: "UGC-01",
+        fileName: "UGC01_Pheeloa_BedroomDresser_ConceptClone_9x16.mp4",
+        title: "Bedroom Dresser Twin Float + RGB Remote & Hand-Under Proof",
+        spec: "10.5s · 1080×1920 @ 30fps · -16 LUFS · Concept Reel Wall Remake",
+        badge: "Real-Room UGC · Paid & Organic Safe ✓",
+        mp4: "/media/v5-launch-ads/UGC01_Pheeloa_BedroomDresser_ConceptClone_9x16.mp4",
+        poster: "/media/v5-launch-ads/UGC01_poster.jpg",
+        hook: "Are my shoes actually floating off the wall? 🤯",
+        midText: "Zero bulky C-stand on my dresser. Just a flush wall bar + wireless RGB remote.",
+        caption: "Took the bulky C-stands off my dresser and mounted these flush floating bars straight onto the bedroom wall. Nothing underneath, zero fishing line—just pure mid-air light. Grab 1 bar ($89) or the 2-bar pair bundle ($149.52 w/ free shipping) at pheeloa.com #sneakerdisplay #floatingdisplay #sneakerroom #bedroomsetup #roomupgrade #pheeloa",
+        utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc01_bedroom_dresser_clone"
       },
       {
-        id: "AD-02",
-        title: "Real 41-Piece Engineering Anti-Scam Proof",
-        spec: "16.0s · 1080×1920 · 8.2 MB · Real Blender Cycles CAD",
-        badge: "Skeptic-Killer / Comment Reply",
-        badgeClean: false,
-        mp4: "/media/v5-launch-ads/AD02_Pheeloa_V52_41PieceEngineeringProof_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD02_poster.jpg",
-        hook: "Everyone in the comments says it's fishing line—here's all 41 pieces inside.",
-        midText: "6063-T5 aluminum spine + OD60 N52 ring + copper stabilization coil sealed above the flush frosted lens.",
-        caption: "Zero strings, zero tricks—here is the actual 41-piece aluminum spine, OD60 N52 ring, and copper coil sealed behind the flush frosted lens. Floats 45g–779g with hidden internal coins. Grab 1 bar ($89) or the 2-bar Black & White bundle ($149.52). #engineering #productdesign #levitation #sneakerdisplay #techgadgets #pheeloa",
-        utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad02_41piece_engineering_proof"
+        id: "UGC-02",
+        fileName: "UGC02_Pheeloa_CreatorDesk_TapSpinAndAirGap_9x16.mp4",
+        title: "Creator Desk Finger-Tap 360° Spin + Top Air-Gap Swipe",
+        spec: "12.0s · 1080×1920 @ 30fps · -16 LUFS · Desk Concept Remake",
+        badge: "Real-Room UGC · Paid & Organic Safe ✓",
+        mp4: "/media/v5-launch-ads/UGC02_Pheeloa_CreatorDesk_TapSpinAndAirGap_9x16.mp4",
+        poster: "/media/v5-launch-ads/UGC02_poster.jpg",
+        hook: "Upgraded my desk wall to 3088—rate the setup 1–10",
+        midText: "One light finger tap spins it 360° in empty air · Hand passes right through the gap",
+        caption: "Everyone asks how it floats straight off the drywall without a stand: hidden disc magnets go inside the heel and the flush light bar auto-balances in 1 second. Works for sneakers, plushies & 4×6 family photos. Save 31% at pheeloa.com #desksetup #gamingsetup #sneakerhead #levitatingdisplay #techfinds #pheeloa",
+        utm: "https://pheeloa.com/?utm_source=instagram&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc02_desk_tap_spin"
       },
       {
-        id: "AD-03",
-        title: "+$19 Floating 4×6 Family Photo Gift",
-        spec: "12.0s · 1080×1920 · 8.7 MB · 100% IP-Clean Paid + Organic",
-        badge: "100% Paid-Ad Safe ✓",
-        badgeClean: true,
-        mp4: "/media/v5-launch-ads/AD03_Pheeloa_V52_FloatingFamilyPhotoGift_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD03_poster.jpg",
-        hook: "The wall gift that makes every guest stop mid-sentence",
-        midText: "Matte White wall bar + 222g crystal double-sided 4×6 family photo block (+$19 add-on)",
-        caption: "A wall-mounted floating family photo that turns softly under a warm flush light bar—zero visible magnets, zero clutter. Pair the Matte White Pheeloa bar ($89) with the crystal 4×6 floating photo block (+$19) or grab the 2-bar bundle ($149.52). #giftideas #homedecor #familyphoto #bedroomdecor #uniquehome #pheeloa",
-        utm: "https://pheeloa.com/?utm_source=instagram&utm_medium=reels&utm_campaign=pheeloa_v52_launch&utm_content=ad03_floating_family_photo_gift"
+        id: "UGC-03",
+        fileName: "UGC03_Pheeloa_TikTokNoStrings_HandSwipeProof_9x16.mp4",
+        title: "TikTok 'No Fishing Line' Top + Bottom Hand-Swipe Proof",
+        spec: "12.9s · 1080×1920 @ 30fps · -16 LUFS · Instant Skeptic-Killer Hook",
+        badge: "Real-Room UGC · Paid & Organic Safe ✓",
+        mp4: "/media/v5-launch-ads/UGC03_Pheeloa_TikTokNoStrings_HandSwipeProof_9x16.mp4",
+        poster: "/media/v5-launch-ads/UGC03_poster.jpg",
+        hook: "Everyone in the comments says it's fishing line—watch my hand",
+        midText: "Nothing above it. Nothing below it. Plus it floats 4×6 family photos too.",
+        caption: "Replying to the comments saying there are wires—watch my hand pass clean through the gap above AND underneath. Zero strings, zero C-frame, floats 45g plushies & 4×6 photos up to 779g sneakers. Link in bio -> pheeloa.com #tiktokmademebuyit #floatingdisplay #sneakerwall #homedecor #giftideas #pheeloa",
+        utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc03_nostrings_handswipe"
       },
       {
-        id: "AD-04",
-        title: "5G Phone Hybrid B-Roll Cut",
-        spec: "10.5s · 1080×1920 · 7.9 MB · Stitch Behind 2s iPhone Intro",
-        badge: "5G SIM Phone Stitch Cut",
-        badgeClean: false,
-        mp4: "/media/v5-launch-ads/AD04_Pheeloa_V52_5GPhoneHybridBRoll_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD04_poster.jpg",
-        hook: "Wait till you see the family photo version at the end 👀",
-        midText: "Stitch after 2s handheld iPhone intro: 'I hated how empty this wall looked, so I tried this floating light bar...'",
-        caption: "Easily the cleanest upgrade on my wall right now. Flush light bar, zero visible magnets, floats sneakers, collectibles, or a 4×6 family photo block. Link in bio -> pheeloa.com ($89 single / $149.52 2-bar bundle). #roommakeover #tiktokmademebuyit #roomdecor #sneakerroom #pheeloa",
-        utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=5g_phone_hybrid&utm_campaign=pheeloa_v52_launch&utm_content=ad04_5g_hybrid_broll"
-      },
-      {
-        id: "AD-05",
-        title: "Paid-Safe Sneaker + Plush + 4×6 Photo",
-        spec: "12.0s · 1080×1920 · 7.6 MB · Zero Shoe Logos (100% Paid Safe)",
-        badge: "100% Paid-Ad Safe ✓",
-        badgeClean: true,
-        mp4: "/media/v5-launch-ads/AD05_Pheeloa_V52_PaidSafe_SneakerPlushPhoto_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD05_poster.jpg",
-        hook: "One flush wall bar floats sneakers, plushies & 4×6 family photos in mid-air",
-        midText: "Add 1–4 hidden coin magnets inside heavier items (45g–779g) · Zero strings, zero C-frame",
-        caption: "No strings, no bulky plastic C-stand—just a flush RGBIC light bar floating sneakers, plushies, and double-sided 4×6 family photos in empty air. Save 31% today at pheeloa.com ($89 single / $149.52 2-bar bundle + free shipping). #homedecor #sneakerdisplay #roomupgrade #giftideas #pheeloa",
-        utm: "https://pheeloa.com/?utm_source=meta_tiktok_paid&utm_medium=paid_video&utm_campaign=pheeloa_v52_test&utm_content=ad05_paidsafe_multi"
-      },
-      {
-        id: "AD-06",
-        title: "Paid-Safe 41-Piece CAD & 1–4 Coin Strength Proof",
-        spec: "14.5s · 1080×1920 · 5.2 MB · Zero Shoe Logos (100% Paid Safe)",
-        badge: "100% Paid-Ad Safe ✓",
-        badgeClean: true,
-        mp4: "/media/v5-launch-ads/AD06_Pheeloa_V52_PaidSafe_CADAndStrengthProof_9x16.mp4",
-        poster: "/media/v5-launch-ads/AD06_poster.jpg",
-        hook: "Think it's fishing line? Here are all 41 pieces + how 1–4 coins change the pull.",
-        midText: "1 tiny magnet = 90g plushie · 1 coin = 220g photo · 2–4 coins = 350g–779g sneakers",
-        caption: "Everyone asks how one wall bar floats both a 90g plushie and a 700g sneaker without slamming or dropping: tuck 1–4 included coin magnets inside your item and the internal sensor auto-balances height in 1 second. Shop 31% off at pheeloa.com. #engineering #productdesign #levitation #roomsetup #pheeloa",
-        utm: "https://pheeloa.com/?utm_source=meta_tiktok_paid&utm_medium=paid_video&utm_campaign=pheeloa_v52_test&utm_content=ad06_paidsafe_cad_strength"
+        id: "UGC-04",
+        fileName: "UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4",
+        title: "4-Beat Real-Room Makeover Montage (Bedroom + Desk + Hallway)",
+        spec: "15.0s · 1080×1920 @ 30fps · -16 LUFS · Fast Multi-Room Cut",
+        badge: "Real-Room UGC · Paid & Organic Safe ✓",
+        mp4: "/media/v5-launch-ads/UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4",
+        poster: "/media/v5-launch-ads/UGC04_poster.jpg",
+        hook: "Stop putting your favorite kicks & family photos on flat shelves",
+        midText: "60-second wall mount · 16M RGBIC remote + app · Floats 45g to 779g",
+        caption: "From the bedroom sneaker wall to a floating 4×6 family photo in the hallway—one flush bar handles 45g to 779g just by dropping 1–4 included coin magnets inside your item. 31% off launch bundle at pheeloa.com #roommakeover #apartmenttherapy #sneakercollection #uniquehome #pheeloa",
+        utm: "https://pheeloa.com/?utm_source=meta_tiktok&utm_medium=organic_and_paid&utm_campaign=pheeloa_v53_realroom&utm_content=ugc04_4beat_room_montage"
       }
     ];
+
+    const CANONICAL_8 = [
+      ["01_Hero_Primary_1x1.jpg", "01 · Hero Matte Black"],
+      ["02_Hero_AltColor_1x1.jpg", "02 · Matte White + 4×6 Photo"],
+      ["03_InRoom_Lifestyle_1x1.jpg", "03 · RGBIC App & Remote"],
+      ["04_How_Strength_Adjusts_1x1.jpg", "04 · Outward Bar + 1–4 Coins"],
+      ["05_Internal_XRay_CAD_1x1.jpg", "05 · V5.2 Internal X-Ray"],
+      ["06_Whats_Included_Flatlay_1x1.jpg", "06 · What's Included"],
+      ["07_Setup_WallMount_Safety_1x1.jpg", "07 · 60-Sec Outward Mount"],
+      ["08_Bundle_Duo_1x1.jpg", "08 · Black + White Duo"]
+    ];
+
+    let apiBase = "";
+    async function resolveApiBase() {
+      if (window.location.port === "4280") return "";
+      try {
+        const r = await fetch(`/tunnel-config.json?t=${Date.now()}`, { cache: "no-store" });
+        if (r.ok) {
+          const j = await r.json();
+          if (j?.apiBase) apiBase = String(j.apiBase).replace(/\/+$/, "");
+        }
+      } catch {}
+      return apiBase;
+    }
 
     function toast(msg) {
       const el = document.getElementById("phlToast");
       el.textContent = msg;
       el.hidden = false;
       clearTimeout(window.__t);
-      window.__t = setTimeout(() => { el.hidden = true; }, 2400);
+      window.__t = setTimeout(() => { el.hidden = true; }, 2800);
     }
+
+    async function checkPhones() {
+      const line = document.getElementById("pixelStatusLine");
+      const dot = document.getElementById("pixelDot");
+      await resolveApiBase();
+      try {
+        const r = await fetch(`${apiBase}/api/pheeloa-admin/phone-bridge/status`, { cache: "no-store" });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const st = await r.json();
+        const count = st?.pixel8?.connectedCount || 0;
+        if (count > 0) {
+          const d = st.pixel8.devices[0];
+          dot.className = "status-dot ok";
+          line.innerHTML = `<strong>Connected:</strong> ${d.model} (<code>${d.serial}</code>, state=<code>${d.state}</code>, Boot=<code>${d.verifiedBoot || "stock"}</code>, Wi-Fi=${d.wifiEnabled ? "ON — bridge will turn OFF" : "OFF / 5G Ready ✓"})`;
+        } else {
+          dot.className = "status-dot";
+          line.innerHTML = `<strong>ADB v37 + Scrcpy v5 Installed &amp; Listening on PC</strong> — 0 USB phones plugged in right now. Follow the 3 steps below to plug in your Pixel 8.`;
+        }
+      } catch {
+        line.innerHTML = `<strong>Static 5G Hub Active</strong> (PC USB bridge offline or unreachable from external cellular; iPhone 14 &amp; Pixel 8 direct 5G download/share below work 24/7).`;
+      }
+    }
+
+    document.getElementById("refreshPhonesBtn").addEventListener("click", checkPhones);
+    checkPhones();
 
     const grid = document.getElementById("adGrid");
     grid.innerHTML = ADS.map((a, idx) => `
       <article class="ad-card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
           <strong>${a.id} &middot; ${a.title}</strong>
-          <span class="ad-meta-pill ${a.badgeClean ? "clean" : ""}">${a.badge}</span>
+          <span class="ad-meta-pill">${a.badge}</span>
         </div>
         <div style="font-size:12px;color:#71717a;">${a.spec}</div>
         <div class="ad-video-wrap">
-          <video controls playsinline preload="metadata" poster="${a.poster}" src="${a.mp4}"></video>
+          <video controls playsinline preload="metadata" poster="${a.poster}?v=53" src="${a.mp4}?v=53"></video>
         </div>
         <div class="ad-btn-row">
-          <a class="phl-btn phl-btn-primary" href="${a.mp4}" download>&#8681; Download .MP4</a>
+          <button type="button" class="phl-btn phl-btn-primary" data-idx="${idx}" data-action="iphone-share">&#128242; iPhone 14: Save Video + Copy Caption</button>
+        </div>
+        <div class="ad-btn-row">
+          <button type="button" class="phl-btn phl-btn-accent" data-idx="${idx}" data-action="pixel-stage" data-platform="tiktok">&#9889; Pixel 8 USB &rarr; TikTok</button>
+          <button type="button" class="phl-btn" data-idx="${idx}" data-action="pixel-stage" data-platform="instagram">&#9889; Pixel 8 USB &rarr; IG</button>
+        </div>
+        <div class="ad-btn-row">
+          <a class="phl-btn" href="${a.mp4}" download>&#8681; .MP4</a>
           <button type="button" class="phl-btn" data-idx="${idx}" data-field="hook">Copy Hook</button>
+          <button type="button" class="phl-btn" data-idx="${idx}" data-field="caption">Copy Caption</button>
+          <button type="button" class="phl-btn" data-idx="${idx}" data-field="utm">UTM</button>
         </div>
         <div class="ad-btn-row">
-          <button type="button" class="phl-btn" data-idx="${idx}" data-field="caption">Copy Caption + Tags</button>
-          <button type="button" class="phl-btn phl-btn-accent" data-idx="${idx}" data-field="utm">Copy UTM</button>
+          <a class="phl-btn" href="snssdk1233://" rel="noopener">Open TikTok App &nearr;</a>
+          <a class="phl-btn" href="instagram://camera" rel="noopener">Open IG Reels &nearr;</a>
         </div>
         <div class="ad-copy-box">
-          <div><strong>On-Screen Hook:</strong> ${a.hook}</div>
-          <div style="margin-top:4px;color:#52525b;"><strong>Beat 2:</strong> ${a.midText}</div>
+          <div><strong>Native In-App Hook (0&ndash;3s):</strong> ${a.hook}</div>
+          <div style="margin-top:4px;color:#52525b;"><strong>Beat 2 Text:</strong> ${a.midText}</div>
         </div>
       </article>
+    `).join("");
+
+    document.getElementById("canonicalPackGrid").innerHTML = CANONICAL_8.map(([file, label]) => `
+      <div class="ad-card" style="padding:10px;">
+        <strong style="font-size:12.2px;">${label}</strong>
+        <img src="/media/pheeloa/${file}?v=53" alt="${label}" style="width:100%;aspect-ratio:1/1;border-radius:8px;object-fit:cover;">
+        <a class="phl-btn" style="justify-content:center;font-size:12px;" href="/media/pheeloa/${file}" download>${file}</a>
+      </div>
     `).join("");
 
     grid.querySelectorAll("button[data-field]").forEach((btn) => {
@@ -236,6 +336,59 @@
         const f = btn.dataset.field;
         await navigator.clipboard.writeText(ad[f]);
         toast(`Copied ${ad.id} ${f.toUpperCase()}!`);
+      });
+    });
+
+    grid.querySelectorAll("button[data-action='iphone-share']").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const ad = ADS[Number(btn.dataset.idx)];
+        try { await navigator.clipboard.writeText(`${ad.caption}`); } catch {}
+        toast(`Caption copied! Preparing unique IMG_.MP4 for iPhone Photos...`);
+        try {
+          const resp = await fetch(`${ad.mp4}?t=${Date.now()}`);
+          const blob = await resp.blob();
+          const randNum = Math.floor(1000 + Math.random() * 8999);
+          const file = new File([blob], `IMG_${randNum}.MP4`, { type: "video/mp4" });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: ad.hook,
+              text: ad.caption
+            });
+            toast(`Saved IMG_${randNum}.MP4 + Caption copied!`);
+            return;
+          }
+        } catch (e) {
+          if (e?.name === "AbortError") return;
+        }
+        const a = document.createElement("a");
+        a.href = ad.mp4;
+        a.download = `IMG_${Math.floor(1000 + Math.random() * 8999)}.MP4`;
+        a.click();
+        toast(`Downloaded MP4 + Copied Caption!`);
+      });
+    });
+
+    grid.querySelectorAll("button[data-action='pixel-stage']").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const ad = ADS[Number(btn.dataset.idx)];
+        const platform = btn.dataset.platform;
+        await resolveApiBase();
+        toast(`Minting unique PXL_*.mp4 & staging on Pixel 8 (${platform})...`);
+        try {
+          const r = await fetch(`${apiBase}/api/pheeloa-admin/phone-bridge/stage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ fileName: ad.fileName, platform })
+          });
+          const j = await r.json();
+          if (!r.ok || !j.ok) throw new Error(j.error || `HTTP ${r.status}`);
+          try { await navigator.clipboard.writeText(ad.caption); } catch {}
+          toast(`Staged ${j.remotePath} on ${j.device} (Wi-Fi OFF)!`);
+          checkPhones();
+        } catch (err) {
+          toast(`Pixel 8 USB: ${err.message}`);
+        }
       });
     });
   </script>

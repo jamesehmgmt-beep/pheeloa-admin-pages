@@ -374,46 +374,46 @@ function renderPhonesTab(d) {
   const phSheet = (d.spreadsheets || []).find((s) => s.id === "phones_5g_accounts");
   const v5Ads = [
     {
-      id: "AD-01",
-      title: "Sneakerhead Wall-Magic Reveal (13.5s)",
-      mp4: "/media/v5-launch-ads/AD01_Pheeloa_V52_SneakerWallMagic_9x16.mp4",
-      poster: "/media/v5-launch-ads/AD01_poster.jpg",
-      hook: "Nobody believes this wall shelf is real until they walk past it",
-      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad01_sneaker_wall_magic"
+      id: "UGC-01",
+      title: "Bedroom Dresser Twin Float + RGB Remote & Hand-Under Proof (10.5s)",
+      mp4: "/media/v5-launch-ads/UGC01_Pheeloa_BedroomDresser_ConceptClone_9x16.mp4",
+      poster: "/media/v5-launch-ads/UGC01_poster.jpg",
+      hook: "Are my shoes actually floating off the wall? 🤯",
+      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc01_bedroom_dresser_clone"
     },
     {
-      id: "AD-02",
-      title: "41-Piece CAD Engineering Proof (16.0s)",
-      mp4: "/media/v5-launch-ads/AD02_Pheeloa_V52_41PieceEngineeringProof_9x16.mp4",
-      poster: "/media/v5-launch-ads/AD02_poster.jpg",
-      hook: "Everyone in the comments says it's fishing line—here's all 41 pieces inside.",
-      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad02_41piece_engineering_proof"
+      id: "UGC-02",
+      title: "Creator Desk Finger-Tap 360° Spin + Top Air-Gap Swipe (12.0s)",
+      mp4: "/media/v5-launch-ads/UGC02_Pheeloa_CreatorDesk_TapSpinAndAirGap_9x16.mp4",
+      poster: "/media/v5-launch-ads/UGC02_poster.jpg",
+      hook: "Upgraded my desk wall to 3088—rate the setup 1–10",
+      utm: "https://pheeloa.com/?utm_source=instagram&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc02_desk_tap_spin"
     },
     {
-      id: "AD-03",
-      title: "+$19 Floating 4x6 Family Photo Gift (12.0s · 100% Paid-Ad Safe)",
-      mp4: "/media/v5-launch-ads/AD03_Pheeloa_V52_FloatingFamilyPhotoGift_9x16.mp4",
-      poster: "/media/v5-launch-ads/AD03_poster.jpg",
-      hook: "The wall gift that makes every guest stop mid-sentence",
-      utm: "https://pheeloa.com/?utm_source=instagram&utm_medium=reels&utm_campaign=pheeloa_v52_launch&utm_content=ad03_floating_family_photo_gift"
+      id: "UGC-03",
+      title: "TikTok 'No Fishing Line' Top + Bottom Hand-Swipe Proof (12.9s)",
+      mp4: "/media/v5-launch-ads/UGC03_Pheeloa_TikTokNoStrings_HandSwipeProof_9x16.mp4",
+      poster: "/media/v5-launch-ads/UGC03_poster.jpg",
+      hook: "Everyone in the comments says it's fishing line—watch my hand",
+      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc03_nostrings_handswipe"
     },
     {
-      id: "AD-04",
-      title: "5G Phone Hybrid B-Roll Stitch Cut (10.5s)",
-      mp4: "/media/v5-launch-ads/AD04_Pheeloa_V52_5GPhoneHybridBRoll_9x16.mp4",
-      poster: "/media/v5-launch-ads/AD04_poster.jpg",
-      hook: "Wait till you see the family photo version at the end 👀",
-      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=5g_phone_hybrid&utm_campaign=pheeloa_v52_launch&utm_content=ad04_5g_hybrid_broll"
+      id: "UGC-04",
+      title: "4-Beat Real-Room Makeover Montage (15.0s · Paid & Organic Safe)",
+      mp4: "/media/v5-launch-ads/UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4",
+      poster: "/media/v5-launch-ads/UGC04_poster.jpg",
+      hook: "Stop putting your favorite kicks & family photos on flat shelves",
+      utm: "https://pheeloa.com/?utm_source=meta_tiktok&utm_medium=organic_and_paid&utm_campaign=pheeloa_v53_realroom&utm_content=ugc04_4beat_room_montage"
     }
   ];
   return `
     <div class="phl-card">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
         <div>
-          <div class="phl-kpi-label">Pheeloa V5.2 Vertical 9:16 Launch Batch (1080&times;1920 @ 30fps &middot; Stereo Room Audio &middot; $0 Spent)</div>
-          <h2 style="margin:4px 0;">4 Ready-to-Post V5.2 Launch Videos (Save Directly on Your 5G Phones)</h2>
+          <div class="phl-kpi-label">Pheeloa V5.3 Real-Room Handheld UGC Batch (1080&times;1920 @ 30fps &middot; -16 LUFS Room Audio &middot; Pixel 8 + iPhone 14 Ready)</div>
+          <h2 style="margin:4px 0;">4 Real-Room Handheld UGC Videos (Bedroom Dresser, Creator Desk &amp; Hand-Swipe Air-Gap Proof)</h2>
         </div>
-        <a class="phl-btn phl-btn-primary" href="/ads.html" target="_blank" rel="noopener">&#128241; Open Fullscreen 5G Phone Ad Vault (/ads.html) &nearr;</a>
+        <a class="phl-btn phl-btn-primary" href="/ads.html" target="_blank" rel="noopener">&#128241; Open Pixel 8 USB + iPhone 14 5G Ad Hub (/ads.html) &nearr;</a>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
         ${v5Ads.map((a) => `
