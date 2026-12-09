@@ -658,7 +658,7 @@ async function boot() {
     document.getElementById("pheeloaMain").innerHTML = `
       <div class="phl-card">
         <h3>Standalone 24/7 Pheeloa Tools Ready Over 5G</h3>
-        <p style="color:var(--muted);">Open the <a href="/ads.html"><strong>V5.2 9:16 Launch Ad Vault (/ads.html)</strong></a>, the <a href="/teardown.html"><strong>47-Piece Interactive 3D Factory Teardown (/teardown.html)</strong></a>, or the <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7 on your phone or PC.</p>
+        <p style="color:var(--muted);">Open the <a href="/ads.html"><strong>V5.4 Raw-iPhone JSON-Prompted 9:16 UGC Ad Vault (/ads.html)</strong></a>, the <a href="/teardown.html"><strong>41-Piece Interactive 3D Factory Teardown (/teardown.html)</strong></a>, or the <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7 on your phone or PC.</p>
       </div>
     `;
   }

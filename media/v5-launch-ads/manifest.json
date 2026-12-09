@@ -1,61 +1,75 @@
 {
-  "version": "V5.3-RealRoom-UGC-Canonical",
-  "updatedAt": "2026-12-09T07:17:28.667Z",
-  "style": "Raw Handheld iPhone 14 / Google Pixel 8 1x Real-Room UGC (100% Outward 260x112x55mm Bar, Smooth Frosted Bottom Lens, Zero Shoe Swooshes)",
+  "version": "V5.4-Raw-iPhone-JSON-Prompted-PairedFrames",
+  "updatedAt": "2026-12-09T08:25:24.436Z",
+  "promptFormat": "pheeloa_v54_ugc_json_prompts.json (Serialized Structured JSON + Paired Start/End Keyframes)",
   "videos": [
     {
       "id": "UGC-01",
-      "title": "Real-Room Bedroom Dresser Twin Float + RGB Remote & Hand-Under Proof",
+      "shotIds": [
+        "T02_BEDROOM_REMOTE_RGB_SWITCH",
+        "T01_BEDROOM_UNDER_HAND_SWEEP"
+      ],
+      "title": "Lived-In Bedroom Dresser Twin Float + RGB Remote Click & Hand-Under Proof",
       "file": "UGC01_Pheeloa_BedroomDresser_ConceptClone_9x16.mp4",
       "poster": "UGC01_poster.jpg",
-      "bytes": 8391076,
+      "bytes": 6479455,
       "hook": "Are my shoes actually floating off the wall? 🤯",
-      "midText": "Zero bulky C-stand on my dresser. Just a flush wall bar + wireless RGB remote.",
+      "midText": "Zero bulky C-stand on my dresser. Flush wired wall bar + wireless RGB remote.",
       "caption": "Took the bulky C-stands off my dresser and mounted these flush floating bars straight onto the bedroom wall. Nothing underneath, zero fishing line—just pure mid-air light. Grab 1 bar ($89) or the 2-bar pair bundle ($149.52 w/ free shipping) at pheeloa.com #sneakerdisplay #floatingdisplay #sneakerroom #bedroomsetup #roomupgrade #pheeloa",
-      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc01_bedroom_dresser_clone",
+      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v54_json_raw&utm_content=ugc01_bedroom_dresser_clone",
       "paidAndOrganicSafe": true
     },
     {
       "id": "UGC-02",
-      "title": "Creator Desk Corner Finger-Tap 360° Spin + Top Air-Gap Swipe",
+      "shotIds": [
+        "T03_DESK_FINGER_TAP_360_SPIN",
+        "T04_HALLWAY_TOP_GAP_KNIFE_HAND_DUO"
+      ],
+      "title": "Messy Study/Gaming Desk Finger-Tap Spin + Top 28mm Air-Gap Hand Pass",
       "file": "UGC02_Pheeloa_CreatorDesk_TapSpinAndAirGap_9x16.mp4",
       "poster": "UGC02_poster.jpg",
-      "bytes": 9588096,
+      "bytes": 9231894,
       "hook": "Upgraded my desk wall to 3088—rate the setup 1–10",
-      "midText": "One light finger tap spins it 360° in empty air · Hand passes right through the gap",
-      "caption": "Everyone asks how it floats straight off the drywall without a stand: hidden disc magnets go inside the heel and the flush light bar auto-balances in 1 second. Works for sneakers, plushies & 4×6 family photos. Save 31% at pheeloa.com #desksetup #gamingsetup #sneakerhead #levitatingdisplay #techfinds #pheeloa",
-      "utm": "https://pheeloa.com/?utm_source=instagram&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc02_desk_tap_spin",
+      "midText": "One light finger tap spins it in empty air · Hand passes right through the 1-inch gap",
+      "caption": "Everyone asks how it floats straight off the drywall without a stand: hidden disc magnets go inside the heel and the flush light bar auto-balances in 1 second. Works for sneakers, plushies & 4×6 photos. Save 31% at pheeloa.com #desksetup #gamingsetup #sneakerhead #levitatingdisplay #techfinds #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=instagram&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v54_json_raw&utm_content=ugc02_desk_tap_spin",
       "paidAndOrganicSafe": true
     },
     {
       "id": "UGC-03",
-      "title": "TikTok \"No Fishing Line\" Top + Bottom Hand-Swipe Skeptic Killer",
+      "shotIds": [
+        "T04_HALLWAY_TOP_GAP_KNIFE_HAND_DUO",
+        "T01_BEDROOM_UNDER_HAND_SWEEP",
+        "T03_DESK_FINGER_TAP_360_SPIN"
+      ],
+      "title": "TikTok \"No Fishing Line\" Top-Gap + Bottom-Sole Hand-Pass Skeptic Killer",
       "file": "UGC03_Pheeloa_TikTokNoStrings_HandSwipeProof_9x16.mp4",
       "poster": "UGC03_poster.jpg",
-      "bytes": 10538978,
+      "bytes": 10551261,
       "hook": "Everyone in the comments says it's fishing line—watch my hand",
-      "midText": "Nothing above it. Nothing below it. Plus it floats 4×6 family photos too.",
-      "caption": "Replying to the comments saying there are wires—watch my hand pass clean through the gap above AND underneath. Zero strings, zero C-frame, floats 45g plushies & 4×6 photos up to 779g sneakers. Link in bio -> pheeloa.com #tiktokmademebuyit #floatingdisplay #sneakerwall #homedecor #giftideas #pheeloa",
-      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v53_realroom&utm_content=ugc03_nostrings_handswipe",
+      "midText": "Nothing above it. Nothing below it. Plus it floats 4×6 pet & family photos too.",
+      "caption": "Replying to the comments saying there are wires—watch my hand pass clean through the 1-inch gap above AND underneath. Zero strings, zero C-frame, floats 45g plushies & 4×6 photos up to 779g sneakers. Link in bio -> pheeloa.com #tiktokmademebuyit #floatingdisplay #sneakerwall #homedecor #giftideas #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v54_json_raw&utm_content=ugc03_nostrings_handswipe",
       "paidAndOrganicSafe": true
     },
     {
       "id": "UGC-04",
-      "title": "4-Beat Real-Room Makeover Montage (Bedroom + Desk + Hallway Photo)",
+      "shotIds": [
+        "T02_BEDROOM_REMOTE_RGB_SWITCH",
+        "T03_DESK_FINGER_TAP_360_SPIN",
+        "T04_HALLWAY_TOP_GAP_KNIFE_HAND_DUO",
+        "T01_BEDROOM_UNDER_HAND_SWEEP"
+      ],
+      "title": "4-Beat Real Apartment Tour (Bedroom Remote + Desk Spin + Hallway Dog Photo)",
       "file": "UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4",
       "poster": "UGC04_poster.jpg",
-      "bytes": 12580523,
-      "hook": "Stop putting your favorite kicks & family photos on flat shelves",
-      "midText": "60-second wall mount · 16M RGBIC remote + app · Floats 45g to 779g",
-      "caption": "From the bedroom sneaker wall to a floating 4×6 family photo in the hallway—one flush bar handles 45g to 779g just by dropping 1–4 included coin magnets inside your item. 31% off launch bundle at pheeloa.com #roommakeover #apartmenttherapy #sneakercollection #uniquehome #pheeloa",
-      "utm": "https://pheeloa.com/?utm_source=meta_tiktok&utm_medium=organic_and_paid&utm_campaign=pheeloa_v53_realroom&utm_content=ugc04_4beat_room_montage",
+      "bytes": 11625655,
+      "hook": "Stop putting your favorite kicks & photos on flat shelves",
+      "midText": "60-second flush wall mount · 16M RGBIC remote + app · Floats 45g to 779g",
+      "caption": "From the bedroom sneaker wall to a floating 4×6 dog photo in the hallway—one flush bar handles 45g to 779g just by dropping 1–4 included coin magnets inside your item. 31% off launch bundle at pheeloa.com #roommakeover #apartmenttherapy #sneakercollection #uniquehome #pheeloa",
+      "utm": "https://pheeloa.com/?utm_source=meta_tiktok&utm_medium=organic_and_paid&utm_campaign=pheeloa_v54_json_raw&utm_content=ugc04_4beat_room_montage",
       "paidAndOrganicSafe": true
     }
   ],
-  "statics1x1": [
-    "STATIC01_PaidSafe_Hero_1x1.jpg",
-    "STATIC02_PaidSafe_HowStrengthWorks_1x1.jpg",
-    "STATIC03_PaidSafe_XRayProof_1x1.jpg",
-    "STATIC04_PaidSafe_WhatsIncluded_1x1.jpg"
-  ]
+  "jsonPromptsFile": "pheeloa_v54_ugc_json_prompts.json"
 }

@@ -1,0 +1,309 @@
+{
+  "schema_version": "pheeloa-ugc-json-prompt-v5.4",
+  "created_at": "2026-12-09T08:08:44.397Z",
+  "anti_ai_principles_enforced": [
+    "Serialized structured JSON prompts passed directly to Google Flow image and video endpoints",
+    "Paired Start + End keyframes (mode: frames, refs: [up_start, up_end]) on every clip to prevent mid-spin Swoosh hallucinations and prevent hands touching shoe soles",
+    "Physically accurate 24mm-30mm (~1 inch) magnetic equilibrium air gap matching canonical M0 hero (eliminating 150-250mm pasted-clip-art gap)",
+    "Visible thin 3mm rear power cord dropping down drywall behind furniture on every bar (eliminating fake cordless floating look)",
+    "100% flush 112x55mm rear drywall mount with rounded R16 front corners on both Matte Black and Matte White bars (eliminating tall wall-sconce flanges)",
+    "Raw iPhone 14 26mm deep-focus sensor optics, 1.2-deg casual human horizon tilt, slight window highlight clipping, drywall orange-peel stipple, and lived-in desk/dresser clutter",
+    "100% brand-free items (plain stitched sneaker panels, smooth blank midsoles with zero AIR embossing, zero ASICS stripes, zero Apple logos)"
+  ],
+  "shots": [
+    {
+      "shot_id": "T01_BEDROOM_UNDER_HAND_SWEEP",
+      "role": "skeptic_proof_hand_under_sole",
+      "refs_start": [
+        "up_09d103c5c147"
+      ],
+      "start_s": 0,
+      "end_s": 6,
+      "start_keyframe_json": {
+        "shot_id": "T01_START",
+        "frame_type": "raw_iphone_14_video_start_frame_9x16",
+        "camera": {
+          "device": "Apple iPhone 14 rear main wide camera (26mm focal length, f/1.5 aperture, 1/1.9-inch mobile CMOS sensor)",
+          "capture_pipeline": "Raw unedited Apple Camera Roll HEVC 1080p30 video frame, standard Smart HDR 4 auto-exposure, zero color grading, zero studio LUT",
+          "focus_and_dof": "Deep natural small-sensor smartphone focus from 35cm foreground hand all the way to textured drywall and room background — ZERO fake portrait-mode bokeh, ZERO DSLR shallow depth-of-field blur",
+          "imperfect_human_framing": "Authentic casual one-handed vertical 9:16 framing with subtle 1.2-degree off-level horizon tilt and slightly off-center composition (never sterile 3D-render architectural symmetry)",
+          "lighting_and_sensor_texture": "Unstaged mixed household lighting with slight highlight roll-off/clipping near bright window or screen edge, visible roller-painted eggshell drywall orange-peel stipple, and subtle natural indoor CMOS shadow luminance micro-grain"
+        },
+        "environment_lived_in_details": {
+          "room": "Real lived-in young adult American bedroom in late afternoon",
+          "wall": "Warm off-white eggshell drywall with subtle roller-paint orange-peel texture",
+          "furniture_and_clutter": "Dark espresso-black wooden bedroom dresser below; casual real clutter on dresser top including a coiled white phone charging cable draped off the left edge, a half-drunk iced coffee plastic cup, car keys, and a small red rose teddy bear pushed casually toward the back-left corner; sheer beige window curtain on the right edge with slightly bright afternoon daylight"
+        },
+        "product_locks": {
+          "brand_and_model": "Pheeloa V5.4 Outward Wall-Mounted Electromagnetic Levitation Display Bar",
+          "exact_dimensions_and_mount": "260mm outward projection x 112mm width x 55mm height cantilever bar whose flat narrow 112x55mm rear face mounts 100% FLUSH directly against the painted drywall (ZERO tall vertical wall-sconce backplate flange, ZERO C-frame stand, ZERO shelf bracket beneath)",
+          "front_and_underside": "Rounded R16 outer front corners matching reference image M0, with a 100% smooth, flat, continuous, hole-free glowing frosted PMMA bottom light diffuser lens (ZERO exterior black magnet puck, ZERO bottom cutout hole)",
+          "wired_power_realism": "Thin 3mm matte power cord dropping straight down the drywall from the rear bottom wall-edge of each bar behind the furniture below (100% physically real wired power — never wireless floating)",
+          "magnetic_equilibrium_gap": "Physically accurate 24mm to 28mm (~1 inch) electromagnetic levitation air gap between the glowing frosted underside lens and the highest collar/top edge of the floating item (matching reference M0; NEVER floating 100mm-250mm down the wall like pasted clip-art)",
+          "bar_count_and_color": "1 Matte Black Pheeloa bar mounted 100% flush on drywall 42cm above the dresser with thin black rear power cord dropping straight down behind the dresser",
+          "underside_led_color": "Soft cyan-violet RGBIC glow from the smooth frosted bottom lens spilling softly onto the top of the sneaker and drywall",
+          "floating_item": "1 unbranded red, black, and white colorblock leather high-top sneaker (100% plain smooth stitched leather side panel — ZERO swoosh, ZERO logos) hovering motionless in mid-air with its top ankle collar exactly 25mm (1 inch) below the glowing frosted bottom lens"
+        },
+        "foreground_human_action": "From the bottom-left corner, the filmer reaches in with their real right forearm wearing a casual heather-grey sweatshirt cuff; their open flat hand (palm down, natural skin texture and knuckles) is positioned in empty air on the LEFT side 7cm BELOW the red rubber outsole of the floating sneaker, with clear open wall visible between the shoe sole and the top of the hand (hand does NOT touch the shoe)",
+        "avoid": [
+          "NO tall vertical wall-sconce mounting plate or flange behind the bar",
+          "NO wireless cordless bar (rear power cord must drop down the wall)",
+          "NO exaggerated 10cm-25cm air gap above the floating sneaker",
+          "NO Nike Swoosh, NO Jordan Wings, NO ASICS tiger stripes, NO Adidas three stripes, NO embossed AIR text on midsole, NO Apple logo on computer hardware",
+          "NO glossy CGI render lighting, NO sterile empty catalog furniture, NO fake background blur, NO burned-in text overlays or watermarks, NO warped fingers, NO hand touching/supporting the bottom sole of the shoe"
+        ]
+      },
+      "end_keyframe_json": {
+        "shot_id": "T01_END",
+        "edit_mode": "single_reference_in_place_foreground_edit_9x16",
+        "scene_preservation_lock": "Edit ONLY the foreground arm/hand and slight shoe angle in this exact bedroom photo: keep the exact 3/4 camera angle, eggshell drywall corner, flush Matte Black outward Pheeloa bar (zero flange), cyan-violet bottom glow, thin black rear cord, dark dresser, iced coffee cup with straw, car keys, coiled white cable, red rose bear, and beige curtain 100% identical",
+        "foreground_changes": "Move the grey-sweatshirt right forearm and open flat palm-down hand 12cm further to the right/back underneath the floating sneaker (still keeping 6cm of completely empty air below the red rubber outsole — hand NEVER touches the shoe!), and rotate the unbranded red/black/white sneaker slightly (~25 degrees) in mid-air at the exact same 25mm gap beneath the bar while keeping 100% plain unbranded white leather side panels (ZERO Nike swoosh)",
+        "avoid": [
+          "NO wall-sconce backplate",
+          "NO camera jump to straight-on view",
+          "NO hand touching shoe sole",
+          "NO Nike swoosh"
+        ]
+      },
+      "video_motion_json": {
+        "shot_id": "T01_BEDROOM_UNDER_HAND_SWEEP",
+        "role": "raw_iphone_14_hand_under_sole_proof",
+        "start_s": 0,
+        "end_s": 6,
+        "camera": {
+          "device": "Apple iPhone 14 26mm 1x rear wide camera, raw unedited Camera Roll HEVC 30fps",
+          "motion": "Subtle authentic one-handed human wrist micro-sway only (fixed standing position at 38-degree diagonal bedroom angle, deep focus locked, zero zoom, zero gimbal float)"
+        },
+        "lighting": "Natural afternoon window light through beige curtain on right mixed with soft cyan-violet RGBIC downward glow from the flush Matte Black bar",
+        "visual_action": "The filmer sweeps their open flat right hand (grey sweatshirt sleeve, palm facing down) smoothly horizontally right and left through the empty open air just above the iced coffee cup and car keys—maintaining a constant 7cm empty gap BELOW the floating sneaker’s red rubber outsole at all times (the hand NEVER moves upward and NEVER touches or holds the shoe sole). Above the passing hand, the unbranded red/black/white sneaker levitates rock-steady 25mm beneath the flush Matte Black wall bar with a slow gentle 15-degree hover drift.",
+        "product_locks": {
+          "flush_bar_and_cord": "Matte Black 260x112x55mm bar stays 100% flush on drywall with zero flange and thin black rear power cord motionless",
+          "hover_gap": "Locked 25mm air gap beneath glowing cyan-violet frosted underside lens",
+          "ip_clean_shoe": "Sneaker keeps its exact plain unbranded white leather midfoot side panel facing the camera (max 15-degree gentle drift — ZERO Nike swoosh, ZERO logos)",
+          "hand_clearance": "Minimum 6cm clear visible wall space between top of hand and bottom of red sole on every frame"
+        },
+        "audio": "Quiet raw iPhone microphone bedroom room tone, subtle cotton sweatshirt sleeve rustle as arm sweeps, faint indoor air hush, zero music, zero speech.",
+        "avoid": [
+          "NO hand touching or pressing against bottom of shoe sole",
+          "NO Nike swoosh appearing on shoe",
+          "NO camera pan or zoom",
+          "NO floating debris"
+        ]
+      }
+    },
+    {
+      "shot_id": "T02_BEDROOM_REMOTE_RGB_SWITCH",
+      "role": "hook_twin_bars_rgb_remote_click",
+      "refs_start": [
+        "up_09d103c5c147"
+      ],
+      "start_s": 0,
+      "end_s": 6,
+      "start_keyframe_json": {
+        "shot_id": "T02_START",
+        "frame_type": "raw_iphone_14_video_start_frame_9x16",
+        "camera": {
+          "device": "Apple iPhone 14 rear main wide camera (26mm focal length, f/1.5, 1/1.9-inch mobile CMOS sensor)",
+          "camera_angle_lock": "38-degree three-quarter oblique handheld walk-up angle looking diagonally along the wall (matching the exact 3/4 perspective of the reference image — NEVER flat straight-on 0-degree perpendicular to the wall)",
+          "capture_pipeline": "Raw unedited Apple Camera Roll HEVC 1080p30 video frame, natural Smart HDR 4 auto-exposure, zero studio LUT",
+          "focus_and_dof": "Deep natural smartphone focus from foreground hand to textured drywall and furniture — ZERO fake portrait bokeh, ZERO DSLR blur",
+          "imperfect_human_framing": "Casual one-handed vertical 9:16 framing with subtle 1.2-degree off-level horizon tilt, visible drywall roller-paint orange-peel stipple, and subtle indoor shadow luminance micro-grain"
+        },
+        "environment_lived_in_details": {
+          "room": "Real lived-in young adult bedroom viewed at a 38-degree diagonal three-quarter angle along the bedroom wall toward the sunlit window curtain on the right",
+          "wall": "Warm off-white eggshell drywall with subtle orange-peel roller texture",
+          "furniture_and_clutter": "Dark espresso wooden dresser sitting diagonally below along the wall with everyday lived-in clutter: a coiled white USB-C phone cable, a ceramic coffee mug, car keys, an open cardboard shoebox corner, and a small red rose teddy bear"
+        },
+        "product_locks": {
+          "exact_geometry": "Exact 260mm long x 112mm wide x 55mm tall rounded-R16 cantilever wall bar from the reference image: its flat narrow 112x55mm back end sits 100% DIRECTLY FLUSH against the drywall with ZERO vertical wall-sconce mounting plate, ZERO wider flange, and ZERO bracket behind it (exactly like the reference image!), projecting 260mm straight outward into the room",
+          "smooth_underside_and_cord": "100% smooth hole-free glowing frosted bottom PMMA light diffuser lens, plus one thin 3mm matte power cord dropping straight down the drywall from the rear bottom corner behind the furniture",
+          "real_magnetic_gap": "Tight, physically accurate 24mm to 28mm (~1 inch) magnetic equilibrium air gap between the glowing frosted underside lens and the top of the floating item",
+          "bar_count_and_color": "TWO identical Matte Black Pheeloa bars mounted side-by-side in perspective along the wall, BOTH mounted 100% FLUSH directly to the drywall by their narrow 112x55mm rear ends with ZERO vertical mounting plates behind them (matching the exact bar in the reference image!), each projecting 260mm outward into the room with a thin black rear power cord dropping down behind the dresser",
+          "underside_led_color": "Foreground left bar frosted underside glows warm coral-pink; further right bar frosted underside glows warm 3000K white",
+          "floating_items": "25mm (~1 inch) below the left bar floats an unbranded red/black/white colorblock leather high-top sneaker (100% plain white leather midfoot panel — ZERO swoosh); 25mm below the right bar floats an unbranded cream-and-tan leather high-top sneaker (100% plain leather panel — ZERO swoosh)"
+        },
+        "foreground_human_action": "In the bottom-left foreground close to the iPhone lens, the filmer’s real left hand holds a compact slim matte-black wireless LED remote pointed toward the closer wall bar with thumb resting on the cyan-blue color button",
+        "avoid": [
+          "NO vertical wall-sconce backplate or flange behind either bar",
+          "NO sideways horizontal bar",
+          "NO Nike swoosh or wings logo"
+        ]
+      },
+      "end_keyframe_json": {
+        "shot_id": "T02_END",
+        "edit_mode": "single_reference_in_place_foreground_edit_9x16",
+        "scene_preservation_lock": "Keep the exact 38-degree diagonal bedroom camera angle, eggshell drywall, BOTH flush outward Matte Black Pheeloa bars (zero flanges), both thin black rear cords, cluttered dark dresser (white cable, mug, keys, shoebox, rose bear), and window curtain 100% identical to this exact photo",
+        "foreground_changes": "Press the filmer’s thumb down onto the blue button of the black remote in the bottom-left foreground, change ONLY the closer left bar’s smooth frosted underside glow and soft wall light spill from warm coral-pink to vibrant electric cyan-blue (further right bar stays warm white), and rotate both floating unbranded sneakers slightly (~25 degrees) in mid-air at their 25mm gaps with ZERO Nike swoosh",
+        "avoid": [
+          "NO vertical wall-sconce flange",
+          "NO camera angle jump",
+          "NO Nike swoosh"
+        ]
+      },
+      "video_motion_json": {
+        "shot_id": "T02_BEDROOM_REMOTE_RGB_SWITCH",
+        "role": "raw_iphone_14_twin_bars_rgb_remote_click",
+        "start_s": 0,
+        "end_s": 6,
+        "camera": {
+          "device": "Apple iPhone 14 26mm 1x rear wide camera, raw unedited Camera Roll HEVC 30fps",
+          "motion": "Natural casual one-handed handheld micro-sway from fixed bedroom standing spot (38-degree diagonal wall angle, deep focus across foreground remote hand and cluttered dresser)"
+        },
+        "lighting": "Natural bedroom window daylight from right curtain; closer left bar underside transitions smoothly from warm coral-pink to electric cyan-blue LED glow at 1.2s",
+        "visual_action": "In the bottom-left foreground, the person’s thumb clicks down once on the blue button of the slim black wireless remote control and relaxes; immediately the closer left flush Matte Black wall bar’s smooth frosted bottom lens transitions from warm coral-pink glow to bright electric cyan-blue glow (casting soft cyan light across the textured drywall and top of the shoe) while both unbranded high-top sneakers hover effortlessly 25mm below the two wired flush wall bars with a slow gentle 18-degree mid-air drift above the dresser.",
+        "product_locks": {
+          "flush_bars_and_cords": "Both Matte Black bars stay 100% flush on drywall (zero vertical flanges) with both thin black rear cords stationary behind the cluttered dresser",
+          "ip_clean_shoes": "Both hovering sneakers keep 100% plain unbranded stitched leather side panels (max 18-degree gentle rotation — ZERO Nike swoosh, ZERO wings)"
+        },
+        "audio": "Raw iPhone bedroom room tone with one crisp tiny realistic plastic remote button click at 1.2s, subtle finger handling sound, zero music, zero speech.",
+        "avoid": [
+          "NO Nike swoosh or brand logo on either sneaker",
+          "NO wall-sconce backplates",
+          "NO sudden camera cuts"
+        ]
+      }
+    },
+    {
+      "shot_id": "T03_DESK_FINGER_TAP_360_SPIN",
+      "role": "creator_desk_toe_tap_spin",
+      "refs_start": [
+        "up_09d103c5c147"
+      ],
+      "start_s": 0,
+      "end_s": 6,
+      "start_keyframe_json": {
+        "shot_id": "T03_START",
+        "frame_type": "raw_iphone_14_video_start_frame_9x16",
+        "camera": {
+          "device": "Apple iPhone 14 rear main wide camera (26mm focal length, f/1.5, 1/1.9-inch mobile CMOS sensor)",
+          "camera_angle_lock": "38-degree three-quarter oblique handheld walk-up angle looking diagonally along the wall (matching the exact 3/4 perspective of the reference image — NEVER flat straight-on 0-degree perpendicular to the wall)",
+          "capture_pipeline": "Raw unedited Apple Camera Roll HEVC 1080p30 video frame, natural Smart HDR 4 auto-exposure, zero studio LUT",
+          "focus_and_dof": "Deep natural smartphone focus from foreground hand to textured drywall and furniture — ZERO fake portrait bokeh, ZERO DSLR blur",
+          "imperfect_human_framing": "Casual one-handed vertical 9:16 framing with subtle 1.2-degree off-level horizon tilt, visible drywall roller-paint orange-peel stipple, and subtle indoor shadow luminance micro-grain"
+        },
+        "environment_lived_in_details": {
+          "room": "Real lived-in apartment study/gaming desk corner in evening mixed light viewed at a 40-degree diagonal three-quarter angle along the wall",
+          "wall": "Matte warm-grey painted drywall with visible roller-paint orange-peel stipple",
+          "furniture_and_clutter": "Walnut desk surface below with authentic everyday clutter: dark chat/code monitor edge on the right (no brand logo), coiled grey keyboard cable on black desk mat, yellow sticky note, ceramic coffee mug, small lit amber jar candle, and plain silver USB hub (no Apple logo)"
+        },
+        "product_locks": {
+          "exact_geometry": "Exact 260mm long x 112mm wide x 55mm tall rounded-R16 cantilever wall bar from the reference image: its flat narrow 112x55mm back end sits 100% DIRECTLY FLUSH against the drywall with ZERO vertical wall-sconce mounting plate, ZERO wider flange, and ZERO bracket behind it (exactly like the reference image!), projecting 260mm straight outward into the room",
+          "smooth_underside_and_cord": "100% smooth hole-free glowing frosted bottom PMMA light diffuser lens, plus one thin 3mm matte power cord dropping straight down the drywall from the rear bottom corner behind the furniture",
+          "real_magnetic_gap": "Tight, physically accurate 24mm to 28mm (~1 inch) magnetic equilibrium air gap between the glowing frosted underside lens and the top of the floating item",
+          "bar_count_and_color": "1 Matte Black Pheeloa bar matching the reference image 100%: narrow 112x55mm flat rear face sitting DIRECTLY FLUSH against the grey drywall with ZERO vertical backplate flange behind it, rounded R16 front nose projecting 260mm straight outward over the desk, and thin black rear power cord dropping down behind the desk",
+          "underside_led_color": "Warm-white 3200K smooth hole-free frosted bottom diffuser lens casting soft downward light",
+          "floating_item": "1 sleek unbranded triple-black mesh-and-suede athletic sneaker with 100% plain smooth unbranded black side panels (ZERO stripes, ZERO swoosh, ZERO logos) floating motionless in empty mid-air with its top ankle collar 24mm (~1 inch) beneath the glowing frosted lens"
+        },
+        "foreground_human_action": "From the lower-left foreground, the filmer’s real left hand in a black cotton crewneck sleeve reaches up casually and touches the front rubber toe tip of the floating black sneaker lightly with one extended index finger",
+        "avoid": [
+          "NO tall vertical rectangular mounting plate behind the bar",
+          "NO sharp 90-degree front corners",
+          "NO ASICS stripes or Nike swoosh"
+        ]
+      },
+      "end_keyframe_json": {
+        "shot_id": "T03_END",
+        "edit_mode": "single_reference_in_place_foreground_edit_9x16",
+        "scene_preservation_lock": "Keep the exact 40-degree diagonal desk corner camera angle, warm-grey textured drywall, 100% flush rounded-R16 Matte Black outward Pheeloa bar (zero flange), thin black rear cord, monitor edge, coiled cable, yellow sticky note, mug, lit candle, and USB hub 100% identical to this exact photo",
+        "foreground_changes": "Lower and withdraw the person’s left hand/arm almost out of the bottom-left corner after tapping the shoe, and rotate the floating unbranded triple-black sneaker ~90 degrees horizontally in mid-air at the exact same 24mm hover gap beneath the glowing frosted lens (keeping 100% plain unbranded black side panels, ZERO stripes or swoosh)",
+        "avoid": [
+          "NO vertical mounting plate behind bar",
+          "NO camera angle jump",
+          "NO stripes or swoosh"
+        ]
+      },
+      "video_motion_json": {
+        "shot_id": "T03_DESK_FINGER_TAP_360_SPIN",
+        "role": "raw_iphone_14_creator_desk_toe_tap_spin",
+        "start_s": 0,
+        "end_s": 6,
+        "camera": {
+          "device": "Apple iPhone 14 26mm 1x rear wide camera, raw unedited Camera Roll HEVC 30fps",
+          "motion": "Authentic one-handed smartphone micro-jitter while standing beside the lived-in apartment desk (40-degree diagonal angle, deep smartphone focus across monitor, candle, mug, sticky note, and textured grey drywall)"
+        },
+        "lighting": "Evening apartment desk lighting: warm 3200K downward glow from the bar’s frosted lens, flickering amber glass candle flame on desk, and subtle cool chat-monitor glow on right",
+        "visual_action": "The person gives one gentle quick tap with their left index finger against the front rubber toe tip of the hovering triple-black sneaker, then immediately lowers and withdraws their hand cleanly out of the bottom-left corner of the frame; from that light tap, the unbranded triple-black suede-and-mesh sneaker glides smoothly into a frictionless horizontal rotation in empty mid-air 24mm beneath the flush Matte Black wall bar.",
+        "product_locks": {
+          "flush_bar_and_cord": "Rounded-R16 Matte Black bar stays 100% flush on grey drywall (zero flange) with thin black rear cord stationary",
+          "hover_gap": "Sneaker stays locked at a 24mm horizontal air plane beneath the glowing frosted lens without bobbing up or down",
+          "ip_clean_shoe": "Rotating triple-black sneaker maintains 100% plain unbranded matte-black suede and mesh panels on all sides (ZERO ASICS stripes, ZERO Nike swoosh, ZERO logos)"
+        },
+        "audio": "Quiet evening apartment desk room tone on iPhone mic (faint PC fan hum), one soft realistic fingertip rubber tap at 0.5s, subtle cotton sleeve rustle as hand drops away, zero music, zero speech.",
+        "avoid": [
+          "NO ASICS stripes or Nike swoosh on rotating black shoe",
+          "NO hand lingering on shoe after initial tap",
+          "NO fake background blur"
+        ]
+      }
+    },
+    {
+      "shot_id": "T04_HALLWAY_TOP_GAP_KNIFE_HAND_DUO",
+      "role": "skeptic_proof_top_gap_hand_pass_matte_white_photo",
+      "start_s": 0,
+      "end_s": 6,
+      "start_keyframe_json": {
+        "shot_id": "T04_START",
+        "frame_type": "raw_iphone_14_video_start_frame_9x16",
+        "camera": {
+          "device": "Apple iPhone 14 rear main wide camera (26mm focal length, f/1.5, 1/1.9-inch mobile CMOS sensor)",
+          "camera_angle_lock": "38-degree three-quarter oblique handheld walk-up angle looking diagonally along the wall (matching the exact 3/4 perspective of the reference image — NEVER flat straight-on 0-degree perpendicular to the wall)",
+          "capture_pipeline": "Raw unedited Apple Camera Roll HEVC 1080p30 video frame, natural Smart HDR 4 auto-exposure, zero studio LUT",
+          "focus_and_dof": "Deep natural smartphone focus from foreground hand to textured drywall and furniture — ZERO fake portrait bokeh, ZERO DSLR blur",
+          "imperfect_human_framing": "Casual one-handed vertical 9:16 framing with subtle 1.2-degree off-level horizon tilt, visible drywall roller-paint orange-peel stipple, and subtle indoor shadow luminance micro-grain"
+        },
+        "environment_lived_in_details": {
+          "room": "Real sunlit apartment hallway/living-room wall in natural morning window light viewed at a 38-degree diagonal three-quarter angle along the wall",
+          "wall": "Warm cream-white painted drywall with subtle roller stipple and an American ivory toggle light switch near the lower-left edge",
+          "furniture_and_clutter": "Natural oak entryway console table below holding lived-in household items: a small stack of opened paper mail envelopes, a ceramic dish with house keys, and a small terracotta pot with a trailing green pothos plant"
+        },
+        "product_locks": {
+          "exact_geometry": "Exact 260mm long x 112mm wide x 55mm tall rounded-R16 cantilever wall bar from the reference image: its flat narrow 112x55mm back end sits 100% DIRECTLY FLUSH against the drywall with ZERO vertical wall-sconce mounting plate, ZERO wider flange, and ZERO bracket behind it (exactly like the reference image!), projecting 260mm straight outward into the room",
+          "smooth_underside_and_cord": "100% smooth hole-free glowing frosted bottom PMMA light diffuser lens, plus one thin 3mm matte power cord dropping straight down the drywall from the rear bottom corner behind the furniture",
+          "real_magnetic_gap": "Tight, physically accurate 24mm to 28mm (~1 inch) magnetic equilibrium air gap between the glowing frosted underside lens and the top of the floating item",
+          "bar_count_and_color": "1 Matte White Pheeloa bar matching the reference image 100%: narrow 112x55mm flat rear face mounted DIRECTLY FLUSH against the cream drywall with ZERO vertical backplate flange, rounded R16 front nose projecting 260mm straight outward perpendicular from the wall, smooth warm-white 3000K frosted bottom lens, and thin white rear power cord dropping straight down behind the oak console",
+          "floating_item": "Floating motionless in empty mid-air 30mm (~1.2 inches) directly beneath the Matte White bar’s glowing frosted bottom lens is a crystal-clear bevel-edged 4x6 acrylic photo block containing a bright candid park snapshot of a happy golden retriever dog sitting on green grass"
+        },
+        "foreground_human_action": "Reaching up naturally from the bottom-left foreground in a casual oatmeal knit sleeve, the filmer slides their flat open left hand (palm facing down, fingers held flat together) horizontally into the LEFT side of the 30mm empty top air gap directly BETWEEN the Matte White bar’s glowing frosted bottom lens and the top edge of the floating 4x6 golden retriever acrylic photo block (hand does NOT touch the bar or the acrylic block)",
+        "avoid": [
+          "NO sideways horizontal wall sconce",
+          "NO vertical backplate flange",
+          "NO object floating above the bar (photo block MUST float BELOW the bar)",
+          "NO disembodied horizontal zombie arm"
+        ]
+      },
+      "end_keyframe_json": {
+        "shot_id": "T04_END",
+        "edit_mode": "single_reference_in_place_foreground_edit_9x16",
+        "scene_preservation_lock": "Keep the exact 38-degree diagonal sunlit apartment wall camera angle, ivory toggle light switch, flush outward Matte White rounded-R16 Pheeloa bar (zero flange), thin white rear power cord, and oak console table (mail stack, key dish, terracotta pothos plant) 100% identical to this exact photo",
+        "foreground_changes": "Slide the filmer’s flat palm-down left hand smoothly across to the RIGHT/FAR side of the 30mm empty top air gap between the Matte White bar’s glowing frosted bottom lens and the top edge of the floating 4x6 golden retriever acrylic photo block—proving 100% zero fishing line or wires—while the floating 4x6 dog photo block rotates gently ~20 degrees in mid-air below",
+        "avoid": [
+          "NO camera angle jump",
+          "NO flange behind bar",
+          "NO wires or strings"
+        ]
+      },
+      "video_motion_json": {
+        "shot_id": "T04_HALLWAY_TOP_GAP_KNIFE_HAND_DUO",
+        "role": "raw_iphone_14_top_airgap_no_strings_white_photo",
+        "start_s": 0,
+        "end_s": 6,
+        "camera": {
+          "device": "Apple iPhone 14 26mm 1x rear wide camera, raw unedited Camera Roll HEVC 30fps",
+          "motion": "Natural casual one-handed smartphone micro-sway in sunlit apartment hallway (38-degree diagonal wall angle, deep focus across oatmeal sweater sleeve, floating dog photo block, light switch, mail stack, keys, and pothos plant)"
+        },
+        "lighting": "Natural morning window daylight across cream textured drywall with warm 3000K downward glow from the flush Matte White bar’s smooth frosted lens",
+        "visual_action": "The filmer slides their flat palm-down left hand (oatmeal knit sweater sleeve, fingers held flat together) smoothly horizontally forward all the way through the 30mm empty top air gap directly between the flush Matte White bar’s glowing frosted bottom lens and the top edge of the floating 4x6 golden retriever acrylic photo block, then withdraws their hand smoothly back out to the lower-left—proving 100% zero fishing line or wires while the clear 4x6 dog photo block hovers steadily and rotates gently 20 degrees in empty mid-air.",
+        "product_locks": {
+          "flush_bar_and_cord": "Rounded-R16 Matte White bar stays 100% flush on cream drywall (zero flange) with thin white rear cord stationary",
+          "photo_block_stability": "Clear 4x6 bevel-edged golden retriever acrylic photo block floats steadily 30mm below the bar without touching the passing hand or dropping"
+        },
+        "audio": "Quiet sunlit apartment morning room tone on iPhone mic, soft knit-sweater sleeve movement sound, zero music, zero speech.",
+        "avoid": [
+          "NO hand colliding with acrylic photo block or bar",
+          "NO wires or strings",
+          "NO camera cuts"
+        ]
+      }
+    }
+  ]
+}
