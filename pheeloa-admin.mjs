@@ -300,12 +300,12 @@ function renderOverviewTab(d) {
       <div class="phl-card" style="margin:0;">
         <div class="phl-kpi-label">Real Live Orders</div>
         <div class="phl-kpi-val">${m.realOrdersCount || 0}</div>
-        <div class="phl-kpi-note">$0 fake sample rows &middot; isolated Pheeloa ledger</div>
+        <div class="phl-kpi-note">${m.stripeTestOrdersCount ? `${m.stripeTestOrdersCount} verified Test order ($${Number(m.stripeTestVerifiedUsd || 0).toFixed(2)} PAID)` : "$0 fake sample rows &middot; isolated Pheeloa ledger"}</div>
       </div>
       <div class="phl-card" style="margin:0;">
         <div class="phl-kpi-label">Real Gross Revenue</div>
         <div class="phl-kpi-val">$${Number(m.grossRevenueUsd || 0).toFixed(2)}</div>
-        <div class="phl-kpi-note">${v.stripeSecretConfigured ? "Stripe Live Connected" : "Awaiting Stripe Vault Key"}</div>
+        <div class="phl-kpi-note">${v.stripeLiveConfigured ? `Stripe Test + Live Keys Vaulted (mode=${m.activeCheckoutMode || "test"})` : (v.stripeSecretConfigured ? "Stripe Test Connected" : "Awaiting Stripe Vault Key")}</div>
       </div>
       <div class="phl-card" style="margin:0;">
         <div class="phl-kpi-label">Pilot Batch MOQ</div>
@@ -658,7 +658,7 @@ async function boot() {
     document.getElementById("pheeloaMain").innerHTML = `
       <div class="phl-card">
         <h3>Standalone 24/7 Pheeloa Tools Ready Over 5G</h3>
-        <p style="color:var(--muted);">Open the <a href="/ads.html"><strong>V5.4 Raw-iPhone JSON-Prompted 9:16 UGC Ad Vault (/ads.html)</strong></a>, the <a href="/teardown.html"><strong>41-Piece Interactive 3D Factory Teardown (/teardown.html)</strong></a>, or the <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7 on your phone or PC.</p>
+        <p style="color:var(--muted);">Open the <a href="/ads.html"><strong>V7.0 Outward-Bar Multi-Object 9:16 Maglev UGC Ad Vault (/ads.html)</strong></a>, the <a href="/teardown.html"><strong>41-Piece Interactive 3D Factory Teardown (/teardown.html)</strong></a>, or the <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7 on your phone or PC. Verified Stripe Test Order: <code>cs_test_b0qb...</code> (1&times; 4-Bar Collector Vault Bundle &middot; $249.20 USD PAID &middot; $0 Live charged; both Test + Live Stripe links ready).</p>
       </div>
     `;
   }
