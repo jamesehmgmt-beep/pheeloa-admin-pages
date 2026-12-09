@@ -1,4 +1,4 @@
-import { mountPheeloa3DViewer } from "/media/pheeloa-3d/pheeloa-3d-viewer.mjs?v=6";
+import { mountPheeloa3DViewer } from "/media/pheeloa-3d/pheeloa-3d-viewer.mjs?v=7";
 
 let API_BASE = "";
 let LOCK_TOKEN = localStorage.getItem("pheeloa_admin_lock_token") || "";
@@ -122,10 +122,29 @@ function renderWorkshopTab(d) {
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <a class="phl-btn phl-btn-accent" href="/workshop.html" target="_blank" rel="noopener">&#128424; Open Printable Build Spec Sheet &nearr;</a>
-          <a class="phl-btn" href="https://pheeloa.com/media/pheeloa-3d/studio.html?v=6" target="_blank" rel="noopener">Fullscreen 3D CAD &nearr;</a>
+          <a class="phl-btn" href="/media/pheeloa-3d/studio.html?v=7" target="_blank" rel="noopener">Fullscreen 3D CAD &nearr;</a>
         </div>
       </div>
       <div id="phlAdmin3dMount"></div>
+    </div>
+
+    <div class="phl-card">
+      <div class="phl-kpi-label">How One Bar Floats Both a 90g Plushie &amp; a 700g Sneaker Without Slamming or Overheating</div>
+      <h2 style="margin:4px 0 8px;">How Magnet Strength Changes Across Light &amp; Heavy Objects (3 Simple Controls)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;font-size:13.4px;line-height:1.58;color:#27272a;">
+        <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:12px;">
+          <strong>1. Big Jumps — Snap 1 to 4 Hidden Coin Magnets Inside the Item:</strong><br>
+          Magnetic pull takes two sides (bar magnet &times; item magnet). For a 90 g plushie, tuck in <strong>1 tiny 12 mm button magnet</strong> for a gentle lift so it never slams upward. For heavier items, click <strong>1, 2, 3, or 4 nickel-sized 22 mm coin magnets</strong> together inside the frame slot or shoe heel (2 coins = 2&times; pull, 3 coins = 3&times; pull, 4 coins = 4&times; pull).
+        </div>
+        <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:10px;padding:12px;">
+          <strong>2. In-Between Weights (&plusmn;80 g) — Turn the Rear Thumbwheel Dial:</strong><br>
+          If your shoe weighs 490 g (between 2 and 3 coins), turn the small dial on the back wall edge of the bar. That moves the hover height between <strong>24.0 mm</strong> (lower = gentler pull) and <strong>19.5 mm</strong> (4.5 mm closer = <strong>2.29&times; stronger pull</strong>), matching any exact weight at <strong>0 Watts</strong> of heat.
+        </div>
+        <div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:12px;">
+          <strong>3. Automatic Mid-Air Lock (20,000&times;/sec) — 4 Copper Coils:</strong><br>
+          Once the coin stack + rear dial carry ~94% of the weight passively, the bottom Hall distance sensor checks the gap 20,000 times/sec and pulses micro-currents into the 4 copper coils inside the bar—freezing the object motionless in mid-air while staying cool (&lt;38 &deg;C).
+        </div>
+      </div>
     </div>
 
     <div class="phl-card">
