@@ -372,7 +372,63 @@ function renderFactoriesTab(d) {
 
 function renderPhonesTab(d) {
   const phSheet = (d.spreadsheets || []).find((s) => s.id === "phones_5g_accounts");
+  const v5Ads = [
+    {
+      id: "AD-01",
+      title: "Sneakerhead Wall-Magic Reveal (13.5s)",
+      mp4: "/media/v5-launch-ads/AD01_Pheeloa_V52_SneakerWallMagic_9x16.mp4",
+      poster: "/media/v5-launch-ads/AD01_poster.jpg",
+      hook: "Nobody believes this wall shelf is real until they walk past it",
+      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad01_sneaker_wall_magic"
+    },
+    {
+      id: "AD-02",
+      title: "41-Piece CAD Engineering Proof (16.0s)",
+      mp4: "/media/v5-launch-ads/AD02_Pheeloa_V52_41PieceEngineeringProof_9x16.mp4",
+      poster: "/media/v5-launch-ads/AD02_poster.jpg",
+      hook: "Everyone in the comments says it's fishing line—here's all 41 pieces inside.",
+      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=organic_paid&utm_campaign=pheeloa_v52_launch&utm_content=ad02_41piece_engineering_proof"
+    },
+    {
+      id: "AD-03",
+      title: "+$19 Floating 4x6 Family Photo Gift (12.0s · 100% Paid-Ad Safe)",
+      mp4: "/media/v5-launch-ads/AD03_Pheeloa_V52_FloatingFamilyPhotoGift_9x16.mp4",
+      poster: "/media/v5-launch-ads/AD03_poster.jpg",
+      hook: "The wall gift that makes every guest stop mid-sentence",
+      utm: "https://pheeloa.com/?utm_source=instagram&utm_medium=reels&utm_campaign=pheeloa_v52_launch&utm_content=ad03_floating_family_photo_gift"
+    },
+    {
+      id: "AD-04",
+      title: "5G Phone Hybrid B-Roll Stitch Cut (10.5s)",
+      mp4: "/media/v5-launch-ads/AD04_Pheeloa_V52_5GPhoneHybridBRoll_9x16.mp4",
+      poster: "/media/v5-launch-ads/AD04_poster.jpg",
+      hook: "Wait till you see the family photo version at the end 👀",
+      utm: "https://pheeloa.com/?utm_source=tiktok&utm_medium=5g_phone_hybrid&utm_campaign=pheeloa_v52_launch&utm_content=ad04_5g_hybrid_broll"
+    }
+  ];
   return `
+    <div class="phl-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+        <div>
+          <div class="phl-kpi-label">Pheeloa V5.2 Vertical 9:16 Launch Batch (1080&times;1920 @ 30fps &middot; Stereo Room Audio &middot; $0 Spent)</div>
+          <h2 style="margin:4px 0;">4 Ready-to-Post V5.2 Launch Videos (Save Directly on Your 5G Phones)</h2>
+        </div>
+        <a class="phl-btn phl-btn-primary" href="/ads.html" target="_blank" rel="noopener">&#128241; Open Fullscreen 5G Phone Ad Vault (/ads.html) &nearr;</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
+        ${v5Ads.map((a) => `
+          <div class="phl-calc-box" style="display:flex;flex-direction:column;gap:8px;">
+            <strong style="font-size:13px;">${esc(a.id)} &middot; ${esc(a.title)}</strong>
+            <video controls playsinline preload="metadata" poster="${esc(a.poster)}" src="${esc(a.mp4)}" style="width:100%;aspect-ratio:9/16;border-radius:8px;background:#0d1117;object-fit:cover;"></video>
+            <div style="font-size:12px;color:#3f3f46;"><strong>Hook:</strong> ${esc(a.hook)}</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="phl-btn phl-btn-primary" style="flex:1;justify-content:center;font-size:12px;" href="${esc(a.mp4)}" download>&#8681; .MP4</a>
+              <button type="button" class="phl-btn copy-utm-btn" style="flex:1;justify-content:center;font-size:12px;" data-utm="${esc(a.utm)}">Copy UTM</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
     <div class="phl-card">
       <div class="phl-kpi-label">Physical Phone 5G Video Creation &amp; Anti-Shadowban Protocol</div>
       <h2 style="margin:4px 0 8px;">Shoot &amp; Post From Your Physical Phones (Wi-Fi OFF &middot; 5G SIM Only)</h2>
@@ -601,8 +657,8 @@ async function boot() {
   } catch (e) {
     document.getElementById("pheeloaMain").innerHTML = `
       <div class="phl-card">
-        <h3>Connecting to Isolated Pheeloa Backend...</h3>
-        <p style="color:var(--muted);">Open the standalone <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7, or start the local Pheeloa server to stream live supplier &amp; spreadsheet data.</p>
+        <h3>Standalone 24/7 Pheeloa Tools Ready Over 5G</h3>
+        <p style="color:var(--muted);">Open the <a href="/ads.html"><strong>V5.2 9:16 Launch Ad Vault (/ads.html)</strong></a>, the <a href="/teardown.html"><strong>47-Piece Interactive 3D Factory Teardown (/teardown.html)</strong></a>, or the <a href="/workshop.html"><strong>Illustrated Workshop &amp; Build Spec Sheet (/workshop.html)</strong></a> anytime 24/7 on your phone or PC.</p>
       </div>
     `;
   }
