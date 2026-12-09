@@ -116,13 +116,27 @@ function renderWorkshopTab(d) {
     <div class="phl-card">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
         <div>
-          <div class="phl-kpi-label">Interactive 3D Engineering CAD v6 &middot; 100% Hidden Internal Magnet</div>
-          <h2 style="margin:4px 0;">How Pheeloa Works &amp; How It Is Built Inside (Zero Magnet on Bottom)</h2>
-          <p style="margin:4px 0 0;color:var(--muted);font-size:13.5px;">Click <strong>3. Build Workshop (Layers)</strong> or <strong>2. Inside X-Ray</strong> below to inspect how the 4 copper coils, permanent N52 upward safety ring magnet, Hall sensor, and silent 360&deg; micro spin blower sit <strong>100% sealed inside above a solid continuous frosted light lens</strong>.</p>
+          <div class="phl-kpi-label">Blender 5.3.1 &rarr; cth9191/blender-to-web Factory CAD (V5.2 · 0 Clashes · 0 Floating Parts)</div>
+          <h2 style="margin:4px 0;">Every Single Physical Piece (P01&ndash;P40b) — Click, Isolate &amp; Explode Live in 3D</h2>
+          <p style="margin:4px 0 0;color:var(--muted);font-size:13.5px;">Audited by an independent Physics &amp; Structural Inspector: <strong>6063-T5 aluminum cantilever spine</strong> (<code>0.04 mm</code> deflection), <strong>6061-T6 wall cleat</strong> + <strong>2&times; #10 zinc drywall anchors</strong> (<code>5.46&times;</code> static SF), <strong>OD 60&times;ID 24&times;15 mm N52 ring</strong>, <strong>420T AWG24 coaxial copper coil</strong>, <strong>STM32 Auto-Zero Current Loop</strong>, and <strong>100% solid flush frosted PMMA lens</strong>.</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a class="phl-btn phl-btn-accent" href="/workshop.html" target="_blank" rel="noopener">&#128424; Open Printable Build Spec Sheet &nearr;</a>
-          <a class="phl-btn" href="/media/pheeloa-3d/studio.html?v=7" target="_blank" rel="noopener">Fullscreen 3D CAD &nearr;</a>
+          <a class="phl-btn phl-btn-primary" href="/teardown.html" target="_blank" rel="noopener">&#128297; Fullscreen 41-Piece Teardown &nearr;</a>
+          <a class="phl-btn phl-btn-accent" href="/workshop.html" target="_blank" rel="noopener">&#128424; Printable Build Spec &nearr;</a>
+        </div>
+      </div>
+      <iframe src="/media/pheeloa-3d/teardown.html?v=1&embed=1&h=520" title="Pheeloa V5.2 41-Piece Factory Teardown" style="width:100%;height:680px;border:1px solid #d6d3cd;border-radius:12px;background:#0d1117;display:block;"></iframe>
+    </div>
+
+    <div class="phl-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+        <div>
+          <div class="phl-kpi-label">Live Float &amp; Weight-Strength Simulator (45 g &ndash; 779 g Verified)</div>
+          <h2 style="margin:4px 0;">Test Different Floating Objects &amp; Hidden Coin Stacks</h2>
+          <p style="margin:4px 0 0;color:var(--muted);font-size:13.5px;">Click <strong>Plush 90g (Mini)</strong> &rarr; <strong>4&times;6 Photo 222g (1 Coin)</strong> &rarr; <strong>Dunk Low 338g (2 Coins)</strong> &rarr; <strong>Jordan 477g (3 Coins)</strong> &rarr; <strong>Size 14 650g (4 Coins)</strong> to see the hidden coin stack &amp; auto-zero gap.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="phl-btn" href="/media/pheeloa-3d/studio.html?v=7" target="_blank" rel="noopener">Fullscreen Float Simulator &nearr;</a>
         </div>
       </div>
       <div id="phlAdmin3dMount"></div>
