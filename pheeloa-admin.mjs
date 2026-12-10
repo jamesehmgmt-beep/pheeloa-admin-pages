@@ -220,12 +220,39 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-WATCH-CUFF</code></td>
-              <td style="padding:8px;"><strong>Rear-Clasp Watch Floating Showcase Harness</strong><br><span style="color:#64748b;">Top-Arch Ø30×16 mm Socket + 1.2 mm Permalloy-80 Shield (&lt;5 Gauss at Dial)</span></td>
-              <td style="padding:8px;"><strong>76 × 54 × 42 mm</strong><br>(2.99 × 2.13 × 1.65 in)</td>
-              <td style="padding:8px;"><strong>104 g</strong> (3.67 oz)</td>
-              <td style="padding:8px;"><strong>105 × 85 × 72 mm</strong><br><strong>144 g</strong> (5.08 oz)</td>
-              <td style="padding:8px;">48 pcs · 445×275×240 mm · 7.1 kg</td>
+              <td style="padding:8px;"><strong>Centered-Top-Magnet Watch Floating Showcase Pod</strong><br><span style="color:#64748b;">Clear Acrylic Pod + Charcoal Cushion + Centered Top-Roof Ø30×16 mm Cup &amp; Permalloy-80 Shield (&lt;5 Gauss at Dial)</span></td>
+              <td style="padding:8px;"><strong>92 × 78 × 96 mm</strong><br>(3.62 × 3.07 × 3.78 in)</td>
+              <td style="padding:8px;"><strong>142 g</strong> (5.01 oz)</td>
+              <td style="padding:8px;"><strong>120 × 105 × 122 mm</strong><br><strong>195 g</strong> (6.88 oz)</td>
+              <td style="padding:8px;">36 pcs · 495×335×385 mm · 7.8 kg</td>
               <td style="padding:8px;"><strong>$16.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-GAME-CRADLE</code></td>
+              <td style="padding:8px;"><strong>Wireless Gaming Controller Floating Top-Arch Cradle</strong><br><span style="color:#64748b;">Anodized Matte-Black Aluminum &amp; Silicone Center-Bridge Cradle + Centered Top Ø30×16 mm Cup &amp; 2× N52 Discs</span></td>
+              <td style="padding:8px;"><strong>148 × 92 × 86 mm</strong><br>(5.83 × 3.62 × 3.39 in)</td>
+              <td style="padding:8px;"><strong>94 g</strong> (3.32 oz)</td>
+              <td style="padding:8px;"><strong>165 × 110 × 100 mm</strong><br><strong>145 g</strong> (5.11 oz)</td>
+              <td style="padding:8px;">36 pcs · 515×350×320 mm · 5.9 kg</td>
+              <td style="padding:8px;"><strong>$18.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-FAITH-PRISM</code></td>
+              <td style="padding:8px;"><strong>3D Crystal-Etched Devotional Nightlight Floating Block</strong><br><span style="color:#64748b;">Bevel-Edged Optical Crystal Prism + Subsurface 3D Good Shepherd Etching + 1× Centered Flush Top Ø22×6 mm N52 Magnet</span></td>
+              <td style="padding:8px;"><strong>80 × 50 × 115 mm</strong><br>(3.15 × 1.97 × 4.53 in)</td>
+              <td style="padding:8px;"><strong>240 g</strong> (8.47 oz)</td>
+              <td style="padding:8px;"><strong>115 × 85 × 145 mm</strong><br><strong>305 g</strong> (10.76 oz)</td>
+              <td style="padding:8px;">24 pcs · 365×275×310 mm · 7.9 kg</td>
+              <td style="padding:8px;"><strong>$24.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-CUBE-VITRINE</code></td>
+              <td style="padding:8px;"><strong>Crystal-Clear Magnetic Collector Display Cube</strong><br><span style="color:#64748b;">Clear Acrylic Vitrine + Flush Charcoal Snap Base + Centered Top-Roof Ø30×16 mm Cup &amp; 3× N52 Discs</span></td>
+              <td style="padding:8px;"><strong>108 × 108 × 118 mm</strong><br>(4.25 × 4.25 × 4.65 in)</td>
+              <td style="padding:8px;"><strong>245 g</strong> (8.64 oz)</td>
+              <td style="padding:8px;"><strong>135 × 135 × 145 mm</strong><br><strong>315 g</strong> (11.11 oz)</td>
+              <td style="padding:8px;">24 pcs · 425×290×455 mm · 8.2 kg</td>
+              <td style="padding:8px;"><strong>$22.00</strong></td>
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-MAXMAG-PRO</code></td>
