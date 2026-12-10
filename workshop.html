@@ -25,7 +25,7 @@
       </div>
       <div class="phl-actions">
         <a class="phl-btn" href="/">&larr; Pheeloa Admin</a>
-        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">&#128297; 41-Piece 3D Teardown &nearr;</a>
+        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">&#128297; 47-Piece 3D Teardown &nearr;</a>
         <button class="phl-btn phl-btn-accent" type="button" onclick="window.print()">&#128424; Print / Save as PDF</button>
         <a class="phl-btn phl-btn-primary" href="https://pheeloa.com" target="_blank" rel="noopener">Live Storefront &nearr;</a>
       </div>
@@ -53,8 +53,8 @@
         <div class="phl-workshop-body">
           <h3>Step 1: What Goes Inside the 260 mm Wall Bar (Top &rarr; Bottom)</h3>
           <p><strong>Layer 1 (Top):</strong> Matte Black or Matte White outer shell (260 &times; 112 &times; 55 mm, zero front ports).<br>
-          <strong>Layer 2 (Rear Bay):</strong> DC 12V/2A rear USB-C input + 20 kHz Hall-PID control PCB + $0.05 rear rotary weight-trim thumbwheel.<br>
-          <strong>Layer 3 (Outer Third, 198 mm out):</strong> 1 permanent &Oslash;48 mm N52 ring magnet (~94% free passive lift) + wound copper stabilization coils + bottom-center SS49E Hall sensor + tiny 20&times;20&times;6 mm 5V silent micro spin-assist blower + perimeter RGBIC LED rails.<br>
+          <strong>Layer 2 (Rear Bay):</strong> DC 12V/2A rear USB-C input + 20 kHz Hall-PID control PCB + STM32F030 Auto-Zero current-trim MCU (zero manual rear dial).<br>
+          <strong>Layer 3 (Outer Third, 198 mm out):</strong> 1 permanent &Oslash;60&times;&Oslash;24&times;15 mm N52 ring magnet (267.2 g, ~99% free passive lift) + 3 mm Q235 steel yoke + 420-turn AWG24 coaxial copper coil + dual differential DRV5055A4 Hall sensors + tiny 20&times;20&times;6 mm 5V silent micro spin-assist blower + perimeter RGBIC LED rails.<br>
           <strong>Layer 4 (Bottom Face):</strong> <strong>Solid, continuous, hole-free 2.4 mm frosted PMMA optical diffuser lens</strong> sealing all magnets completely inside (zero black puck on the bottom).</p>
         </div>
       </article>
@@ -64,7 +64,7 @@
         <div class="phl-workshop-body">
           <h3>Step 2: How Active Electromagnetic Balance Freezes the 22 mm Air Gap</h3>
           <p>Two permanent magnets alone can never float stably (Earnshaw's Theorem—they either drop or slam together). Pheeloa solves this with two teamed forces:<br>
-          <strong>1. Passive Lift (0 Watts):</strong> The internal N52 ring magnet pulls upward against gravity, carrying ~94% of the shoe's dead weight without heat.<br>
+          <strong>1. Passive Lift (0 Watts):</strong> The internal N52 ring magnet pulls upward against gravity, carrying ~99% of the shoe's dead weight without heat.<br>
           <strong>2. Active 20,000 Hz Hall-PID Micro-Pulses:</strong> The tiny Hall sensor reads the hidden shoe magnet's distance 20,000 times/sec. If the shoe sinks 0.1 mm, the copper coils pulse upward pull; if it rises 0.1 mm, they ease off—locking it motionless in mid-air while the micro-blower nudges a gentle 360&deg; showroom spin.</p>
         </div>
       </article>
@@ -74,9 +74,9 @@
         <div class="phl-workshop-body">
           <h3>Step 3: Hidden Recessed Inner Magnet Cup — 100% Inside Item, Zero Magnet Slip &amp; Zero Outside Clips</h3>
           <p>Why magnets never slip apart and never show on the outside (zero glue, zero external plastic pods):<br>
-          &bull; <strong>90&deg; Straight-Vertical Sneakers (260&ndash;779 g):</strong> Nest <strong>3 to 4 &Oslash;22&times;3 mm silver N52 discs</strong> inside the Recessed Inner Cup's raised circular wall (sideways magnet slip is physically impossible) and slip it <strong>inside the back heel cavity</strong>—upward magnetic pull pins the cup tightly against the inner heel roof!<br>
-          &bull; <strong>Wristwatches (140&ndash;240 g):</strong> Clasp the bracelet closed and nestle the sleek silver Recessed Inner Cup <strong>inside the upper 12-o'clock curve of the closed bracelet loop</strong> (visible inside the band circle, zero pods outside).<br>
-          &bull; <strong>Collectible Plushies &amp; 4&times;6 Acrylic Photos (45&ndash;240 g):</strong> Tuck <strong>1 silver N52 disc</strong> 100% hidden inside the plushie's hat/seam or flush inside the acrylic block's top inner slot.</p>
+          &bull; <strong>Collectible Plushies (1 Disc · 45&ndash;160 g):</strong> Tuck <strong>1 &Oslash;22&times;3 mm silver N52 disc</strong> 100% hidden inside the plushie's beanie or seam.<br>
+          &bull; <strong>Wristwatches &amp; 4&times;6 Acrylic Photos (2 Discs · 160&ndash;300 g):</strong> Clasp the watch bracelet closed around the 2-disc Recessed Inner Cup (175 g) or slide 2 discs flush inside the acrylic block's top slot (222 g).<br>
+          &bull; <strong>90&deg; Straight-Vertical Sneakers (3 Discs: 300&ndash;540 g · 4 Discs: 540&ndash;779 g):</strong> Nest <strong>3 to 4 &Oslash;22&times;3 mm silver N52 discs</strong> inside the Recessed Inner Cup's raised circular wall and slip it <strong>inside the back heel cavity</strong>—upward magnetic pull pins the cup tightly against the inner heel roof!</p>
         </div>
       </article>
 
@@ -84,8 +84,8 @@
         <img class="phl-workshop-img" src="/media/pheeloa/07_Setup_WallMount_Safety_1x1.jpg" alt="60-second wall mount and power-off upward safety catch">
         <div class="phl-workshop-body">
           <h3>Step 4: Cantilever Wall Fasteners (Zero Liquid Glue) &amp; Power-Off Upward Catch</h3>
-          <p>&bull; <strong>40&ndash;420 g Items:</strong> Peel and press the 108 &times; 52 mm slide-lock wall plate using its <strong>4&times; factory pre-applied dry 3M VHB pull-tab strips</strong> (+4 spare strips in box; zero liquid glue tubes shipped).<br>
-          &bull; <strong>420&ndash;750 g Heavy Sneakers:</strong> Add the included <strong>2&times; #8 &times; 1-1/2&Prime; (M4.2&times;38 mm) 304SS Pan-Head Screws &amp; #8 Self-Drilling Threaded Auger Drywall Anchors</strong> (&gt;10&times; static &amp; 4.6&times; bump safety).<br>
+          <p>&bull; <strong>Smooth Tile/Glass (&le;350 g Items):</strong> Peel and press the 108 &times; 52 mm 6061-T6 slide-lock wall cleat using its <strong>4&times; dry 3M VHB foam strips</strong> (zero liquid glue tubes shipped).<br>
+          &bull; <strong>Painted Drywall &amp; Heavy Sneakers (up to 779 g):</strong> Secure the 6061-T6 cleat with the included <strong>2&times; #10 &times; 1-1/2&Prime; (M4.8&times;38 mm) Pan-Head Screws &amp; Heavy-Duty Self-Drilling Zinc Auger Drywall Anchors</strong> (<code>400 N / 90 lbf</code> pair = <code>5.46&times;</code> static safety factor, installs with a hand screwdriver or cordless driver).<br>
           &bull; <strong>Power Outage Safety:</strong> If electricity ever cuts out, the permanent internal N52 magnet pulls your sneaker gently <strong>UPWARD</strong> against the smooth frosted bottom lens—it never drops to the floor.</p>
         </div>
       </article>
@@ -106,11 +106,10 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Tier 0 (Micro)</strong></td><td>40 &ndash; 140 g</td><td>0.09 &ndash; 0.31 lb (1.4&ndash;4.9 oz)</td><td>1&times; &Oslash;12&times;3 mm N42 Hidden Micro-Magnet</td><td>4&times; Pre-Applied Dry 3M VHB Alone</td><td>Mini plushies, PSA 10 slabs, Sonny Angel, ring box</td></tr>
-            <tr><td><strong>Tier 1 (1 Disc)</strong></td><td>140 &ndash; 260 g</td><td>0.31 &ndash; 0.57 lb (4.9&ndash;9.2 oz)</td><td>1&times; &Oslash;22&times;3 mm N52 Disc Hidden Inside</td><td>4&times; Pre-Applied Dry 3M VHB Alone</td><td>4&times;6 Acrylic Family Photo (240 g), Jellycat, Labubu</td></tr>
-            <tr><td><strong>Tier 2 (2 Discs)</strong></td><td>260 &ndash; 420 g</td><td>0.57 &ndash; 0.93 lb (9.2&ndash;14.8 oz)</td><td>2&times; &Oslash;22&times;3 mm N52 Discs in Heel/Collar Cup</td><td>4&times; Pre-Applied Dry 3M VHB Alone</td><td>Dunk Lows, Women's sneakers, PS5 controller, cologne</td></tr>
-            <tr><td><strong>Tier 3 (3 Discs)</strong></td><td>420 &ndash; 580 g</td><td>0.93 &ndash; 1.28 lb (14.8&ndash;20.5 oz)</td><td>3&times; &Oslash;22&times;3 mm N52 Discs in Heel/Collar Cup</td><td>3M VHB + 2&times; #8 Pan-Head Auger Screws</td><td>Men's Jordan 1 / Jordan 4 (460&ndash;560 g), 1:18 diecast</td></tr>
-            <tr><td><strong>Tier 4 (4 Discs)</strong></td><td>580 &ndash; 750 g</td><td>1.28 &ndash; 1.65 lb (20.5&ndash;26.5 oz)</td><td>4&times; &Oslash;22&times;3 mm N52 Discs in Heel/Collar Cup</td><td>3M VHB + 2&times; #8 Pan-Head Auger Screws</td><td>Men's Size 14 High-Tops, Bearbrick 400%, glass trophy</td></tr>
+            <tr><td><strong>1 Disc</strong></td><td>45 &ndash; 160 g</td><td>0.10 &ndash; 0.35 lb (1.6&ndash;5.6 oz)</td><td>1&times; &Oslash;22&times;3 mm N52 Disc in Recessed Cup</td><td>4&times; Dry 3M VHB (tile/glass) or #10 Zinc Auger</td><td>Collectible fleece plushies (110 g), PSA slabs, mini figures</td></tr>
+            <tr><td><strong>2 Discs</strong></td><td>160 &ndash; 300 g</td><td>0.35 &ndash; 0.66 lb (5.6&ndash;10.6 oz)</td><td>2&times; &Oslash;22&times;3 mm N52 Discs in Watch Loop / Slot</td><td>4&times; Dry 3M VHB (tile/glass) or #10 Zinc Auger</td><td>Steel wristwatches (175 g), 4&times;6 Acrylic Photo Block (222 g)</td></tr>
+            <tr><td><strong>3 Discs</strong></td><td>300 &ndash; 540 g</td><td>0.66 &ndash; 1.19 lb (10.6&ndash;19.0 oz)</td><td>3&times; &Oslash;22&times;3 mm N52 Discs in Heel Roof Cup</td><td>6061-T6 Cleat + 2&times; #10 Screws &amp; Zinc Auger (400 N)</td><td>Low-top &amp; mid-top sneakers (360&ndash;510 g), controllers</td></tr>
+            <tr><td><strong>4 Discs</strong></td><td>540 &ndash; 779 g</td><td>1.19 &ndash; 1.72 lb (19.0&ndash;27.5 oz)</td><td>4&times; &Oslash;22&times;3 mm N52 Discs in Heel Roof Cup (+2 spares)</td><td>6061-T6 Cleat + 2&times; #10 Screws &amp; Zinc Auger (400 N)</td><td>High-top sneakers up to Men's Size 14 (540&ndash;779 g)</td></tr>
           </tbody>
         </table>
       </div>

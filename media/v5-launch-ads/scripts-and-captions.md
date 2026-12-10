@@ -23,7 +23,7 @@ All 4 vertical `9:16` (`720×1280 @ 30fps`, `-16 LUFS` real room audio, `+fastst
 - **Caption + Hashtags:** 1 small silver N52 disc tucks 100% hidden inside the plushie hat so nothing shows on the outside—just 22mm of pure empty air and a springy magnetic bounce. Add 3–4 discs into the Recessed Inner Cup to float a 779g high-top sneaker. Matte White & Matte Black live at pheeloa.com #plushies #roomdecor #plushyflow #tiktokmademebuyit #pheeloa
 - **Tracking UTM:** `https://pheeloa.com/?utm_source=tiktok&utm_medium=phone_5g_ugc&utm_campaign=pheeloa_v80_inside_magnet&utm_content=ugc03_badbunny_hidden_magnet_bounce`
 
-## UGC-04: Floating PlushyFlow #7 Plush + 24-Key RGB Remote Color Switch & 4-Object Inside-Magnet Cut
+## UGC-04: Floating PlushyFlow #7 Plush + 13-Key RGB Remote Color Switch & 4-Object Inside-Magnet Cut
 - **File:** `UGC04_Pheeloa_FullRoomTour_4BeatMontage_9x16.mp4`
 - **Native In-App Hook Text (0–3s):** "One outward wall bar floats sneakers, watches & plushies with ZERO outside clips 🔥"
 - **Beat 2 On-Screen Text:** "Hidden Recessed Inner Magnet Cup · 1–4 anti-slip silver N52 discs · 45g up to 779g"
