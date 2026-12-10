@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pheeloa Live Ad Automation Pipeline (60/Day) — Visual DAG, Fault Inspector &amp; Recursive Strategist</title>
+  <link rel="stylesheet" href="/pheeloa-admin.css?v=9">
+  <style>
+    :root { --bg:#090d16; --panel:#111827; --panel2:#1e293b; --ink:#f8fafc; --muted:#94a3b8; --line:#334155; --green:#22c55e; --amber:#f59e0b; --red:#ef4444; --cyan:#38bdf8; }
+    body.auto-body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,-apple-system,sans-serif; margin:0; }
+    .auto-top { background:#0f172a; border-bottom:1px solid var(--line); padding:14px 22px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; position:sticky; top:0; z-index:30; }
+    .auto-title { font-size:1.15rem; font-weight:800; display:flex; align-items:center; gap:10px; }
+    .live-pulse { display:inline-flex; align-items:center; gap:6px; font-size:.75rem; font-weight:800; padding:4px 10px; border-radius:999px; background:rgba(34,197,94,.16); color:#4ade80; border:1px solid rgba(34,197,94,.4); }
+    .live-dot { width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 10px #22c55e; animation:pulse 1.6s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.45;transform:scale(1.25)} }
+    .auto-nav { display:flex; flex-wrap:wrap; gap:8px; }
+    .auto-btn { background:var(--panel2); color:var(--ink); border:1px solid var(--line); border-radius:9px; padding:7px 13px; font-size:.82rem; font-weight:700; text-decoration:none; cursor:pointer; }
+    .auto-btn:hover { border-color:var(--cyan); }
+    .auto-btn-primary { background:#dc2626; border-color:#ef4444; color:#fff; }
+    .auto-wrap { max-width:1480px; margin:0 auto; padding:20px 22px 60px; display:grid; gap:20px; }
+
+    /* Service Health Strip */
+    .svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; }
+    .svc-card { background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:13px 15px; display:grid; gap:5px; }
+    .svc-head { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:.86rem; font-weight:800; }
+    .pill { font-size:.7rem; font-weight:800; padding:2px 8px; border-radius:999px; text-transform:uppercase; }
+    .pill-online, .pill-healthy { background:rgba(34,197,94,.18); color:#4ade80; border:1px solid rgba(34,197,94,.35); }
+    .pill-rerouted, .pill-warning, .pill-amber { background:rgba(245,158,11,.18); color:#fbbf24; border:1px solid rgba(245,158,11,.4); }
+    .pill-failed, .pill-red { background:rgba(239,68,68,.2); color:#f87171; border:1px solid rgba(239,68,68,.45); }
+    .svc-role { font-size:.75rem; color:var(--cyan); font-weight:600; }
+    .svc-detail { font-size:.76rem; color:var(--muted); line-height:1.4; }
+
+    /* 7-Node Visual DAG Pipeline */
+    .dag-panel { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .dag-track { display:grid; grid-template-columns:repeat(7,minmax(175px,1fr)); gap:10px; overflow-x:auto; padding-bottom:6px; margin-top:12px; }
+    .dag-node { background:#0b1220; border:1.5px solid var(--line); border-radius:13px; padding:13px; position:relative; display:flex; flex-direction:column; justify-content:space-between; gap:8px; transition:transform .15s,border-color .15s; }
+    .dag-node:hover { transform:translateY(-2px); border-color:var(--cyan); }
+    .dag-node.is-warning { border-color:var(--amber); background:rgba(245,158,11,.05); }
+    .dag-node.is-failed { border-color:var(--red); background:rgba(239,68,68,.07); }
+    .dag-step { font-size:.7rem; font-weight:800; color:var(--muted); display:flex; justify-content:space-between; align-items:center; }
+    .dag-title { font-size:.9rem; font-weight:800; line-height:1.28; color:#fff; }
+    .dag-metric { font-size:.82rem; font-weight:800; color:var(--cyan); }
+    .dag-sub { font-size:.74rem; color:var(--muted); line-height:1.38; }
+
+    /* Fault & Blocker Inspector */
+    .fault-panel { background:#161218; border:1.5px solid rgba(245,158,11,.45); border-radius:16px; padding:18px; display:grid; gap:12px; }
+    .fault-card { background:#0f172a; border-left:4px solid var(--amber); border-radius:10px; padding:12px 14px; display:grid; gap:5px; }
+    .fault-card.sev-red { border-left-color:var(--red); }
+    .fault-top { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; font-size:.83rem; font-weight:800; }
+    .fault-issue { font-size:.82rem; color:#fca5a5; }
+    .fault-fix { font-size:.8rem; color:#86efac; background:rgba(34,197,94,.08); padding:7px 10px; border-radius:7px; border:1px solid rgba(34,197,94,.2); }
+
+    /* Two-column Video Watcher Proof + 16-Format Matrix */
+    .split-2 { display:grid; grid-template-columns:1.05fr 1.25fr; gap:16px; }
+    @media (max-width:1024px){ .split-2 { grid-template-columns:1fr; } }
+    .box-card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; display:grid; gap:12px; }
+    .box-card h2 { margin:0; font-size:1.05rem; }
+    .frame-sheet-img { width:100%; max-height:340px; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
+    .beat-list { margin:0; padding-left:18px; display:grid; gap:6px; font-size:.81rem; color:#cbd5e1; line-height:1.45; }
+    .fmt-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(235px,1fr)); gap:9px; max-height:430px; overflow-y:auto; padding-right:4px; }
+    .fmt-item { background:#0b1220; border:1px solid var(--line); border-radius:10px; padding:10px 11px; font-size:.78rem; display:grid; gap:4px; cursor:pointer; }
+    .fmt-item:hover, .fmt-item.is-active { border-color:var(--cyan); background:#132038; }
+
+    /* Queue Table */
+    .filter-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .filter-bar select, .filter-bar input { background:#0b1220; color:#fff; border:1px solid var(--line); border-radius:8px; padding:7px 11px; font-size:.82rem; }
+    .q-table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
+    table.q-table { width:100%; border-collapse:collapse; font-size:.8rem; }
+    .q-table th, .q-table td { padding:10px 12px; border-bottom:1px solid #1e293b; text-align:left; vertical-align:top; }
+    .q-table th { background:#0b1220; color:var(--muted); font-weight:800; font-size:.73rem; text-transform:uppercase; letter-spacing:.04em; }
+    .q-table tr:hover td { background:rgba(56,189,248,.05); }
+    .chan-tag { display:inline-block; font-size:.69rem; padding:2px 6px; border-radius:5px; background:#1e293b; color:#cbd5e1; margin:1px 2px 1px 0; }
+  </style>
+</head>
+<body class="auto-body">
+  <header class="auto-top">
+    <div class="auto-title">
+      <span>⚡ Pheeloa Visual Ad Automation Studio</span>
+      <span class="live-pulse"><span class="live-dot"></span> <span id="connMode">LIVE TELEMETRY</span></span>
+    </div>
+    <nav class="auto-nav">
+      <button type="button" class="auto-btn" id="refreshNowBtn">↻ Refresh Pipeline Now</button>
+      <a class="auto-btn" href="/ads.html">📱 Rendered 9:16 Ad Vault</a>
+      <a class="auto-btn" href="/">🛠️ Brand Admin Home</a>
+      <a class="auto-btn auto-btn-primary" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">pheeloa.com/kits ↗</a>
+    </nav>
+  </header>
+
+  <main class="auto-wrap">
+    <section>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;flex-wrap:wrap;gap:8px;">
+        <strong style="font-size:.84rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;">1. Live Engine &amp; Subsystem Health</strong>
+        <span id="lastSyncText" style="font-size:.78rem;color:var(--muted);">Syncing…</span>
+      </div>
+      <div class="svc-grid" id="svcGrid"></div>
+    </section>
+
+    <section class="dag-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <div>
+          <strong style="font-size:.82rem;color:var(--cyan);letter-spacing:.06em;text-transform:uppercase;">2. End-to-End 7-Stage Automation Graph</strong>
+          <h2 style="margin:3px 0 0;font-size:1.15rem;">Every-Frame Watcher ➔ 7-Tag Recursive Strategist ➔ Flow/Dreamina Render ➔ Export Container QA ➔ Cross-Model QA ➔ All Channels</h2>
+        </div>
+      </div>
+      <div class="dag-track" id="dagTrack"></div>
+    </section>
+
+    <section class="fault-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <h2 style="margin:0;font-size:1.05rem;color:#fbbf24;">⚠️ 3. Where Things Failed / Blocked &amp; Automatic Failover Inspector</h2>
+        <span style="font-size:.78rem;color:var(--muted);">Zero silent failures — every offline port, missing dependency, or failed QA frame surfaces here</span>
+      </div>
+      <div id="faultList" style="display:grid;gap:10px;"></div>
+    </section>
+
+    <div class="split-2">
+      <section class="box-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2>🎞️ 4. Latest 100%-Frame Video Audit (643 / 643 Native Frames)</h2>
+          <span class="pill pill-online">0 Frames Skipped</span>
+        </div>
+        <img id="watchedSheetImg" class="frame-sheet-img" src="/media/ad-engine/DgY5K0tRqeC_643frames_part3.jpg" alt="643-frame native extraction sheet">
+        <ul class="beat-list" id="watchedBeats"></ul>
+      </section>
+
+      <section class="box-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2>🧠 5. 16 Canonical Formats (Click Any Format to Filter Queue)</h2>
+          <button type="button" class="auto-btn" id="clearFmtBtn" style="padding:4px 10px;font-size:.75rem;">Show All 60</button>
+        </div>
+        <div class="fmt-grid" id="fmtGrid"></div>
+      </section>
+    </div>
+
+    <section class="box-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <h2>🚀 6. Daily 60-Creative Omni-Channel Production Queue (All Niches &amp; Awareness Levels)</h2>
+          <span style="font-size:.8rem;color:var(--muted);">40 Vertical 9:16 Videos + 6 YouTube/X 16:9 Videos + 14 Native Image Ads &amp; Pinterest/Meta/X Statics</span>
+        </div>
+        <div class="filter-bar">
+          <select id="typeFilter">
+            <option value="">All Asset Types (60)</option>
+            <option value="VIDEO_9x16">9:16 Short-Form Video (40)</option>
+            <option value="VIDEO_16x9">16:9 YouTube / X Video (6)</option>
+            <option value="NATIVE_STATIC">Native Ads &amp; Social Statics (14)</option>
+          </select>
+          <select id="nicheFilter"><option value="">All 8 Object Niches</option></select>
+          <input type="search" id="searchFilter" placeholder="Filter format, hook, object, channel…">
+        </div>
+      </div>
+      <div class="q-table-wrap">
+        <table class="q-table">
+          <thead>
+            <tr>
+              <th>Ad ID</th>
+              <th>Type / Ratio</th>
+              <th>Format &amp; Awareness</th>
+              <th>Floating Object &amp; Harness</th>
+              <th>Creative Brief / Native Headline</th>
+              <th>Target Channels</th>
+            </tr>
+          </thead>
+          <tbody id="queueBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    let activeData = null;
+    let selectedFmt = '';
+
+    async function loadTelemetry() {
+      let liveApiWorked = false;
+      try {
+        const tc = await (await fetch('/tunnel-config.json?v=' + Date.now())).json();
+        if (tc?.apiBase) {
+          const r = await fetch(tc.apiBase + '/api/command-os/pheeloa-ad-engine/live-state', { cache: 'no-store' });
+          if (r.ok) {
+            activeData = await r.json();
+            liveApiWorked = true;
+          }
+        }
+      } catch {}
+      if (!activeData || !liveApiWorked) {
+        const r = await fetch('/ad-engine-state.json?v=' + Date.now(), { cache: 'no-store' });
+        activeData = await r.json();
+      }
+      document.getElementById('connMode').textContent = liveApiWorked ? 'LIVE WORKSTATION DAEMON' : 'VERIFIED PIPELINE SNAPSHOT';
+      document.getElementById('lastSyncText').textContent = 'Updated: ' + (activeData.updatedAt || new Date().toISOString()) + ' · Auto-polls every 5s';
+      renderAll();
+    }
+
+    function esc(s = '') {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function renderAll() {
+      const d = activeData;
+      if (!d) return;
+
+      document.getElementById('svcGrid').innerHTML = (d.services || []).map(s => `
+        <div class="svc-card">
+          <div class="svc-head"><span>${esc(s.name)}</span><span class="pill pill-${esc(s.status)}">${esc(s.status)}</span></div>
+          <div class="svc-role">${esc(s.role)}</div>
+          <div class="svc-detail">${esc(s.detail)}</div>
+        </div>`).join('');
+
+      document.getElementById('dagTrack').innerHTML = (d.pipelineNodes || []).map(n => `
+        <div class="dag-node is-${esc(n.status)}">
+          <div class="dag-step"><span>STAGE ${n.step}</span><span class="pill pill-${esc(n.status)}">${esc(n.status)}</span></div>
+          <div class="dag-title">${esc(n.title)}</div>
+          <div class="dag-metric">${esc(n.metric)}</div>
+          <div class="dag-sub">${esc(n.sub)}</div>
+        </div>`).join('');
+
+      document.getElementById('faultList').innerHTML = (d.faultsAndAlerts || []).map(f => `
+        <div class="fault-card sev-${esc(f.severity)}">
+          <div class="fault-top"><span>${esc(f.stage)} · <code>${esc(f.component)}</code></span><span class="pill pill-${esc(f.severity)}">${f.severity === 'red' ? 'BLOCKED' : 'AUTO-REROUTED / WARNING'}</span></div>
+          <div class="fault-issue"><strong>Cause:</strong> ${esc(f.issue)}</div>
+          <div class="fault-fix"><strong>System Action / Unblock:</strong> ${esc(f.autoAction)}</div>
+        </div>`).join('');
+
+      const w = d.watchedVideoAudit || {};
+      document.getElementById('watchedBeats').innerHTML = (w.keyMicroBeatsFound || []).map(b => `<li>${esc(b)}</li>`).join('');
+
+      document.getElementById('fmtGrid').innerHTML = (d.formats || []).map(f => `
+        <div class="fmt-item ${selectedFmt === f.id ? 'is-active' : ''}" data-fmt="${esc(f.id)}">
+          <div style="display:flex;justify-content:space-between;font-weight:800;color:#38bdf8;"><span>${esc(f.id)}</span><span>L${(f.awareness||[]).join(',L')}</span></div>
+          <strong style="color:#fff;">${esc(f.name)}</strong>
+          <span style="color:#94a3b8;line-height:1.35;">${esc(f.summary)}</span>
+        </div>`).join('');
+
+      document.querySelectorAll('[data-fmt]').forEach(el => {
+        el.onclick = () => {
+          selectedFmt = selectedFmt === el.dataset.fmt ? '' : el.dataset.fmt;
+          renderAll();
+        };
+      });
+
+      const nf = document.getElementById('nicheFilter');
+      if (nf.options.length <= 1 && d.niches) {
+        nf.innerHTML = '<option value="">All 8 Object Niches</option>' + d.niches.map(n => `<option value="${esc(n.id)}">${esc(n.niche)}</option>`).join('');
+      }
+
+      renderQueue();
+    }
+
+    function renderQueue() {
+      const d = activeData;
+      if (!d) return;
+      const tf = document.getElementById('typeFilter').value;
+      const nf = document.getElementById('nicheFilter').value;
+      const q = document.getElementById('searchFilter').value.trim().toLowerCase();
+
+      const rows = (d.queue || []).filter(it => {
+        if (selectedFmt && it.formatId !== selectedFmt) return false;
+        if (tf && !String(it.assetType || '').startsWith(tf)) return false;
+        if (nf && it.objectId !== nf) return false;
+        if (q && !JSON.stringify(it).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('queueBody').innerHTML = rows.map(it => `
+        <tr>
+          <td><code style="color:#38bdf8;font-weight:700;">${esc(it.adId)}</code></td>
+          <td><span class="pill pill-healthy">${esc(it.assetType)}</span></td>
+          <td><strong>${esc(it.formatId || 'NATIVE')}</strong>${it.awarenessLevel ? ` · <span style="color:#fbbf24;">Level ${it.awarenessLevel}</span>` : ''}<br><small style="color:#94a3b8;">${esc(it.formatName || 'Direct-Response Native Card')}</small></td>
+          <td><strong>${esc(it.objectLabel || '')}</strong><br><small style="color:#94a3b8;">${esc(it.niche || '')}</small></td>
+          <td style="max-width:390px;line-height:1.42;">${esc(it.conceptBrief || it.headline || '')}</td>
+          <td>${(it.channels || []).map(c => `<span class="chan-tag">${esc(c)}</span>`).join('')}</td>
+        </tr>`).join('');
+    }
+
+    document.getElementById('typeFilter').onchange = renderQueue;
+    document.getElementById('nicheFilter').onchange = renderQueue;
+    document.getElementById('searchFilter').oninput = renderQueue;
+    document.getElementById('clearFmtBtn').onclick = () => { selectedFmt = ''; renderAll(); };
+    document.getElementById('refreshNowBtn').onclick = loadTelemetry;
+
+    loadTelemetry();
+    setInterval(loadTelemetry, 5000);
+  </script>
+</body>
+</html>

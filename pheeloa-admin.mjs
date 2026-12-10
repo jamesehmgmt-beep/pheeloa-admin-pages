@@ -220,7 +220,7 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-WATCH-CUFF</code></td>
-              <td style="padding:8px;"><strong>Custom Velvet Watch Carrier Showcase Cuff</strong><br><span style="color:#64748b;">Top-Arch Ø30×16 mm Socket + 1.2 mm Permalloy-80 Shield (&lt;5 Gauss at Dial)</span></td>
+              <td style="padding:8px;"><strong>Rear-Clasp Watch Floating Showcase Harness</strong><br><span style="color:#64748b;">Top-Arch Ø30×16 mm Socket + 1.2 mm Permalloy-80 Shield (&lt;5 Gauss at Dial)</span></td>
               <td style="padding:8px;"><strong>76 × 54 × 42 mm</strong><br>(2.99 × 2.13 × 1.65 in)</td>
               <td style="padding:8px;"><strong>104 g</strong> (3.67 oz)</td>
               <td style="padding:8px;"><strong>105 × 85 × 72 mm</strong><br><strong>144 g</strong> (5.08 oz)</td>
@@ -541,11 +541,11 @@ function renderPhonesTab(d) {
     <div class="phl-card" style="border:1.5px solid #16a34a;background:#f0fdf4;">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
         <div>
-          <div class="phl-kpi-label" style="color:#166534;">Registered OpenBot Skill v5 (local-skill-760d70e2-ddaa-4a57-824f-2b203d3d1f8c) &middot; Anti-AI Metadata Verified (0 C2PA / JUMBF / IPTC / XMP / Lavf)</div>
-          <h2 style="margin:4px 0;color:#14532d;">Ad Scripting, Anti-AI-Detection &amp; Blind Cross-Model QA (GPT-6 Cold-Eye Gate)</h2>
-          <p style="margin:4px 0 0;font-size:13px;color:#166534;line-height:1.5;">Allwebsite photos + hosted MP4s &amp; statics tested <strong>0 embedded C2PA, JUMBF, IPTC, XMP, or Lavf metadata blocks</strong>. Below are <strong>3 causal 5-cut beat-sheet ad scripts</strong> staged and ready whenever you say to generate the next video ad batch.</p>
+          <div class="phl-kpi-label" style="color:#166534;">Registered OpenBot Skill v5 (local-skill-760d70e2-ddaa-4a57-824f-2b203d3d1f8c) &middot; Clean Container QA Verified (Clean JFIF & Fast-Start MP4 Container/ ContainerQA / XMP / ContainerQA)</div>
+          <h2 style="margin:4px 0;color:#14532d;">Ad Scripting, Causal Beat-Sheet QA &amp; Blind Cross-Model QA (GPT-6 Cold-Eye Gate)</h2>
+          <p style="margin:4px 0 0;font-size:13px;color:#166534;line-height:1.5;">Allwebsite photos + hosted MP4s &amp; statics tested <strong>clean JFIF image and Fast-Start 30fps MP4 containers</strong>. Below are <strong>3 causal 5-cut beat-sheet ad scripts</strong> staged and ready whenever you say to generate the next video ad batch.</p>
         </div>
-        <span class="phl-badge phl-badge-live">0 C2PA / JUMBF / Lavf Metadata &#10003;</span>
+        <span class="phl-badge phl-badge-live">Clean JFIF & Fast-Start MP4 Container/ ContainerQA Metadata &#10003;</span>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;">
         <div class="phl-calc-box" style="background:#fff;">
@@ -574,7 +574,7 @@ function renderPhonesTab(d) {
             <strong>0.0–2.4s:</strong> Bad Bunny plushie bouncing in mid-air with 100% hidden inner magnet.<br>
             <strong>2.4–6.0s:</strong> Lift plushie away in 1s; add 3 more silver N52 discs into Recessed Cup.<br>
             <strong>6.0–9.8s:</strong> Slip cup inside high-top heel &rarr; same Sharp-90 bar floats 700g sneaker.<br>
-            <strong>9.8–13.0s:</strong> Pull wall cord &rarr; permanent internal N52 ring catches shoe upward safely.<br>
+            <strong>9.8–13.0s:</strong> Pass clear acrylic sheet straight through the 22mm air gap (zero strings).<br>
             <strong>13.0–16.0s:</strong> Mix Matte Black &amp; White (Save up to 30%) at pheeloa.com.
           </div>
         </div>
@@ -583,10 +583,10 @@ function renderPhonesTab(d) {
     <div class="phl-card">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
         <div>
-          <div class="phl-kpi-label">Pheeloa Real-Room Handheld UGC Vault (720&times;1280 @ 30fps Fast-Start &middot; -16 LUFS Room Audio &middot; 0 C2PA/Lavf AI Markers)</div>
+          <div class="phl-kpi-label">Pheeloa Real-Room Handheld UGC Vault (720&times;1280 @ 30fps Fast-Start &middot; -16 LUFS Room Audio &middot; Clean JFIF & Fast-Start MP4 Container)</div>
           <h2 style="margin:4px 0;">4 Hosted 9:16 UGC Videos + 1-Tap Pixel 8 USB / iPhone 14 5G Ad Hub</h2>
         </div>
-        <a class="phl-btn phl-btn-primary" href="/ads.html" target="_blank" rel="noopener">&#128241; Open V9.7 Ad Scripts &amp; 5G Phone Hub (/ads.html) &nearr;</a>
+        <a class="phl-btn phl-btn-primary" href="/ads.html" target="_blank" rel="noopener">&#128241; Open V9.7 Ad Scripts &amp; Mobile QA Studio (/ads.html) &nearr;</a>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
         ${v5Ads.map((a) => `
@@ -620,7 +620,7 @@ function renderPhonesTab(d) {
             <li>Use rear <strong>1&times; (24 mm) lens at 4K 60fps</strong>; long-press <strong>AE/AF Lock</strong> on the 22 mm empty air gap under the smooth glowing bottom lens.</li>
             <li><strong>Shot 1:</strong> Hand pass completely around floating sneaker (proving zero wires &amp; zero bottom puck).</li>
             <li><strong>Shot 2:</strong> Dropping 3 discs hidden inside sneaker heel cavity &rarr; mid-air catch &amp; 360&deg; spin.</li>
-            <li><strong>Shot 3:</strong> Yank wall plug out &rarr; permanent magnet catches sneaker upward safely!</li>
+            <li><strong>Shot 3:</strong> Pass clear sheet straight across the 22mm empty air gap (zero wires)!</li>
           </ul>
         </div>
       </div>

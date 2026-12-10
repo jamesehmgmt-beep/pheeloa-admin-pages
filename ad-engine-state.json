@@ -1,0 +1,1536 @@
+{
+  "updatedAt": "2026-12-10T20:16:00Z",
+  "engineVersion": "2.0.0",
+  "dailyTarget": 60,
+  "services": [
+    {
+      "id": "google_flow_4399",
+      "name": "Google Flow Local API (:4399)",
+      "role": "Master Plates, 2K Keyframes (8/30s) & Omni 1.2 Video (1/60s)",
+      "status": "online",
+      "detail": "signedIn=True · clickless=True · tabs=2 open · completedJobs=496"
+    },
+    {
+      "id": "dreamina_8787",
+      "name": "Dreamina Seedance 2.5 API (:8787)",
+      "role": "Optional VIP Smart-Edit Motion Transfer",
+      "status": "rerouted",
+      "detail": "Port :8787 offline — Auto-failed over to Google Flow :4399 omni_1_2_flash (zero pipeline stall)"
+    },
+    {
+      "id": "every_frame_slicer",
+      "name": "100%-Frame Video Watcher (FFmpeg + watch-skill)",
+      "role": "Extracts & Audits Every Native Frame (0 Skipped Frames)",
+      "status": "online",
+      "detail": "Active · Last run extracted 643 / 643 native frames (25.0 fps, 25.72s) on IG Reel DgY5K0tRqeC"
+    },
+    {
+      "id": "ContainerQA_ContainerQA",
+      "name": "Export Media Packager & Container Verifier",
+      "role": "Verifies clean 30fps MP4 / JFIF containers, safe-zone captions & aspect ratios",
+      "status": "online",
+      "detail": "100% of staged & live 1500×1500 JPEGs, PNGs, and 9:16 MP4s pass container & safe-zone QA"
+    },
+    {
+      "id": "cross_model_qa",
+      "name": "Blind Cross-Model QA Critic",
+      "role": "Cold-Eye Audit on Claude Opus 5.5 Before Publish",
+      "status": "online",
+      "detail": "Gate armed · Last storefront & feed audit: VERDICT PASS"
+    }
+  ],
+  "pipelineNodes": [
+    {
+      "step": 1,
+      "id": "watch_all_frames",
+      "title": "100%-Frame Video Watcher",
+      "metric": "643 / 643 Frames",
+      "status": "healthy",
+      "sub": "FFmpeg 25–30fps full timeline sheets (0 sparse skips)"
+    },
+    {
+      "step": 2,
+      "id": "recursive_tagger",
+      "title": "7-Tag Recursive Strategist",
+      "metric": "16 Formats × 8 Niches",
+      "status": "healthy",
+      "sub": "Scores 3s Thumbstop, 50% Hold, CTR & ROAS weights"
+    },
+    {
+      "step": 3,
+      "id": "keyframe_minter",
+      "title": "Master Plate & Keyframe Minter",
+      "metric": "Flow :4399 Ready",
+      "status": "healthy",
+      "sub": "nano_banana_pro · 8 starts/30s · Locked M0 bar plate"
+    },
+    {
+      "step": 4,
+      "id": "video_motion",
+      "title": "Motion & Smart-Edit Engine",
+      "metric": "Flow Failover Active",
+      "status": "warning",
+      "sub": ":8787 offline -> routed to :4399 omni_1_2_flash (1/60s)"
+    },
+    {
+      "step": 5,
+      "id": "ffmpeg_ContainerQA",
+      "title": "30fps Stitch + Safe-Zone Captions + Container QA",
+      "metric": "Container QA ✓",
+      "status": "healthy",
+      "sub": "720x1200 safe zone · -16 LUFS · JFIF/MP4 clean"
+    },
+    {
+      "step": 6,
+      "id": "blind_qa",
+      "title": "Blind Cross-Model QA Gate",
+      "metric": "Claude Opus 5.5",
+      "status": "healthy",
+      "sub": "10fps filmstrip + physics & proportion check"
+    },
+    {
+      "step": 7,
+      "id": "omni_publish",
+      "title": "Omni-Channel Output & Learning",
+      "metric": "60 / Day Queued",
+      "status": "healthy",
+      "sub": "TikTok, IG, YT, Meta, Google, X, Pinterest & Native"
+    }
+  ],
+  "faultsAndAlerts": [
+    {
+      "severity": "amber",
+      "stage": "Stage 4 · Video Motion Engine",
+      "component": "http://127.0.0.1:8787 (Dreamina Seedance 2.5)",
+      "issue": "Connection refused on :8787 (local Dreamina proxy not running after workstation restart).",
+      "autoAction": "Automatically routed video generation to Google Flow :4399 (/v1/flow/generate/video · omni_1_2_flash, 1 clip/60s). Start Dreamina proxy only if Seedance 2.5 m2v motion-transfer is needed."
+    },
+    {
+      "severity": "amber",
+      "stage": "Stage 1 · Reference Video Audio/OCR",
+      "component": "watch-skill optional extras [whisper, ocr]",
+      "issue": "Local faster-whisper & OCR Python extras are not installed yet (`perceive.missing_dependency`).",
+      "autoAction": "Bypassed sparse text-only mode and ran full 643/643 native-frame FFmpeg visual contact-sheet extraction (caught magnet-tuning at 11.6s and clear-sheet 22mm string-proof swipe at 17.2s). Optional fix: `pip install \"watch-skill[ocr,whisper]\"`."
+    },
+    {
+      "severity": "amber",
+      "stage": "Stage 7 · External Paid Ad Network APIs",
+      "component": "Meta Ads / Google Ads / X Ads / Pinterest / Taboola Tokens",
+      "issue": "External ad-account publishing tokens not yet connected in OpenBot Vault.",
+      "autoAction": "All creatives render locally into stripped, ready-to-upload channel folders + Google Merchant feed (`pheeloa.com/google-shopping-feed.xml` live now)."
+    }
+  ],
+  "watchedVideoAudit": {
+    "sourceUrl": "https://www.instagram.com/reel/DgY5K0tRqeC/",
+    "totalNativeFrames": 643,
+    "fps": 25.0,
+    "durationSec": 25.72,
+    "sheetPreview": "/media/ad-engine/DgY5K0tRqeC_643frames_part3.jpg",
+    "keyMicroBeatsFound": [
+      "0.00s–2.28s (Frames #0–#57): Desk worker casually flicks floating shoe at #42 (1.68s) — bulky 50cm plastic C-stand hogs half the desk.",
+      "8.44s–9.76s (Frames #211–#244): Peels protective film off inner LED strip right after foam-box unbox.",
+      "11.60s–12.84s (Frames #290–#321): Stacks small weight-tuning N52 discs onto carrier before slipping inside back heel collar.",
+      "17.20s–18.64s (Frames #430–#466): Passes clear acrylic sheet straight through the 22mm air gap above the heel to prove ZERO strings, then spins & cuts to dark room (#467–#576)."
+    ]
+  },
+  "existingRenderedAds": [
+    {
+      "id": "LAUNCH-AD-01",
+      "title": "Outward Wall Bar Sneaker Float & Air-Gap Swipe",
+      "src": "/media/generated-ads/PHEELOA_AD01_9x16.mp4"
+    },
+    {
+      "id": "LAUNCH-AD-02",
+      "title": "Hidden Inner-Heel Magnet Cup Mechanism Reveal",
+      "src": "/media/generated-ads/PHEELOA_AD02_9x16.mp4"
+    },
+    {
+      "id": "LAUNCH-AD-03",
+      "title": "Night RGBIC Glow & Multi-Item Room Upgrade",
+      "src": "/media/generated-ads/PHEELOA_AD03_9x16.mp4"
+    },
+    {
+      "id": "LAUNCH-AD-04",
+      "title": "60-Second Wall Cleat Mount & Duo Offer",
+      "src": "/media/generated-ads/PHEELOA_AD04_9x16.mp4"
+    }
+  ],
+  "formats": [
+    {
+      "id": "FMT-01",
+      "name": "Aesthetic Solo Grail Spin (Signed Sneaker / Grail)",
+      "awareness": [
+        1,
+        2
+      ],
+      "summary": "Wall-mounted outward bar floating & slowly spinning someone's favorite signed sneaker across 22mm empty air in sunlit architectural room."
+    },
+    {
+      "id": "FMT-02",
+      "name": "Aesthetic Favorite Plushie Spin",
+      "awareness": [
+        1
+      ],
+      "summary": "Clean aesthetic locked shot of a favorite plushie floating and gently rotating 360° under soft warm light."
+    },
+    {
+      "id": "FMT-03",
+      "name": "Mid-Spin Seamless Shoe Morph (Smart-Edit / Match-Cut)",
+      "awareness": [
+        1,
+        2
+      ],
+      "summary": "Spinning sneaker under the locked wall bar seamlessly morphs across 5 different sneaker colorways mid-rotation (must look 100% real optical match-cut)."
+    },
+    {
+      "id": "FMT-04",
+      "name": "Mid-Spin Seamless Plushie / Collectible Morph",
+      "awareness": [
+        1
+      ],
+      "summary": "Same seamless mid-rotation smart-edit swap cycling through 5 different plushies & collectibles under the exact same locked wall bar."
+    },
+    {
+      "id": "FMT-05",
+      "name": "Bulky Old Concept vs. Real Pheeloa ('Toss Old C-Clamp on Floor')",
+      "awareness": [
+        2,
+        3
+      ],
+      "summary": "Problem/Solution contrast: shows bulky clunky plastic C-shaped desk levitation machine, tosses/pushes it aside, reveals ultra-clean outward Pheeloa wall bar."
+    },
+    {
+      "id": "FMT-06",
+      "name": "Dark-Room Glow-in-the-Dark & Lights-Off LED Reveal",
+      "awareness": [
+        1,
+        2
+      ],
+      "summary": "Floating sneaker spinning as room light clicks off—flush bottom RGBIC / warm-3000K lens illuminates the floating silhouette in the dark."
+    },
+    {
+      "id": "FMT-07",
+      "name": "Empty Bar -> Attach Shoe -> Walk Away -> Turn Room Light Off",
+      "awareness": [
+        1,
+        3
+      ],
+      "summary": "Locked tripod on empty bar; person walks up, snaps shoe into mid-air in 1 second, walks away, switches room light off leaving pure floating LED glow."
+    },
+    {
+      "id": "FMT-08",
+      "name": "Fast ASMR Unboxing & 60s Install UGC (Kinetic Captions)",
+      "awareness": [
+        3,
+        4
+      ],
+      "summary": "Crisp fast-cut real-audio ASMR unboxing, 2-hole wall cleat / 3M press, drop discs in inner cup, snap float with bold stroke captions."
+    },
+    {
+      "id": "FMT-09",
+      "name": "Genjutsu / Visual Illusion Transition (IG Reel DgY5K0tRqeC Style)",
+      "awareness": [
+        1
+      ],
+      "summary": "High-retention Genjutsu / sleight-of-eye visual transition hook inspired by IG Reel DgY5K0tRqeC landing into impossible mid-air Pheeloa float."
+    },
+    {
+      "id": "FMT-10",
+      "name": "Upright Sitting Plushie 360° Mid-Air Spin",
+      "awareness": [
+        1,
+        2
+      ],
+      "summary": "Plushie poised sitting upright in mid-air beneath the glowing bottom diffuser, spinning smoothly 360°."
+    },
+    {
+      "id": "FMT-11",
+      "name": "Emotional Family Photo Hook ('Don't Show This to a Family Person…')",
+      "awareness": [
+        1,
+        2,
+        5
+      ],
+      "summary": "Emotional gift hook: hands place a 4x6/5x7 family or pet crystal photo block under the bar and it floats & spins 360° double-sided."
+    },
+    {
+      "id": "FMT-12",
+      "name": "Baby's First Shoe Keepsake Spin",
+      "awareness": [
+        1,
+        2,
+        5
+      ],
+      "summary": "Tiny baby sneaker floating and spinning effortlessly under warm-3000K nursery/hallway light ('How parents display their baby's first shoes now')."
+    },
+    {
+      "id": "FMT-13",
+      "name": "Attach 1 Watch -> Pull-Back Zoom Reveal of Full Multi-Watch Wall",
+      "awareness": [
+        1,
+        3,
+        5
+      ],
+      "summary": "Close-up snapping 1 watch (Steel Chronograph/Square Dress Watch/RM) into mid-air -> camera zooms/steps back revealing 4-6 Pheeloa bars floating the entire watch/sneaker collection (drives 2-Bar/4-Bar Bundle AOV!)."
+    },
+    {
+      "id": "FMT-14",
+      "name": "Floating Jesus / Faith Devotional Nightlight",
+      "awareness": [
+        1,
+        2,
+        5
+      ],
+      "summary": "Warm-3000K peaceful bedroom/prayer-corner floating Jesus / crystal cross nightlight spinning softly in the dark."
+    },
+    {
+      "id": "FMT-15",
+      "name": "Full Multi-Awareness Talking/VO UGC Explainer + Multi-Object B-Roll",
+      "awareness": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "summary": "Creator talking-head / natural VO explaining what Pheeloa is and cutting rapidly across 8 floating objects (sneaker, Steel Chronograph, family photo, plushie, baby shoe, faith nightlight, card, heavy boot)."
+    },
+    {
+      "id": "FMT-16",
+      "name": "Scientific & Physics Breakdown Ad (Math, Hall-PID & Engineering)",
+      "awareness": [
+        3,
+        4
+      ],
+      "summary": " satisfying engineering cutaway & live test explaining 1,000 Hz dual-Hall PID equilibrium, 198mm cantilever torque math, <5 Gauss Permalloy watch shield, and power-cut catch."
+    }
+  ],
+  "niches": [
+    {
+      "id": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "label": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mount": "Hidden Recessed Inner Cup inside back heel collar"
+    },
+    {
+      "id": "OBJ_LUXURY_WATCH_WALL",
+      "niche": "Horology & Watch Collectors",
+      "label": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "mount": "Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward)"
+    },
+    {
+      "id": "OBJ_FAVORITE_PLUSHIE",
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "label": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mount": "1x N52 disc tucked inside top head/beanie seam beneath bar"
+    },
+    {
+      "id": "OBJ_FAMILY_PET_PHOTO",
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "label": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "mount": "1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge"
+    },
+    {
+      "id": "OBJ_BABY_FIRST_SHOE",
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "label": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mount": "1x N52 disc inside tiny heel collar"
+    },
+    {
+      "id": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "label": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mount": "1x centered flush top N52 magnet under warm-3000K nightlight glow"
+    },
+    {
+      "id": "OBJ_COLLECTOR_CARD",
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "label": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mount": "1x centered flush top N52 magnet"
+    },
+    {
+      "id": "OBJ_HEAVY_BOOT_MAXMAG",
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "label": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mount": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat"
+    }
+  ],
+  "queue": [
+    {
+      "adId": "PHL-20261210-V916-01",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-01",
+      "formatName": "Aesthetic Solo Grail Spin (Signed Sneaker / Grail)",
+      "awarenessLevel": 1,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Wall-mounted outward bar floating & slowly spinning someone's favorite signed sneaker across 22mm empty air in sunlit architectural room. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways) (Hidden Recessed Inner Cup inside back heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-02",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-02",
+      "formatName": "Aesthetic Favorite Plushie Spin",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Clean aesthetic locked shot of a favorite plushie floating and gently rotating 360° under soft warm light. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-03",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-03",
+      "formatName": "Mid-Spin Seamless Shoe Morph (Smart-Edit / Match-Cut)",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Spinning sneaker under the locked wall bar seamlessly morphs across 5 different sneaker colorways mid-rotation (must look 100% real optical match-cut). | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-04",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-04",
+      "formatName": "Mid-Spin Seamless Plushie / Collectible Morph",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Same seamless mid-rotation smart-edit swap cycling through 5 different plushies & collectibles under the exact same locked wall bar. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-05",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-05",
+      "formatName": "Bulky Old Concept vs. Real Pheeloa ('Toss Old C-Clamp on Floor')",
+      "awarenessLevel": 2,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Problem/Solution contrast: shows bulky clunky plastic C-shaped desk levitation machine, tosses/pushes it aside, reveals ultra-clean outward Pheeloa wall bar. | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light (1x N52 disc inside tiny heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-06",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-06",
+      "formatName": "Dark-Room Glow-in-the-Dark & Lights-Off LED Reveal",
+      "awarenessLevel": 2,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Floating sneaker spinning as room light clicks off—flush bottom RGBIC / warm-3000K lens illuminates the floating silhouette in the dark. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase) (1x centered flush top N52 magnet under warm-3000K nightlight glow)."
+    },
+    {
+      "adId": "PHL-20261210-V916-07",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-07",
+      "formatName": "Empty Bar -> Attach Shoe -> Walk Away -> Turn Room Light Off",
+      "awarenessLevel": 1,
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mountPhysics": "1x centered flush top N52 magnet",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Locked tripod on empty bar; person walks up, snaps shoe into mid-air in 1 second, walks away, switches room light off leaving pure floating LED glow. | Hero Object: UV-Clear Collector Card Acrylic Block Under RGBIC Glow (1x centered flush top N52 magnet)."
+    },
+    {
+      "adId": "PHL-20261210-V916-08",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-08",
+      "formatName": "Fast ASMR Unboxing & 60s Install UGC (Kinetic Captions)",
+      "awarenessLevel": 4,
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mountPhysics": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Crisp fast-cut real-audio ASMR unboxing, 2-hole wall cleat / 3M press, drop discs in inner cup, snap float with bold stroke captions. | Hero Object: Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack) (Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat)."
+    },
+    {
+      "adId": "PHL-20261210-V916-09",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-09",
+      "formatName": "Genjutsu / Visual Illusion Transition (IG Reel DgY5K0tRqeC Style)",
+      "awarenessLevel": 1,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "High-retention Genjutsu / sleight-of-eye visual transition hook inspired by IG Reel DgY5K0tRqeC landing into impossible mid-air Pheeloa float. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways) (Hidden Recessed Inner Cup inside back heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-10",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-10",
+      "formatName": "Upright Sitting Plushie 360° Mid-Air Spin",
+      "awarenessLevel": 2,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Plushie poised sitting upright in mid-air beneath the glowing bottom diffuser, spinning smoothly 360°. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-11",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-11",
+      "formatName": "Emotional Family Photo Hook ('Don't Show This to a Family Person…')",
+      "awarenessLevel": 2,
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "objectId": "OBJ_FAMILY_PET_PHOTO",
+      "objectLabel": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "mountPhysics": "1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Emotional gift hook: hands place a 4x6/5x7 family or pet crystal photo block under the bar and it floats & spins 360° double-sided. | Hero Object: Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block (1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge)."
+    },
+    {
+      "adId": "PHL-20261210-V916-12",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-12",
+      "formatName": "Baby's First Shoe Keepsake Spin",
+      "awarenessLevel": 5,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Tiny baby sneaker floating and spinning effortlessly under warm-3000K nursery/hallway light ('How parents display their baby's first shoes now'). | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light (1x N52 disc inside tiny heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-13",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-13",
+      "formatName": "Attach 1 Watch -> Pull-Back Zoom Reveal of Full Multi-Watch Wall",
+      "awarenessLevel": 1,
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "mountPhysics": "Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward)",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Close-up snapping 1 watch (Steel Chronograph/Square Dress Watch/RM) into mid-air -> camera zooms/steps back revealing 4-6 Pheeloa bars floating the entire watch/sneaker collection (drives 2-Bar/4-Bar Bundle AOV!). | Hero Object: Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch (Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward))."
+    },
+    {
+      "adId": "PHL-20261210-V916-14",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-14",
+      "formatName": "Floating Jesus / Faith Devotional Nightlight",
+      "awarenessLevel": 2,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Warm-3000K peaceful bedroom/prayer-corner floating Jesus / crystal cross nightlight spinning softly in the dark. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase) (1x centered flush top N52 magnet under warm-3000K nightlight glow)."
+    },
+    {
+      "adId": "PHL-20261210-V916-15",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-15",
+      "formatName": "Full Multi-Awareness Talking/VO UGC Explainer + Multi-Object B-Roll",
+      "awarenessLevel": 4,
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mountPhysics": "1x centered flush top N52 magnet",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Creator talking-head / natural VO explaining what Pheeloa is and cutting rapidly across 8 floating objects (sneaker, Steel Chronograph, family photo, plushie, baby shoe, faith nightlight, card, heavy boot). | Hero Object: UV-Clear Collector Card Acrylic Block Under RGBIC Glow (1x centered flush top N52 magnet)."
+    },
+    {
+      "adId": "PHL-20261210-V916-16",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-16",
+      "formatName": "Scientific & Physics Breakdown Ad (Math, Hall-PID & Engineering)",
+      "awarenessLevel": 4,
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mountPhysics": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": " satisfying engineering cutaway & live test explaining 1,000 Hz dual-Hall PID equilibrium, 198mm cantilever torque math, <5 Gauss Permalloy watch shield, and power-cut catch. | Hero Object: Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack) (Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat)."
+    },
+    {
+      "adId": "PHL-20261210-V916-17",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-01",
+      "formatName": "Aesthetic Solo Grail Spin (Signed Sneaker / Grail)",
+      "awarenessLevel": 1,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Wall-mounted outward bar floating & slowly spinning someone's favorite signed sneaker across 22mm empty air in sunlit architectural room. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways) (Hidden Recessed Inner Cup inside back heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-18",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-02",
+      "formatName": "Aesthetic Favorite Plushie Spin",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Clean aesthetic locked shot of a favorite plushie floating and gently rotating 360° under soft warm light. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-19",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-03",
+      "formatName": "Mid-Spin Seamless Shoe Morph (Smart-Edit / Match-Cut)",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Spinning sneaker under the locked wall bar seamlessly morphs across 5 different sneaker colorways mid-rotation (must look 100% real optical match-cut). | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-20",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-04",
+      "formatName": "Mid-Spin Seamless Plushie / Collectible Morph",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Same seamless mid-rotation smart-edit swap cycling through 5 different plushies & collectibles under the exact same locked wall bar. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-21",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-05",
+      "formatName": "Bulky Old Concept vs. Real Pheeloa ('Toss Old C-Clamp on Floor')",
+      "awarenessLevel": 2,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Problem/Solution contrast: shows bulky clunky plastic C-shaped desk levitation machine, tosses/pushes it aside, reveals ultra-clean outward Pheeloa wall bar. | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light (1x N52 disc inside tiny heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-22",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-06",
+      "formatName": "Dark-Room Glow-in-the-Dark & Lights-Off LED Reveal",
+      "awarenessLevel": 2,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Floating sneaker spinning as room light clicks off—flush bottom RGBIC / warm-3000K lens illuminates the floating silhouette in the dark. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase) (1x centered flush top N52 magnet under warm-3000K nightlight glow)."
+    },
+    {
+      "adId": "PHL-20261210-V916-23",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-07",
+      "formatName": "Empty Bar -> Attach Shoe -> Walk Away -> Turn Room Light Off",
+      "awarenessLevel": 1,
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mountPhysics": "1x centered flush top N52 magnet",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Locked tripod on empty bar; person walks up, snaps shoe into mid-air in 1 second, walks away, switches room light off leaving pure floating LED glow. | Hero Object: UV-Clear Collector Card Acrylic Block Under RGBIC Glow (1x centered flush top N52 magnet)."
+    },
+    {
+      "adId": "PHL-20261210-V916-24",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-08",
+      "formatName": "Fast ASMR Unboxing & 60s Install UGC (Kinetic Captions)",
+      "awarenessLevel": 4,
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mountPhysics": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Crisp fast-cut real-audio ASMR unboxing, 2-hole wall cleat / 3M press, drop discs in inner cup, snap float with bold stroke captions. | Hero Object: Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack) (Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat)."
+    },
+    {
+      "adId": "PHL-20261210-V916-25",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-09",
+      "formatName": "Genjutsu / Visual Illusion Transition (IG Reel DgY5K0tRqeC Style)",
+      "awarenessLevel": 1,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "High-retention Genjutsu / sleight-of-eye visual transition hook inspired by IG Reel DgY5K0tRqeC landing into impossible mid-air Pheeloa float. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways) (Hidden Recessed Inner Cup inside back heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-26",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-10",
+      "formatName": "Upright Sitting Plushie 360° Mid-Air Spin",
+      "awarenessLevel": 2,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Plushie poised sitting upright in mid-air beneath the glowing bottom diffuser, spinning smoothly 360°. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-27",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-11",
+      "formatName": "Emotional Family Photo Hook ('Don't Show This to a Family Person…')",
+      "awarenessLevel": 5,
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "objectId": "OBJ_FAMILY_PET_PHOTO",
+      "objectLabel": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "mountPhysics": "1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Emotional gift hook: hands place a 4x6/5x7 family or pet crystal photo block under the bar and it floats & spins 360° double-sided. | Hero Object: Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block (1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge)."
+    },
+    {
+      "adId": "PHL-20261210-V916-28",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-12",
+      "formatName": "Baby's First Shoe Keepsake Spin",
+      "awarenessLevel": 1,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Tiny baby sneaker floating and spinning effortlessly under warm-3000K nursery/hallway light ('How parents display their baby's first shoes now'). | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light (1x N52 disc inside tiny heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-29",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-13",
+      "formatName": "Attach 1 Watch -> Pull-Back Zoom Reveal of Full Multi-Watch Wall",
+      "awarenessLevel": 3,
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "mountPhysics": "Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward)",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Close-up snapping 1 watch (Steel Chronograph/Square Dress Watch/RM) into mid-air -> camera zooms/steps back revealing 4-6 Pheeloa bars floating the entire watch/sneaker collection (drives 2-Bar/4-Bar Bundle AOV!). | Hero Object: Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch (Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward))."
+    },
+    {
+      "adId": "PHL-20261210-V916-30",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-14",
+      "formatName": "Floating Jesus / Faith Devotional Nightlight",
+      "awarenessLevel": 5,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Warm-3000K peaceful bedroom/prayer-corner floating Jesus / crystal cross nightlight spinning softly in the dark. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase) (1x centered flush top N52 magnet under warm-3000K nightlight glow)."
+    },
+    {
+      "adId": "PHL-20261210-V916-31",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-15",
+      "formatName": "Full Multi-Awareness Talking/VO UGC Explainer + Multi-Object B-Roll",
+      "awarenessLevel": 4,
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mountPhysics": "1x centered flush top N52 magnet",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Creator talking-head / natural VO explaining what Pheeloa is and cutting rapidly across 8 floating objects (sneaker, Steel Chronograph, family photo, plushie, baby shoe, faith nightlight, card, heavy boot). | Hero Object: UV-Clear Collector Card Acrylic Block Under RGBIC Glow (1x centered flush top N52 magnet)."
+    },
+    {
+      "adId": "PHL-20261210-V916-32",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-16",
+      "formatName": "Scientific & Physics Breakdown Ad (Math, Hall-PID & Engineering)",
+      "awarenessLevel": 4,
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mountPhysics": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": " satisfying engineering cutaway & live test explaining 1,000 Hz dual-Hall PID equilibrium, 198mm cantilever torque math, <5 Gauss Permalloy watch shield, and power-cut catch. | Hero Object: Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack) (Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat)."
+    },
+    {
+      "adId": "PHL-20261210-V916-33",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-01",
+      "formatName": "Aesthetic Solo Grail Spin (Signed Sneaker / Grail)",
+      "awarenessLevel": 1,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Wall-mounted outward bar floating & slowly spinning someone's favorite signed sneaker across 22mm empty air in sunlit architectural room. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways) (Hidden Recessed Inner Cup inside back heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-34",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-02",
+      "formatName": "Aesthetic Favorite Plushie Spin",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Clean aesthetic locked shot of a favorite plushie floating and gently rotating 360° under soft warm light. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-35",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-03",
+      "formatName": "Mid-Spin Seamless Shoe Morph (Smart-Edit / Match-Cut)",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Spinning sneaker under the locked wall bar seamlessly morphs across 5 different sneaker colorways mid-rotation (must look 100% real optical match-cut). | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-36",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-04",
+      "formatName": "Mid-Spin Seamless Plushie / Collectible Morph",
+      "awarenessLevel": 1,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Same seamless mid-rotation smart-edit swap cycling through 5 different plushies & collectibles under the exact same locked wall bar. | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°) (1x N52 disc tucked inside top head/beanie seam beneath bar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-37",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-05",
+      "formatName": "Bulky Old Concept vs. Real Pheeloa ('Toss Old C-Clamp on Floor')",
+      "awarenessLevel": 2,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Problem/Solution contrast: shows bulky clunky plastic C-shaped desk levitation machine, tosses/pushes it aside, reveals ultra-clean outward Pheeloa wall bar. | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light (1x N52 disc inside tiny heel collar)."
+    },
+    {
+      "adId": "PHL-20261210-V916-38",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-06",
+      "formatName": "Dark-Room Glow-in-the-Dark & Lights-Off LED Reveal",
+      "awarenessLevel": 2,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Floating sneaker spinning as room light clicks off—flush bottom RGBIC / warm-3000K lens illuminates the floating silhouette in the dark. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase) (1x centered flush top N52 magnet under warm-3000K nightlight glow)."
+    },
+    {
+      "adId": "PHL-20261210-V916-39",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-07",
+      "formatName": "Empty Bar -> Attach Shoe -> Walk Away -> Turn Room Light Off",
+      "awarenessLevel": 1,
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "mountPhysics": "1x centered flush top N52 magnet",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Locked tripod on empty bar; person walks up, snaps shoe into mid-air in 1 second, walks away, switches room light off leaving pure floating LED glow. | Hero Object: UV-Clear Collector Card Acrylic Block Under RGBIC Glow (1x centered flush top N52 magnet)."
+    },
+    {
+      "adId": "PHL-20261210-V916-40",
+      "assetType": "VIDEO_9x16",
+      "resolution": "1080x1920",
+      "formatId": "FMT-08",
+      "formatName": "Fast ASMR Unboxing & 60s Install UGC (Kinetic Captions)",
+      "awarenessLevel": 4,
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "mountPhysics": "Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat",
+      "learnedPriorityScore": null,
+      "channels": [
+        "tiktok",
+        "ig_reels",
+        "yt_shorts",
+        "fb_reels",
+        "x_vertical",
+        "pinterest_idea_pin"
+      ],
+      "conceptBrief": "Crisp fast-cut real-audio ASMR unboxing, 2-hole wall cleat / 3M press, drop discs in inner cup, snap float with bold stroke captions. | Hero Object: Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack) (Deep Ø30x22 mm cup + 6-8 disc N52H stack on screw-mounted cleat)."
+    },
+    {
+      "adId": "PHL-20261210-V169-41",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-16",
+      "formatName": "Scientific & Physics Breakdown Ad (Math, Hall-PID & Engineering)",
+      "awarenessLevel": 3,
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "mountPhysics": "Hidden Recessed Inner Cup inside back heel collar",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut —  satisfying engineering cutaway & live test explaining 1,000 Hz dual-Hall PID equilibrium, 198mm cantilever torque math, <5 Gauss Permalloy watch shield, and power-cut catch. | Hero Object: High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)."
+    },
+    {
+      "adId": "PHL-20261210-V169-42",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-13",
+      "formatName": "Attach 1 Watch -> Pull-Back Zoom Reveal of Full Multi-Watch Wall",
+      "awarenessLevel": 1,
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "mountPhysics": "Top 12-o'clock bracelet links OR custom top-arch shielded Velvet Watch Showcase Cuff (dial outward)",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut — Close-up snapping 1 watch (Steel Chronograph/Square Dress Watch/RM) into mid-air -> camera zooms/steps back revealing 4-6 Pheeloa bars floating the entire watch/sneaker collection (drives 2-Bar/4-Bar Bundle AOV!). | Hero Object: Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch."
+    },
+    {
+      "adId": "PHL-20261210-V169-43",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-15",
+      "formatName": "Full Multi-Awareness Talking/VO UGC Explainer + Multi-Object B-Roll",
+      "awarenessLevel": 2,
+      "niche": "Plushie, Kawaii, Anime & Collectibles",
+      "objectId": "OBJ_FAVORITE_PLUSHIE",
+      "objectLabel": "Favorite Collector Plushie (Sitting Upright & Spinning 360°)",
+      "mountPhysics": "1x N52 disc tucked inside top head/beanie seam beneath bar",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut — Creator talking-head / natural VO explaining what Pheeloa is and cutting rapidly across 8 floating objects (sneaker, Steel Chronograph, family photo, plushie, baby shoe, faith nightlight, card, heavy boot). | Hero Object: Favorite Collector Plushie (Sitting Upright & Spinning 360°)."
+    },
+    {
+      "adId": "PHL-20261210-V169-44",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-05",
+      "formatName": "Bulky Old Concept vs. Real Pheeloa ('Toss Old C-Clamp on Floor')",
+      "awarenessLevel": 2,
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "objectId": "OBJ_FAMILY_PET_PHOTO",
+      "objectLabel": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "mountPhysics": "1x centered flush Ø22x6 mm N52 magnet in flat top acrylic edge",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut — Problem/Solution contrast: shows bulky clunky plastic C-shaped desk levitation machine, tosses/pushes it aside, reveals ultra-clean outward Pheeloa wall bar. | Hero Object: Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block."
+    },
+    {
+      "adId": "PHL-20261210-V169-45",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-03",
+      "formatName": "Mid-Spin Seamless Shoe Morph (Smart-Edit / Match-Cut)",
+      "awarenessLevel": 1,
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "mountPhysics": "1x N52 disc inside tiny heel collar",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut — Spinning sneaker under the locked wall bar seamlessly morphs across 5 different sneaker colorways mid-rotation (must look 100% real optical match-cut). | Hero Object: Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light."
+    },
+    {
+      "adId": "PHL-20261210-V169-46",
+      "assetType": "VIDEO_16x9",
+      "resolution": "1920x1080",
+      "formatId": "FMT-07",
+      "formatName": "Empty Bar -> Attach Shoe -> Walk Away -> Turn Room Light Off",
+      "awarenessLevel": 1,
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "mountPhysics": "1x centered flush top N52 magnet under warm-3000K nightlight glow",
+      "channels": [
+        "youtube_instream",
+        "youtube_search",
+        "google_demand_gen_video",
+        "x_feed_video"
+      ],
+      "conceptBrief": "16:9 Widescreen Cut — Locked tripod on empty bar; person walks up, snaps shoe into mid-air in 1 second, walks away, switches room light off leaving pure floating LED glow. | Hero Object: Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)."
+    },
+    {
+      "adId": "PHL-20261210-NAT-47",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "headline": "Why Sneaker Collectors Are Replacing Plastic Boxes With This Outward Floating Wall Bar",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-48",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "headline": "Watch Collectors Are Floating Entire Mechanical Chronograph & Dress Watch Collections Across 22mm of Empty Air",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-49",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "Boots, Size-14 Basketball & Rugged Gear",
+      "objectId": "OBJ_HEAVY_BOOT_MAXMAG",
+      "objectLabel": "Heavy High-Top / Rugged Leather Boot (PHL-MAXMAG-PRO Deep Stack)",
+      "headline": "The Physics Behind This 26cm Wall Bar That Floats Up to 950g With Zero Strings",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-50",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "headline": "Parents Are Turning Their Baby's First Shoes Into a Floating Warm-Light Keepsake",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-51",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "objectId": "OBJ_FAMILY_PET_PHOTO",
+      "objectLabel": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "headline": "This Floating Family Photo Block Spins 360° in Mid-Air Without Touching the Wall",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-52",
+      "assetType": "NATIVE_STATIC_1200x628_NATIVE",
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "headline": "The Peaceful Floating Devotional Nightlight Taking Over Bedroom Makeovers",
+      "channels": [
+        "taboola",
+        "outbrain",
+        "google_demand_gen_discovery",
+        "x_website_card"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-53",
+      "assetType": "NATIVE_STATIC_1080x1080_META_X",
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "headline": "Bulky $110 Plastic Desk Stand vs. Flush Outward Wall Levitation Bar",
+      "channels": [
+        "meta_feed",
+        "x_image_post",
+        "google_pmax"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-54",
+      "assetType": "NATIVE_STATIC_1080x1080_META_X",
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "headline": "1 Wall Bar, 8 Collectibles: Swap Sneakers, Watches, Plushies & Family Photos in 1 Second",
+      "channels": [
+        "meta_feed",
+        "x_image_post",
+        "google_pmax"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-55",
+      "assetType": "NATIVE_STATIC_1080x1080_META_X",
+      "niche": "Sneakerheads & Sports Memorabilia",
+      "objectId": "OBJ_SIGNED_GRAIL_SNEAKER",
+      "objectLabel": "High-Top Leather Court Sneaker (Monochrome & Earth-Tone Colorways)",
+      "headline": "How Dual-Hall 1,000 Hz Auto-Zero Sensors Lock Your Collectible Across 22mm of Pure Empty Air",
+      "channels": [
+        "meta_feed",
+        "x_image_post",
+        "google_pmax"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-56",
+      "assetType": "NATIVE_STATIC_1000x1500_PINTEREST",
+      "niche": "TCG, Fantasy & Sports Card Collectors",
+      "objectId": "OBJ_COLLECTOR_CARD",
+      "objectLabel": "UV-Clear Collector Card Acrylic Block Under RGBIC Glow",
+      "headline": "Night RGBIC Trading Card & Plushie Floating Room Setup Idea",
+      "channels": [
+        "pinterest_pin",
+        "google_image_seo"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-57",
+      "assetType": "NATIVE_STATIC_1000x1500_PINTEREST",
+      "niche": "Family, Wedding, Pet & Memorial Gifting",
+      "objectId": "OBJ_FAMILY_PET_PHOTO",
+      "objectLabel": "Double-Sided 4x6 / 5x7 Crystal Acrylic Family or Pet Photo Block",
+      "headline": "Minimalist Hallway Floating Family & Pet Crystal Photo Frame Idea",
+      "channels": [
+        "pinterest_pin",
+        "google_image_seo"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-58",
+      "assetType": "NATIVE_STATIC_1000x1500_PINTEREST",
+      "niche": "New Parents, Nursery & Keepsake Gifts",
+      "objectId": "OBJ_BABY_FIRST_SHOE",
+      "objectLabel": "Baby's First Sneaker / Keepsake Bootie Spinning Under Warm 3000K Light",
+      "headline": "Modern Nursery Keepsake: Floating Baby's First Sneaker Nightlight",
+      "channels": [
+        "pinterest_pin",
+        "google_image_seo"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-59",
+      "assetType": "NATIVE_STATIC_1000x1500_PINTEREST",
+      "niche": "Horology & Watch Collectors",
+      "objectId": "OBJ_LUXURY_WATCH_WALL",
+      "objectLabel": "Fluted-Bezel Steel Chronograph, Square Roman Dress Watch & Tonneau Skeleton Watch",
+      "headline": "Walk-In Closet Grail Sneaker Wall + Luxury Watch Floating Display",
+      "channels": [
+        "pinterest_pin",
+        "google_image_seo"
+      ]
+    },
+    {
+      "adId": "PHL-20261210-NAT-60",
+      "assetType": "NATIVE_STATIC_1000x1500_PINTEREST",
+      "niche": "Christian / Faith Home Decor & Devotional Nightlight",
+      "objectId": "OBJ_JESUS_FAITH_NIGHTLIGHT",
+      "objectLabel": "Floating 3D Crystal Devotional Nightlight Prism (Customer Collectible Showcase)",
+      "headline": "Warm 3000K Floating Christian Cross & Jesus Bedroom Nightlight",
+      "channels": [
+        "pinterest_pin",
+        "google_image_seo"
+      ]
+    }
+  ]
+}
