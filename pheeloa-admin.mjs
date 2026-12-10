@@ -93,11 +93,11 @@ function computeMagnetMath(grams) {
     gap = "22.2 mm";
   } else if (g <= 540) {
     setup = "3× Stacked Ø22×3 mm Silver N52 Discs in Recessed Inner Cup pinned inside sneaker back heel roof (300–540 g tier)";
-    fastener = "6061-T6 Slide-Lock Cleat + 2× #10 (M4.8×38 mm) Pan-Head Screws & Heavy-Duty Self-Drilling Zinc Auger Drywall Anchors (400 N pair = 5.46× static SF)";
+    fastener = "2-Hole 6061-T6 Wall Cleat + 2× #10 (M4.8×38 mm) Pan-Head Screws & Heavy-Duty Self-Drilling Zinc Auger Drywall Anchors (400 N pair = 5.46× static SF)";
     gap = "21.0 mm";
   } else {
     setup = "4× Stacked Ø22×3 mm Silver N52 Discs in Recessed Inner Cup pinned inside sneaker back heel roof (540–779 g tier · +2 spare discs left in box!)";
-    fastener = "6061-T6 Slide-Lock Cleat + 2× #10 (M4.8×38 mm) Pan-Head Screws & Heavy-Duty Self-Drilling Zinc Auger Drywall Anchors (400 N pair = 5.46× static SF)";
+    fastener = "2-Hole 6061-T6 Wall Cleat + 2× #10 (M4.8×38 mm) Pan-Head Screws & Heavy-Duty Self-Drilling Zinc Auger Drywall Anchors (400 N pair = 5.46× static SF)";
     gap = "19.8 mm";
   }
   return { g, lbs, oz, setup, fastener, gap };
@@ -166,7 +166,7 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-PHOTO-4X6</code></td>
-              <td style="padding:8px;"><strong>Double-Sided 4×6 Acrylic Photo Block</strong><br><span style="color:#64748b;">Hollow-Chamber Crystal PMMA + 2× Flush Top-Edge Ø22×3 mm N52 Discs</span></td>
+              <td style="padding:8px;"><strong>Double-Sided 4×6 Acrylic Photo Block</strong><br><span style="color:#64748b;">Hollow-Chamber Crystal PMMA + 1× Centered Flush Top-Edge Ø22×6 mm N52 Magnet</span></td>
               <td style="padding:8px;"><strong>152 × 102 × 24 mm</strong><br>(6.00 × 4.00 × 0.94 in)</td>
               <td style="padding:8px;"><strong>222 g</strong> (0.49 lb)</td>
               <td style="padding:8px;"><strong>185 × 135 × 38 mm</strong><br><strong>295 g</strong> (0.65 lb)</td>
@@ -202,7 +202,7 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-PHOTO-5X7</code></td>
-              <td style="padding:8px;"><strong>Double-Sided 5×7 Panoramic Acrylic Photo Frame</strong><br><span style="color:#64748b;">Bevel-Edged Crystal PMMA + 2× Flush Top Ø22×3 mm N52 Discs</span></td>
+              <td style="padding:8px;"><strong>Double-Sided 5×7 Panoramic Acrylic Photo Frame</strong><br><span style="color:#64748b;">Bevel-Edged Crystal PMMA + 1× Centered Flush Top-Edge Ø22×6 mm N52 Magnet</span></td>
               <td style="padding:8px;"><strong>178 × 127 × 24 mm</strong><br>(7.00 × 5.00 × 0.94 in)</td>
               <td style="padding:8px;"><strong>298 g</strong> (0.66 lb)</td>
               <td style="padding:8px;"><strong>215 × 160 × 38 mm</strong><br><strong>380 g</strong> (0.84 lb)</td>
@@ -211,7 +211,7 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-SLAB-CASE</code></td>
-              <td style="padding:8px;"><strong>UV-Clear Collector Trading Card Floating Acrylic Frame</strong><br><span style="color:#64748b;">Fits Standard 2.5×3.5 in Collector Cards &amp; Sleeves + 2× Flush Top N52 Discs</span></td>
+              <td style="padding:8px;"><strong>UV-Clear Collector Trading Card Floating Acrylic Frame</strong><br><span style="color:#64748b;">Fits Standard 2.5×3.5 in Collector Cards &amp; Sleeves + 1× Centered Flush Top N52 Magnet</span></td>
               <td style="padding:8px;"><strong>92 × 145 × 20 mm</strong><br>(3.62 × 5.71 × 0.79 in)</td>
               <td style="padding:8px;"><strong>215 g</strong> (0.47 lb)</td>
               <td style="padding:8px;"><strong>180 × 125 × 36 mm</strong><br><strong>275 g</strong> (0.61 lb)</td>
@@ -220,12 +220,21 @@ function renderWorkshopTab(d) {
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-WATCH-CUFF</code></td>
-              <td style="padding:8px;"><strong>Microfiber Velvet Watch &amp; Bracelet Floating Cuff</strong><br><span style="color:#64748b;">Charcoal Velvet Cuff + Flush Top Ø30×16 mm Cup + 2× N52 Discs</span></td>
+              <td style="padding:8px;"><strong>Custom Velvet Watch Carrier Showcase Cuff</strong><br><span style="color:#64748b;">Top-Arch Ø30×16 mm Socket + 1.2 mm Permalloy-80 Shield (&lt;5 Gauss at Dial)</span></td>
               <td style="padding:8px;"><strong>76 × 54 × 42 mm</strong><br>(2.99 × 2.13 × 1.65 in)</td>
-              <td style="padding:8px;"><strong>98 g</strong> (3.46 oz)</td>
-              <td style="padding:8px;"><strong>105 × 85 × 60 mm</strong><br><strong>135 g</strong> (4.76 oz)</td>
-              <td style="padding:8px;">48 pcs · 340×270×255 mm · 7.0 kg</td>
+              <td style="padding:8px;"><strong>104 g</strong> (3.67 oz)</td>
+              <td style="padding:8px;"><strong>105 × 85 × 72 mm</strong><br><strong>144 g</strong> (5.08 oz)</td>
+              <td style="padding:8px;">48 pcs · 445×275×240 mm · 7.1 kg</td>
               <td style="padding:8px;"><strong>$16.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-MAXMAG-PRO</code></td>
+              <td style="padding:8px;"><strong>Max-Pull Heavy-Duty N52H Magnet Upgrade Kit</strong><br><span style="color:#64748b;">Deep Ø30×22 mm Cup + 8× N52H Discs (4 Double Stacks) + 2× Grip Pads (540–950 g)</span></td>
+              <td style="padding:8px;"><strong>Cup: Ø30 × 22 mm</strong><br>8× Discs: Ø22 × 3 mm</td>
+              <td style="padding:8px;"><strong>92 g</strong> (3.25 oz)</td>
+              <td style="padding:8px;"><strong>135 × 95 × 34 mm</strong><br><strong>135 g</strong> (4.76 oz)</td>
+              <td style="padding:8px;">48 pcs · 395×295×220 mm · 7.0 kg</td>
+              <td style="padding:8px;"><strong>$24.00</strong></td>
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-CORD-HIDE</code></td>
