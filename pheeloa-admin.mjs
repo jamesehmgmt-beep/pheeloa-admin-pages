@@ -191,6 +191,51 @@ function renderWorkshopTab(d) {
               <td style="padding:8px;">60 pcs · 250×185×190 mm · 5.9 kg</td>
               <td style="padding:8px;"><strong>$12.00</strong></td>
             </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-PRO-3CUP-18M</code></td>
+              <td style="padding:8px;"><strong>3-Item Pro Rotation Pack (3× Cups + 18× N52)</strong><br><span style="color:#64748b;">Keep 3 collectibles pre-loaded simultaneously for 1-second swaps</span></td>
+              <td style="padding:8px;"><strong>3× Ø30×16 mm Cups</strong><br>18× Ø22×3 mm Discs</td>
+              <td style="padding:8px;"><strong>199.2 g</strong> (7.03 oz)</td>
+              <td style="padding:8px;"><strong>165 × 110 × 32 mm</strong><br><strong>245 g</strong> (0.54 lb)</td>
+              <td style="padding:8px;">36 pcs · 350×240×210 mm · 9.3 kg</td>
+              <td style="padding:8px;"><strong>$29.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-PHOTO-5X7</code></td>
+              <td style="padding:8px;"><strong>Double-Sided 5×7 Panoramic Acrylic Photo Frame</strong><br><span style="color:#64748b;">Bevel-Edged Crystal PMMA + 2× Flush Top Ø22×3 mm N52 Discs</span></td>
+              <td style="padding:8px;"><strong>178 × 127 × 24 mm</strong><br>(7.00 × 5.00 × 0.94 in)</td>
+              <td style="padding:8px;"><strong>298 g</strong> (0.66 lb)</td>
+              <td style="padding:8px;"><strong>215 × 160 × 38 mm</strong><br><strong>380 g</strong> (0.84 lb)</td>
+              <td style="padding:8px;">20 pcs · 445×335×205 mm · 8.2 kg</td>
+              <td style="padding:8px;"><strong>$26.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-SLAB-CASE</code></td>
+              <td style="padding:8px;"><strong>UV-Clear Collector Trading Card Floating Acrylic Frame</strong><br><span style="color:#64748b;">Fits Standard 2.5×3.5 in Collector Cards &amp; Sleeves + 2× Flush Top N52 Discs</span></td>
+              <td style="padding:8px;"><strong>92 × 145 × 20 mm</strong><br>(3.62 × 5.71 × 0.79 in)</td>
+              <td style="padding:8px;"><strong>215 g</strong> (0.47 lb)</td>
+              <td style="padding:8px;"><strong>180 × 125 × 36 mm</strong><br><strong>275 g</strong> (0.61 lb)</td>
+              <td style="padding:8px;">30 pcs · 380×270×230 mm · 8.8 kg</td>
+              <td style="padding:8px;"><strong>$22.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-WATCH-CUFF</code></td>
+              <td style="padding:8px;"><strong>Microfiber Velvet Watch &amp; Bracelet Floating Cuff</strong><br><span style="color:#64748b;">Charcoal Velvet Cuff + Flush Top Ø30×16 mm Cup + 2× N52 Discs</span></td>
+              <td style="padding:8px;"><strong>76 × 54 × 42 mm</strong><br>(2.99 × 2.13 × 1.65 in)</td>
+              <td style="padding:8px;"><strong>98 g</strong> (3.46 oz)</td>
+              <td style="padding:8px;"><strong>105 × 85 × 60 mm</strong><br><strong>135 g</strong> (4.76 oz)</td>
+              <td style="padding:8px;">48 pcs · 340×270×255 mm · 7.0 kg</td>
+              <td style="padding:8px;"><strong>$16.00</strong></td>
+            </tr>
+            <tr style="border-bottom:1px solid #e4e4e7;">
+              <td style="padding:8px;"><code>PHL-CORD-HIDE</code></td>
+              <td style="padding:8px;"><strong>Paintable Flush Wall Cord-Concealer Raceway Kit</strong><br><span style="color:#64748b;">2× 50 cm Matte Black + 2× 50 cm Matte White Channels + 2m Dry 3M</span></td>
+              <td style="padding:8px;"><strong>4× 500 × 14 × 9 mm</strong><br>(2.0 m Total Channel)</td>
+              <td style="padding:8px;"><strong>165 g</strong> (5.82 oz)</td>
+              <td style="padding:8px;"><strong>520 × 65 × 32 mm</strong><br><strong>220 g</strong> (7.76 oz)</td>
+              <td style="padding:8px;">40 pcs · 540×280×275 mm · 9.4 kg</td>
+              <td style="padding:8px;"><strong>$14.00</strong></td>
+            </tr>
             <tr>
               <td style="padding:8px;"><code>PHL-BDL-2X / 3X / 4X</code></td>
               <td style="padding:8px;"><strong>Mix &amp; Match Multi-Bar Bundles</strong><br><span style="color:#64748b;">2-Pack (16% Off) · 3-Pack (25% Off) · 4-Pack (30% Off · Free Shipping)</span></td>
