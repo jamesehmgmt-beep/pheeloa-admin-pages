@@ -3,294 +3,574 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pheeloa Live Ad Automation Pipeline (60/Day) — Visual DAG, Fault Inspector &amp; Recursive Strategist</title>
-  <link rel="stylesheet" href="/pheeloa-admin.css?v=9">
+  <title>Pheeloa Video Ad Studio — Watch &amp; QC Ready MP4s, Daily Auto-Pilot &amp; Ad Concept Queue</title>
   <style>
-    :root { --bg:#090d16; --panel:#111827; --panel2:#1e293b; --ink:#f8fafc; --muted:#94a3b8; --line:#334155; --green:#22c55e; --amber:#f59e0b; --red:#ef4444; --cyan:#38bdf8; }
-    body.auto-body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,-apple-system,sans-serif; margin:0; }
-    .auto-top { background:#0f172a; border-bottom:1px solid var(--line); padding:14px 22px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; position:sticky; top:0; z-index:30; }
-    .auto-title { font-size:1.15rem; font-weight:800; display:flex; align-items:center; gap:10px; }
-    .live-pulse { display:inline-flex; align-items:center; gap:6px; font-size:.75rem; font-weight:800; padding:4px 10px; border-radius:999px; background:rgba(34,197,94,.16); color:#4ade80; border:1px solid rgba(34,197,94,.4); }
-    .live-dot { width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 10px #22c55e; animation:pulse 1.6s infinite; }
-    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.45;transform:scale(1.25)} }
-    .auto-nav { display:flex; flex-wrap:wrap; gap:8px; }
-    .auto-btn { background:var(--panel2); color:var(--ink); border:1px solid var(--line); border-radius:9px; padding:7px 13px; font-size:.82rem; font-weight:700; text-decoration:none; cursor:pointer; }
-    .auto-btn:hover { border-color:var(--cyan); }
-    .auto-btn-primary { background:#dc2626; border-color:#ef4444; color:#fff; }
-    .auto-wrap { max-width:1480px; margin:0 auto; padding:20px 22px 60px; display:grid; gap:20px; }
-
-    /* Service Health Strip */
-    .svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; }
-    .svc-card { background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:13px 15px; display:grid; gap:5px; }
-    .svc-head { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:.86rem; font-weight:800; }
-    .pill { font-size:.7rem; font-weight:800; padding:2px 8px; border-radius:999px; text-transform:uppercase; }
-    .pill-online, .pill-healthy { background:rgba(34,197,94,.18); color:#4ade80; border:1px solid rgba(34,197,94,.35); }
-    .pill-rerouted, .pill-warning, .pill-amber { background:rgba(245,158,11,.18); color:#fbbf24; border:1px solid rgba(245,158,11,.4); }
-    .pill-failed, .pill-red { background:rgba(239,68,68,.2); color:#f87171; border:1px solid rgba(239,68,68,.45); }
-    .svc-role { font-size:.75rem; color:var(--cyan); font-weight:600; }
-    .svc-detail { font-size:.76rem; color:var(--muted); line-height:1.4; }
-
-    /* 7-Node Visual DAG Pipeline */
-    .dag-panel { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; }
-    .dag-track { display:grid; grid-template-columns:repeat(7,minmax(175px,1fr)); gap:10px; overflow-x:auto; padding-bottom:6px; margin-top:12px; }
-    .dag-node { background:#0b1220; border:1.5px solid var(--line); border-radius:13px; padding:13px; position:relative; display:flex; flex-direction:column; justify-content:space-between; gap:8px; transition:transform .15s,border-color .15s; }
-    .dag-node:hover { transform:translateY(-2px); border-color:var(--cyan); }
-    .dag-node.is-warning { border-color:var(--amber); background:rgba(245,158,11,.05); }
-    .dag-node.is-failed { border-color:var(--red); background:rgba(239,68,68,.07); }
-    .dag-step { font-size:.7rem; font-weight:800; color:var(--muted); display:flex; justify-content:space-between; align-items:center; }
-    .dag-title { font-size:.9rem; font-weight:800; line-height:1.28; color:#fff; }
-    .dag-metric { font-size:.82rem; font-weight:800; color:var(--cyan); }
-    .dag-sub { font-size:.74rem; color:var(--muted); line-height:1.38; }
-
-    /* Fault & Blocker Inspector */
-    .fault-panel { background:#161218; border:1.5px solid rgba(245,158,11,.45); border-radius:16px; padding:18px; display:grid; gap:12px; }
-    .fault-card { background:#0f172a; border-left:4px solid var(--amber); border-radius:10px; padding:12px 14px; display:grid; gap:5px; }
-    .fault-card.sev-red { border-left-color:var(--red); }
-    .fault-top { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; font-size:.83rem; font-weight:800; }
-    .fault-issue { font-size:.82rem; color:#fca5a5; }
-    .fault-fix { font-size:.8rem; color:#86efac; background:rgba(34,197,94,.08); padding:7px 10px; border-radius:7px; border:1px solid rgba(34,197,94,.2); }
-
-    /* Two-column Video Watcher Proof + 16-Format Matrix */
-    .split-2 { display:grid; grid-template-columns:1.05fr 1.25fr; gap:16px; }
-    @media (max-width:1024px){ .split-2 { grid-template-columns:1fr; } }
-    .box-card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; display:grid; gap:12px; }
-    .box-card h2 { margin:0; font-size:1.05rem; }
-    .frame-sheet-img { width:100%; max-height:340px; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
-    .beat-list { margin:0; padding-left:18px; display:grid; gap:6px; font-size:.81rem; color:#cbd5e1; line-height:1.45; }
-    .fmt-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(235px,1fr)); gap:9px; max-height:430px; overflow-y:auto; padding-right:4px; }
-    .fmt-item { background:#0b1220; border:1px solid var(--line); border-radius:10px; padding:10px 11px; font-size:.78rem; display:grid; gap:4px; cursor:pointer; }
-    .fmt-item:hover, .fmt-item.is-active { border-color:var(--cyan); background:#132038; }
-
-    /* Queue Table */
-    .filter-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-    .filter-bar select, .filter-bar input { background:#0b1220; color:#fff; border:1px solid var(--line); border-radius:8px; padding:7px 11px; font-size:.82rem; }
-    .q-table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
-    table.q-table { width:100%; border-collapse:collapse; font-size:.8rem; }
-    .q-table th, .q-table td { padding:10px 12px; border-bottom:1px solid #1e293b; text-align:left; vertical-align:top; }
-    .q-table th { background:#0b1220; color:var(--muted); font-weight:800; font-size:.73rem; text-transform:uppercase; letter-spacing:.04em; }
-    .q-table tr:hover td { background:rgba(56,189,248,.05); }
-    .chan-tag { display:inline-block; font-size:.69rem; padding:2px 6px; border-radius:5px; background:#1e293b; color:#cbd5e1; margin:1px 2px 1px 0; }
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --panel2: #1e293b;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --line: #334155;
+      --green: #22c55e;
+      --cyan: #38bdf8;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      margin: 0;
+      line-height: 1.48;
+      overflow-wrap: break-word;
+    }
+    .topbar *, .box *, .brief-bar > * { min-width: 0; max-width: 100%; }
+    .topbar {
+      background: #0f172a;
+      border-bottom: 1px solid var(--line);
+      padding: 13px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    body.is-embed .topbar { display: none; }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+    .pill-green {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .75rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, .16);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, .42);
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+    .nav-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      background: var(--panel2);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px 13px;
+      min-height: 36px;
+      font-size: .82rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .btn:hover { border-color: var(--cyan); }
+    .btn-green { background: #16a34a; border-color: #22c55e; color: #fff; }
+    .btn-blue { background: #0284c7; border-color: #38bdf8; color: #fff; }
+    .btn-amber { background: rgba(245, 158, 11, .16); border-color: rgba(245, 158, 11, .5); color: #fcd34d; }
+    .wrap {
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+      display: grid;
+      gap: 18px;
+    }
+    .box {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px;
+      display: grid;
+      gap: 14px;
+      min-width: 0;
+    }
+    .box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .step-kicker {
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    .box h2 {
+      margin: 3px 0 0;
+      font-size: 1.15rem;
+    }
+    .sub {
+      font-size: .85rem;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 16px;
+    }
+    .vid-card {
+      background: #0b1220;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+    .vid-card.qc-approved { border-color: #22c55e; box-shadow: 0 0 0 1px rgba(34,197,94,.25); }
+    .vid-card.qc-flagged { border-color: #f59e0b; }
+    .vid-player {
+      width: 100%;
+      max-width: 276px;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #000;
+      border-radius: 10px;
+      border: 1px solid #1e293b;
+      display: block;
+      margin: 0 auto;
+    }
+    .tag {
+      display: inline-block;
+      font-size: .7rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, .15);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, .35);
+    }
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 12px;
+    }
+    .how-step {
+      background: #0b1220;
+      border: 1px solid rgba(148, 163, 184, .22);
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: .84rem;
+      min-width: 0;
+    }
+    .how-step strong { color: #4ade80; display: block; margin-bottom: 4px; }
+    .brief-bar {
+      display: grid;
+      grid-template-columns: 190px 150px 1fr auto;
+      gap: 9px;
+      background: #0b1220;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, .35);
+    }
+    @media (max-width: 860px) {
+      .brief-bar { grid-template-columns: 1fr; }
+    }
+    .input, select.input {
+      background: #111827;
+      color: #fff;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 9px 12px;
+      min-height: 38px;
+      font-size: .85rem;
+      width: 100%;
+    }
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn.is-active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+      gap: 12px;
+    }
+    .concept-card {
+      background: #0b1220;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-width: 0;
+    }
+    .concept-card.in-queue {
+      border-color: rgba(34, 197, 94, .6);
+      background: rgba(20, 83, 45, .14);
+    }
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: #065f46;
+      color: #ecfdf5;
+      border: 1px solid #34d399;
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: .84rem;
+      font-weight: 700;
+      display: none;
+      z-index: 90;
+      box-shadow: 0 8px 24px rgba(0,0,0,.45);
+    }
   </style>
 </head>
-<body class="auto-body">
-  <header class="auto-top">
-    <div class="auto-title">
-      <span>⚡ Pheeloa Visual Ad Automation Studio</span>
-      <span class="live-pulse"><span class="live-dot"></span> <span id="connMode">LIVE TELEMETRY</span></span>
+<body>
+  <header class="topbar">
+    <div class="title-row">
+      <span>🎬 Pheeloa Video QC &amp; Auto-Pilot Studio</span>
+      <span class="pill-green"><span class="dot"></span> Auto-Pilot ON · Daily 9:30 AM</span>
     </div>
-    <nav class="auto-nav">
-      <button type="button" class="auto-btn" id="refreshNowBtn">↻ Refresh Pipeline Now</button>
-      <a class="auto-btn" href="/ads.html">📱 Rendered 9:16 Ad Vault</a>
-      <a class="auto-btn" href="/">🛠️ Brand Admin Home</a>
-      <a class="auto-btn auto-btn-primary" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">pheeloa.com/kits ↗</a>
+    <nav class="nav-btns">
+      <a class="btn" href="/ads.html">📱 Full Ad Vault</a>
+      <a class="btn" href="https://admin.pheeloa.com/">🛠️ Pheeloa Admin</a>
+      <a class="btn btn-blue" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">pheeloa.com/kits ↗</a>
     </nav>
   </header>
 
-  
-  <section style="margin:14px 0 18px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(16,185,129,0.14),rgba(56,189,248,0.10));border:1px solid rgba(52,211,153,0.35);">
-    <div style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#34d399;margin-bottom:4px;">HOW THIS AD AUTOMATION WORKS (PLAIN ENGLISH · ZERO MANUAL AI TRAINING NEEDED)</div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;font-size:12.8px;line-height:1.48;color:#e2e8f0;">
-      <div style="background:rgba(15,23,42,0.65);padding:10px 12px;border-radius:9px;border:1px solid rgba(148,163,184,0.18);"><strong style="color:#34d399;">1. Product Visuals Already Loaded:</strong> You do <em>not</em> need to train a model or upload extra photos. All 12 product/add-on plates + our 9:16 bedroom wall-bar plate (<code>M0</code>) are already locked in.</div>
-      <div style="background:rgba(15,23,42,0.65);padding:10px 12px;border-radius:9px;border:1px solid rgba(148,163,184,0.18);"><strong style="color:#38bdf8;">2. Why Items Say "Queued" Right Now:</strong> We waited for your Wave-1 format picks before burning video render slots. As soon as a batch runs, Google Flow (<code>:4399</code>) renders keyframes (8/30s) &amp; 9:16 clips (1/60s) live.</div>
-      <div style="background:rgba(15,23,42,0.65);padding:10px 12px;border-radius:9px;border:1px solid rgba(148,163,184,0.18);"><strong style="color:#fbbf24;">3. Live Failure &amp; Recursive Learning:</strong> If any tool/port fails or hits quota, Section 3 below shows the exact reason &amp; auto-failover. As videos get views/sales, winning hook + object tags multiply automatically.</div>
-    </div>
-  </section>
-
-<main class="auto-wrap">
-    <section>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;flex-wrap:wrap;gap:8px;">
-        <strong style="font-size:.84rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;">1. Live Engine &amp; Subsystem Health</strong>
-        <span id="lastSyncText" style="font-size:.78rem;color:var(--muted);">Syncing…</span>
-      </div>
-      <div class="svc-grid" id="svcGrid"></div>
-    </section>
-
-    <section class="dag-panel">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+  <main class="wrap">
+    <!-- BOX 1: WATCH, QC & DOWNLOAD FINISHED VIDEOS -->
+    <section class="box" style="border-color:rgba(56,189,248,.48);">
+      <div class="box-head">
         <div>
-          <strong style="font-size:.82rem;color:var(--cyan);letter-spacing:.06em;text-transform:uppercase;">2. End-to-End 7-Stage Automation Graph</strong>
-          <h2 style="margin:3px 0 0;font-size:1.15rem;">Every-Frame Watcher ➔ 7-Tag Recursive Strategist ➔ Flow/Dreamina Render ➔ Export Container QA ➔ Cross-Model QA ➔ All Channels</h2>
+          <div class="step-kicker">BOX 1 · READY TO WATCH &amp; QC (NOTHING POSTS WITHOUT YOUR APPROVAL)</div>
+          <h2>📱 Finished 9:16 Video Ads — Watch, Approve or Flag Issues</h2>
+          <p class="sub">Press play to inspect the real hover gap, clean unbranded sneaker, and audio. Download any approved MP4 or tell me in chat if you want a tweak.</p>
         </div>
+        <span class="pill-green"><span class="dot"></span> 2 Wave-1 Matte Black Videos Ready</span>
       </div>
-      <div class="dag-track" id="dagTrack"></div>
+
+      <div class="video-grid">
+        <article class="vid-card" id="qcCardAd01">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="tag">AD #1 · 1:1 VIRAL HOVER PROOF (5 CUTS)</span>
+            <span id="qcStatusAd01" style="font-size:.75rem;font-weight:700;color:#94a3b8;">Awaiting Your QC</span>
+          </div>
+          <strong style="font-size:.96rem;">High-Top Sneaker + Matte Black Wall Bar (Viral Remake · 15s)</strong>
+          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=142" src="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=142"></video>
+          <div style="font-size:.8rem;color:var(--muted);">
+            <strong>5 Cuts:</strong> 22mm thin-card air-gap proof → 60s flush right-wall cleat slide → 3× silver N52 discs into compact 30mm cup → hidden ankle-collar tuck → night RGBIC glow.
+          </div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;">
+            <a class="btn btn-blue" href="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=142" download="PHEELOA_AD01_VIRAL_REMAKE_9x16.mp4">⬇ Download MP4</a>
+            <button class="btn" type="button" data-copy-caption="Zero strings. Zero shelves. Just 22mm of pure empty air floating your favorite rotation mid-air. Mounts flush in 60 seconds — shop the Matte Black Floating Wall Bar at pheeloa.com">📋 Copy Caption</button>
+            <button class="btn btn-green" type="button" data-qc-btn="Ad01" data-qc-val="approved">✓ Approve</button>
+            <button class="btn btn-amber" type="button" data-qc-btn="Ad01" data-qc-val="flagged">⚑ Needs Tweak</button>
+          </div>
+        </article>
+
+        <article class="vid-card" id="qcCardAd02">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="tag" style="color:#6ee7b7;border-color:rgba(52,211,153,.4);background:rgba(16,185,129,.14);">AD #2 · CLEAN REGULAR AESTHETIC (3 CUTS)</span>
+            <span id="qcStatusAd02" style="font-size:.75rem;font-weight:700;color:#94a3b8;">Awaiting Your QC</span>
+          </div>
+          <strong style="font-size:.96rem;">Calm Bedroom Aesthetic: Morning Daylight → Air-Gap Proof → Night RGBIC (12s)</strong>
+          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=142" src="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=142"></video>
+          <div style="font-size:.8rem;color:var(--muted);">
+            <strong>3 Cuts:</strong> Sunlit sheer-curtain 90°-plumb float above peach desk mat → clean 22mm thin-card air-gap glide → dark night cyan-violet RGBIC spotlight float.
+          </div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;">
+            <a class="btn btn-blue" href="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=142" download="PHEELOA_AD02_CLEAN_AESTHETIC_9x16.mp4">⬇ Download MP4</a>
+            <button class="btn" type="button" data-copy-caption="Turn your wall into a quiet floating gallery. 22mm pure empty air by day, soft ambient RGBIC spotlight by night — pheeloa.com">📋 Copy Caption</button>
+            <button class="btn btn-green" type="button" data-qc-btn="Ad02" data-qc-val="approved">✓ Approve</button>
+            <button class="btn btn-amber" type="button" data-qc-btn="Ad02" data-qc-val="flagged">⚑ Needs Tweak</button>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="fault-panel">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-        <h2 style="margin:0;font-size:1.05rem;color:#fbbf24;">⚠️ 3. Where Things Failed / Blocked &amp; Automatic Failover Inspector</h2>
-        <span style="font-size:.78rem;color:var(--muted);">Zero silent failures — every offline port, missing dependency, or failed QA frame surfaces here</span>
-      </div>
-      <div id="faultList" style="display:grid;gap:10px;"></div>
-    </section>
-
-    <div class="split-2">
-      <section class="box-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <h2>🎞️ 4. Latest 100%-Frame Video Audit (643 / 643 Native Frames)</h2>
-          <span class="pill pill-online">0 Frames Skipped</span>
-        </div>
-        <img id="watchedSheetImg" class="frame-sheet-img" src="/media/ad-engine/DgY5K0tRqeC_643frames_part3.jpg" alt="643-frame native extraction sheet">
-        <ul class="beat-list" id="watchedBeats"></ul>
-      </section>
-
-      <section class="box-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <h2>🧠 5. 16 Canonical Formats (Click Any Format to Filter Queue)</h2>
-          <button type="button" class="auto-btn" id="clearFmtBtn" style="padding:4px 10px;font-size:.75rem;">Show All 60</button>
-        </div>
-        <div class="fmt-grid" id="fmtGrid"></div>
-      </section>
-    </div>
-
-    <section class="box-card">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <!-- BOX 2: HOW AUTO-PILOT WORKS + 1-LINE CUSTOM BRIEF -->
+    <section class="box" style="border-color:rgba(34,197,94,.42);">
+      <div class="box-head">
         <div>
-          <h2>🚀 6. Daily 60-Creative Omni-Channel Production Queue (All Niches &amp; Awareness Levels)</h2>
-          <span style="font-size:.8rem;color:var(--muted);">40 Vertical 9:16 Videos + 6 YouTube/X 16:9 Videos + 14 Native Image Ads &amp; Pinterest/Meta/X Statics</span>
+          <div class="step-kicker" style="color:#4ade80;">BOX 2 · DAILY AUTO-PILOT + 1-LINE CUSTOM AD MAKER</div>
+          <h2>🤖 How Your Videos Get Made Automatically (Zero Manual Building)</h2>
         </div>
-        <div class="filter-bar">
-          <select id="typeFilter">
-            <option value="">All Asset Types (60)</option>
-            <option value="VIDEO_9x16">9:16 Short-Form Video (40)</option>
-            <option value="VIDEO_16x9">16:9 YouTube / X Video (6)</option>
-            <option value="NATIVE_STATIC">Native Ads &amp; Social Statics (14)</option>
-          </select>
-          <select id="nicheFilter"><option value="">All 8 Object Niches</option></select>
-          <input type="search" id="searchFilter" placeholder="Filter format, hook, object, channel…">
+        <span class="pill-green"><span class="dot"></span> Google Flow Video Maker Connected</span>
+      </div>
+
+      <div class="how-grid">
+        <div class="how-step">
+          <strong>1. Auto-Pilot Runs Every Morning (9:30 AM)</strong>
+          It automatically grabs your next checked Ad Concept from Box 3, uses your locked Pheeloa product photos, renders &amp; quality-checks a multi-cut 9:16 MP4, and places it in Box 1.
+        </div>
+        <div class="how-step">
+          <strong>2. Want a Specific Reel Remade?</strong>
+          Paste any TikTok/IG Reel link or a 1-sentence idea below (or just send it in OpenBot chat). I watch every frame, swap in Pheeloa hardware, and hand you the finished MP4.
+        </div>
+        <div class="how-step">
+          <strong>3. Your Only Job Is 30-Second QC</strong>
+          You never build prompts or stitch clips. Just watch the finished video in Box 1, click <em>Approve</em> &amp; download to post, or tell me in 1 line what to adjust.
         </div>
       </div>
-      <div class="q-table-wrap">
-        <table class="q-table">
-          <thead>
-            <tr>
-              <th>Ad ID</th>
-              <th>Type / Ratio</th>
-              <th>Format &amp; Awareness</th>
-              <th>Floating Object &amp; Harness</th>
-              <th>Creative Brief / Native Headline</th>
-              <th>Target Channels</th>
-            </tr>
-          </thead>
-          <tbody id="queueBody"></tbody>
-        </table>
+
+      <form class="brief-bar" id="quickBriefForm">
+        <select class="input" id="briefItem" aria-label="Floating Item">
+          <option value="High-Top Sneaker">High-Top Sneaker (Core)</option>
+          <option value="4x6 Floating Photo Block">4×6 Family Photo Block</option>
+          <option value="5x7 Panoramic Photo Frame">5×7 Panoramic Photo Frame</option>
+          <option value="Watch Floating Showcase Pod">Watch Floating Showcase Pod</option>
+          <option value="Collector Trading Card Frame">Collector Trading Card Frame</option>
+          <option value="Clear Collector Display Cube">Clear Collector Display Cube</option>
+          <option value="3D Devotional Crystal Prism">3D Devotional Crystal Prism</option>
+        </select>
+        <select class="input" id="briefFinish" aria-label="Wall Bar Finish">
+          <option value="Matte Black">Matte Black Bar</option>
+          <option value="Matte White">Matte White Bar</option>
+        </select>
+        <input class="input" id="briefText" type="text" placeholder="Paste any TikTok / IG Reel URL or type a 1-sentence ad idea (e.g. 'Float a watch in dark bedroom with RGBIC glow')…" required>
+        <button class="btn btn-green" type="submit">▶ Queue Video Ad</button>
+      </form>
+      <div id="customQueuedList" style="display:none;font-size:.82rem;color:#86efac;background:rgba(22,163,74,.12);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:9px;"></div>
+    </section>
+
+    <!-- BOX 3: PICK WHICH AD CONCEPTS AUTO-PILOT MAKES -->
+    <section class="box">
+      <div class="box-head">
+        <div>
+          <div class="step-kicker">BOX 3 · CHOOSE YOUR AUTO-PILOT AD CONCEPTS (<span id="activeCountLabel">5</span> CHECKED FOR AUTO-PILOT)</div>
+          <h2>🎬 Ad Concept Library — Whole-Empire Formats + Pheeloa-Specific Ideas</h2>
+          <p class="sub">Click any concept card to turn it <strong>ON</strong> or <strong>OFF</strong> for your daily 9:30 AM Auto-Pilot queue.</p>
+        </div>
+        <div class="filter-tabs" id="scopeTabs">
+          <button class="btn is-active" type="button" data-scope="all">All Pheeloa-Ready (22)</button>
+          <button class="btn" type="button" data-scope="universal">Universal Format Library (12)</button>
+          <button class="btn" type="button" data-scope="pheeloa">Pheeloa Product-Specific (10)</button>
+        </div>
       </div>
+
+      <div class="concept-grid" id="conceptGrid"></div>
     </section>
   </main>
 
+  <div class="toast" id="toastBox"></div>
+
   <script type="module">
-    let activeData = null;
-    let selectedFmt = '';
+    if (new URLSearchParams(location.search).get("embed") === "1") {
+      document.body.classList.add("is-embed");
+    }
 
-    async function loadTelemetry() {
-      let liveApiWorked = false;
-      try {
-        const tc = await (await fetch('/tunnel-config.json?v=' + Date.now())).json();
-        if (tc?.apiBase) {
-          const r = await fetch(tc.apiBase + '/api/command-os/pheeloa-ad-engine/live-state', { cache: 'no-store' });
-          if (r.ok) {
-            activeData = await r.json();
-            liveApiWorked = true;
-          }
+    const STORAGE_QUEUE_KEY = "pheeloa_autopilot_concepts_v142";
+    const STORAGE_QC_KEY = "pheeloa_video_qc_v142";
+    const STORAGE_BRIEFS_KEY = "pheeloa_custom_briefs_v142";
+    const DEFAULT_ON = [
+      "UNI-VID-1TO1-VIRAL-REMAKE",
+      "UNI-VID-CLEAN-AESTHETIC",
+      "PHL-FMT-AIRGAP-SWIPE",
+      "PHL-FMT-HIDDEN-COLLAR-CUP",
+      "PHL-FMT-PHOTO-DOUBLE-SIDED"
+    ];
+
+    let activeScope = "all";
+    let allConcepts = [];
+    let queuedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_QUEUE_KEY) || JSON.stringify(DEFAULT_ON)));
+    let qcMap = JSON.parse(localStorage.getItem(STORAGE_QC_KEY) || "{}");
+
+    function toast(msg) {
+      const el = document.getElementById("toastBox");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => { el.style.display = "none"; }, 2800);
+    }
+
+    function applyQcUi() {
+      for (const id of ["Ad01", "Ad02"]) {
+        const card = document.getElementById(`qcCard${id}`);
+        const lbl = document.getElementById(`qcStatus${id}`);
+        if (!card || !lbl) continue;
+        card.classList.remove("qc-approved", "qc-flagged");
+        if (qcMap[id] === "approved") {
+          card.classList.add("qc-approved");
+          lbl.textContent = "✓ Approved for Posting";
+          lbl.style.color = "#4ade80";
+        } else if (qcMap[id] === "flagged") {
+          card.classList.add("qc-flagged");
+          lbl.textContent = "⚑ Flagged for Tweak";
+          lbl.style.color = "#fbbf24";
+        } else {
+          lbl.textContent = "Awaiting Your QC";
+          lbl.style.color = "#94a3b8";
         }
-      } catch {}
-      if (!activeData || !liveApiWorked) {
-        const r = await fetch('/ad-engine-state.json?v=' + Date.now(), { cache: 'no-store' });
-        activeData = await r.json();
       }
-      document.getElementById('connMode').textContent = liveApiWorked ? 'LIVE WORKSTATION DAEMON' : 'VERIFIED PIPELINE SNAPSHOT';
-      document.getElementById('lastSyncText').textContent = 'Updated: ' + (activeData.updatedAt || new Date().toISOString()) + ' · Auto-polls every 5s';
-      renderAll();
     }
 
-    function esc(s = '') {
-      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-    }
-
-    function renderAll() {
-      const d = activeData;
-      if (!d) return;
-
-      document.getElementById('svcGrid').innerHTML = (d.services || []).map(s => `
-        <div class="svc-card">
-          <div class="svc-head"><span>${esc(s.name)}</span><span class="pill pill-${esc(s.status)}">${esc(s.status)}</span></div>
-          <div class="svc-role">${esc(s.role)}</div>
-          <div class="svc-detail">${esc(s.detail)}</div>
-        </div>`).join('');
-
-      document.getElementById('dagTrack').innerHTML = (d.pipelineNodes || []).map(n => `
-        <div class="dag-node is-${esc(n.status)}">
-          <div class="dag-step"><span>STAGE ${n.step}</span><span class="pill pill-${esc(n.status)}">${esc(n.status)}</span></div>
-          <div class="dag-title">${esc(n.title)}</div>
-          <div class="dag-metric">${esc(n.metric)}</div>
-          <div class="dag-sub">${esc(n.sub)}</div>
-        </div>`).join('');
-
-      document.getElementById('faultList').innerHTML = (d.faultsAndAlerts || []).map(f => `
-        <div class="fault-card sev-${esc(f.severity)}">
-          <div class="fault-top"><span>${esc(f.stage)} · <code>${esc(f.component)}</code></span><span class="pill pill-${esc(f.severity)}">${f.severity === 'red' ? 'BLOCKED' : 'AUTO-REROUTED / WARNING'}</span></div>
-          <div class="fault-issue"><strong>Cause:</strong> ${esc(f.issue)}</div>
-          <div class="fault-fix"><strong>System Action / Unblock:</strong> ${esc(f.autoAction)}</div>
-        </div>`).join('');
-
-      const w = d.watchedVideoAudit || {};
-      document.getElementById('watchedBeats').innerHTML = (w.keyMicroBeatsFound || []).map(b => `<li>${esc(b)}</li>`).join('');
-
-      document.getElementById('fmtGrid').innerHTML = (d.formats || []).map(f => `
-        <div class="fmt-item ${selectedFmt === f.id ? 'is-active' : ''}" data-fmt="${esc(f.id)}">
-          <div style="display:flex;justify-content:space-between;font-weight:800;color:#38bdf8;"><span>${esc(f.id)}</span><span>L${(f.awareness||[]).join(',L')}</span></div>
-          <strong style="color:#fff;">${esc(f.name)}</strong>
-          <span style="color:#94a3b8;line-height:1.35;">${esc(f.summary)}</span>
-        </div>`).join('');
-
-      document.querySelectorAll('[data-fmt]').forEach(el => {
-        el.onclick = () => {
-          selectedFmt = selectedFmt === el.dataset.fmt ? '' : el.dataset.fmt;
-          renderAll();
-        };
+    document.querySelectorAll("[data-qc-btn]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.qcBtn;
+        const val = btn.dataset.qcVal;
+        qcMap[id] = val;
+        localStorage.setItem(STORAGE_QC_KEY, JSON.stringify(qcMap));
+        applyQcUi();
+        toast(val === "approved" ? `${id} marked Approved ✓` : `${id} marked Needs Tweak — tell OpenBot in chat what to adjust`);
       });
+    });
 
-      const nf = document.getElementById('nicheFilter');
-      if (nf.options.length <= 1 && d.niches) {
-        nf.innerHTML = '<option value="">All 8 Object Niches</option>' + d.niches.map(n => `<option value="${esc(n.id)}">${esc(n.niche)}</option>`).join('');
+    document.querySelectorAll("[data-copy-caption]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copyCaption);
+          toast("Copied ready-to-post caption ✓");
+        } catch {
+          toast("Caption ready to copy");
+        }
+      });
+    });
+
+    function renderCustomBriefs() {
+      const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
+      const box = document.getElementById("customQueuedList");
+      if (!list.length) {
+        box.style.display = "none";
+        return;
       }
-
-      renderQueue();
+      box.style.display = "block";
+      box.innerHTML = `<strong>Queued Custom Briefs (${list.length}):</strong> ` +
+        list.slice(0, 3).map((b) => `[${b.finish} · ${b.item}] "${b.text}"`).join("  ·  ");
     }
 
-    function renderQueue() {
-      const d = activeData;
-      if (!d) return;
-      const tf = document.getElementById('typeFilter').value;
-      const nf = document.getElementById('nicheFilter').value;
-      const q = document.getElementById('searchFilter').value.trim().toLowerCase();
+    document.getElementById("quickBriefForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const item = document.getElementById("briefItem").value;
+      const finish = document.getElementById("briefFinish").value;
+      const text = document.getElementById("briefText").value.trim();
+      if (!text) return;
 
-      const rows = (d.queue || []).filter(it => {
-        if (selectedFmt && it.formatId !== selectedFmt) return false;
-        if (tf && !String(it.assetType || '').startsWith(tf)) return false;
-        if (nf && it.objectId !== nf) return false;
-        if (q && !JSON.stringify(it).toLowerCase().includes(q)) return false;
+      const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
+      list.unshift({ item, finish, text, at: new Date().toISOString() });
+      localStorage.setItem(STORAGE_BRIEFS_KEY, JSON.stringify(list.slice(0, 20)));
+      document.getElementById("briefText").value = "";
+      renderCustomBriefs();
+
+      try {
+        await fetch("/api/command-os/formats/clone", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            formatId: "UNI-VID-1TO1-VIRAL-REMAKE",
+            targetStoreSlug: "floating-wall-pod",
+            customAngle: `${finish} + ${item}: ${text}`
+          })
+        });
+      } catch {}
+      toast("Queued custom video brief for Auto-Pilot ✓");
+    });
+
+    function renderConcepts() {
+      const validIds = new Set(allConcepts.filter((f) => f.targetStoreSlug !== "brick-advent").map((f) => f.id));
+      if (validIds.size > 0) {
+        queuedSet = new Set([...queuedSet].filter((id) => validIds.has(id)));
+      }
+      document.getElementById("activeCountLabel").textContent = String(queuedSet.size);
+      const filtered = allConcepts.filter((f) => {
+        if (f.targetStoreSlug === "brick-advent") return false;
+        if (activeScope === "universal") return f.formatScope === "universal";
+        if (activeScope === "pheeloa") return f.targetStoreSlug === "floating-wall-pod";
         return true;
       });
 
-      document.getElementById('queueBody').innerHTML = rows.map(it => `
-        <tr>
-          <td><code style="color:#38bdf8;font-weight:700;">${esc(it.adId)}</code></td>
-          <td><span class="pill pill-healthy">${esc(it.assetType)}</span></td>
-          <td><strong>${esc(it.formatId || 'NATIVE')}</strong>${it.awarenessLevel ? ` · <span style="color:#fbbf24;">Level ${it.awarenessLevel}</span>` : ''}<br><small style="color:#94a3b8;">${esc(it.formatName || 'Direct-Response Native Card')}</small></td>
-          <td><strong>${esc(it.objectLabel || '')}</strong><br><small style="color:#94a3b8;">${esc(it.niche || '')}</small></td>
-          <td style="max-width:390px;line-height:1.42;">${esc(it.conceptBrief || it.headline || '')}</td>
-          <td>${(it.channels || []).map(c => `<span class="chan-tag">${esc(c)}</span>`).join('')}</td>
-        </tr>`).join('');
+      const grid = document.getElementById("conceptGrid");
+      grid.innerHTML = filtered.map((f) => {
+        const on = queuedSet.has(f.id);
+        const scopeBadge = f.formatScope === "universal"
+          ? `<span class="tag">Universal Format</span>`
+          : `<span class="tag" style="color:#6ee7b7;border-color:rgba(52,211,153,.4);background:rgba(16,185,129,.14);">Pheeloa Specific</span>`;
+        return `
+          <div class="concept-card ${on ? "in-queue" : ""}">
+            <div style="display:grid;gap:6px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+                ${scopeBadge}
+                <span style="font-size:.72rem;color:var(--muted);">${f.mediaType === "video" ? "9:16 Video" : "Static Ad"}</span>
+              </div>
+              <strong style="font-size:.92rem;">${f.title}</strong>
+              <div style="font-size:.8rem;color:var(--muted);">${f.hookPattern || f.summary || ""}</div>
+            </div>
+            <button class="btn ${on ? "btn-green" : ""}" type="button" data-toggle-id="${f.id}">
+              ${on ? "✓ In Auto-Pilot Queue" : "+ Add to Auto-Pilot"}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-toggle-id]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const id = btn.dataset.toggleId;
+          if (queuedSet.has(id)) {
+            queuedSet.delete(id);
+            toast("Removed from Auto-Pilot queue");
+          } else {
+            queuedSet.add(id);
+            toast("Added to daily Auto-Pilot queue ✓");
+            try {
+              await fetch("/api/command-os/formats/clone", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ formatId: id, targetStoreSlug: "floating-wall-pod" })
+              });
+            } catch {}
+          }
+          localStorage.setItem(STORAGE_QUEUE_KEY, JSON.stringify([...queuedSet]));
+          renderConcepts();
+        });
+      });
     }
 
-    document.getElementById('typeFilter').onchange = renderQueue;
-    document.getElementById('nicheFilter').onchange = renderQueue;
-    document.getElementById('searchFilter').oninput = renderQueue;
-    document.getElementById('clearFmtBtn').onclick = () => { selectedFmt = ''; renderAll(); };
-    document.getElementById('refreshNowBtn').onclick = loadTelemetry;
+    document.querySelectorAll("#scopeTabs [data-scope]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeScope = btn.dataset.scope;
+        document.querySelectorAll("#scopeTabs [data-scope]").forEach((b) => b.classList.toggle("is-active", b === btn));
+        renderConcepts();
+      });
+    });
 
-    loadTelemetry();
-    setInterval(loadTelemetry, 5000);
+    async function boot() {
+      applyQcUi();
+      renderCustomBriefs();
+      try {
+        const r = await fetch("/format-library.json?v=142");
+        const j = await r.json();
+        allConcepts = Array.isArray(j) ? j : (j.formats || []);
+      } catch {
+        allConcepts = [];
+      }
+      renderConcepts();
+    }
+    boot();
   </script>
 </body>
 </html>

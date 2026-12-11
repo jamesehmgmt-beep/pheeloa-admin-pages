@@ -1,0 +1,768 @@
+{
+  "updatedAt": "2026-12-10T22:45:00.000Z",
+  "summary": {
+    "totalFormats": 24,
+    "universalWholeEmpireCount": 12,
+    "pheeloaProductSpecificCount": 10,
+    "brickProductSpecificCount": 2
+  },
+  "formats": [
+    {
+      "id": "FMT-VID-SINGLE-TAKE-321",
+      "title": "\"3, 2, 1\" Continuous Single-Take Room & Box Reveal (Zero Cuts)",
+      "mediaType": "video",
+      "structureMode": "Single-Take Continuous Video (0 Hard Slices)",
+      "hasSlices": false,
+      "sourceRef": "Saved Benchmark Hook HK-OWN-01 (3,2,1 3-Person Tablecloth Pull)",
+      "durationSec": 9.5,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Three people stand around a covered table counting down '3, 2, 1' with high physical tension before whipping the cloth off in one unbroken shot—zero jump cuts so the viewer trusts 100% of what appears.",
+      "persuasionEngine": "Social group energy + single-shot authenticity (no cut means 'no editing trick') transitioning from wide group excitement into a smooth handheld push-in onto crisp 4K collector packaging and 30 builds.",
+      "audioMechanism": "Live room voice countdown ('3... 2... 1... WHOA!') + cloth snap + natural group reaction.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Wait for the reveal... (or native countdown text)",
+        "3.0s–9.5s: Finally made a 30-day brick calendar for [Audience]"
+      ],
+      "frameByFrameBeats": [
+        "0.0s–2.4s (Beat 1): Wide tripod/handheld framing of 3 friends gripping cloth corners over themed room table.",
+        "2.4s–3.6s (Beat 2 — Inflection, No Cut): Synchronized upward cloth whip clears frame cleanly.",
+        "3.6s–9.5s (Beat 3 — Continuous Push-In): Camera walks smoothly forward into macro lock on crisp collector box lettering and surrounding built models."
+      ],
+      "cloneVariables": [
+        "{{NICHE_ROOM_DECOR}}",
+        "{{3_PERSON_WARDROBE_VIBE}}",
+        "{{4K_FLAT_BOX_COVER_ART}}"
+      ],
+      "questionsToAskOnClone": [
+        "What room backdrop and 3-person group vibe fits this brand's buyer best?"
+      ],
+      "formatScope": "universal",
+      "targetStoreSlug": null
+    },
+    {
+      "id": "FMT-VID-FOIL-SLICE-ASMR",
+      "title": "Overhead Foil-Bag Box-Cutter Slice → 5-Step Speed Build ASMR",
+      "mediaType": "video",
+      "structureMode": "Multi-Cut Tactile ASMR (6–12 Fast Cuts)",
+      "hasSlices": true,
+      "sourceRef": "IG Reel DRfPqL0kaiG (Verified 8.5/10 Remake + V1–V4 ASMR)",
+      "durationSec": 11.2,
+      "previewVideoUrl": "/api/command-os/media?source=remake&rel=final%2FMuslimeem-DRfPqL0kaiG-1to1-SmartRemake-Clean.mp4",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Overhead POV blade slicing open a metallic/matte mailer bag in the first 0.5s—pure tactile ASMR sound + immediate motion.",
+      "persuasionEngine": "Satisfying sensory unboxing -> proof of 30 substantial compartments -> step-by-step loose-brick click satisfaction proving genuine clutch quality.",
+      "audioMechanism": "Pure -16 LUFS close-mic foley (blade zip, cardboard slide, polybag crinkle, ABS brick clicks) — zero synthetic click track.",
+      "captionsTimeline": [
+        "0.0s–2.8s: Unboxing the 30-day [Brand] collector calendar",
+        "2.8s–7.5s: Every door has real loose bricks + build guide",
+        "7.5s–11.2s: All 30 days combine on Day 31"
+      ],
+      "frameByFrameBeats": [
+        "0.0s–1.4s: Overhead blade slice & pull box from mailer.",
+        "1.4s–4.0s: Open book-lid / outer sleeve to expose full 30-door numbered grid.",
+        "4.0s–7.2s: Punch target door, pull crinkle bag of loose parts, tear & pour onto desk mat.",
+        "7.2s–11.2s: 4-stage progressive CAD assembly ending in final piece click & 360° palm hold."
+      ],
+      "cloneVariables": [
+        "{{DESK_MAT_AND_LIGHTING}}",
+        "{{30_DOOR_TRAY_ART}}",
+        "{{4_STAGE_CAD_HERO_BUILD}}"
+      ],
+      "questionsToAskOnClone": [
+        "Desk mat & lighting style (e.g. walnut desk, peach mat + sunlight, or white marble)?"
+      ],
+      "formatScope": "universal",
+      "targetStoreSlug": null
+    },
+    {
+      "id": "FMT-STATIC-US-VS-THEM",
+      "title": "\"Our 30-Day Collector Box vs. Generic $70 Gift\" Split Comparison",
+      "mediaType": "image",
+      "structureMode": "Static Split-Comparison Chart (No Video Slices)",
+      "hasSlices": false,
+      "sourceRef": "coreyhaines31/marketingskills + ecom-static-ads-skill S-Tier Converter",
+      "durationSec": 0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Clean green-check vs. grey-X split screen contrasting a boring 1-minute gift against 30 days of family/collector building.",
+      "persuasionEngine": " anchors $89 against forgettable gifts people already buy, neutralizing price objection for cold Meta traffic.",
+      "audioMechanism": "Silent static feed / story placement.",
+      "captionsTimeline": [
+        "Left Side (Vibrant): [Brand] 30-Door Collector Edition (✓ 30 Daily Builds, ✓ Day-31 Master Model, ✓ Display Keepsake)",
+        "Right Side (Muted): Ordinary Gift (✕ Opened in 10 seconds, ✕ Generic & forgotten, ✕ Zero niche pride)"
+      ],
+      "frameByFrameBeats": [
+        "50/50 vertical or top/bottom visual split with 3 scannable checkmarks vs. 3 pain Xs."
+      ],
+      "cloneVariables": [
+        "{{BRAND_HERO_BOX_AND_3_BUILDS}}",
+        "{{GENERIC_COMPETITOR_CATEGORY}}",
+        "{{3_VALUE_CHECKS}}"
+      ],
+      "questionsToAskOnClone": [],
+      "formatScope": "universal",
+      "targetStoreSlug": null
+    },
+    {
+      "id": "FMT-STATIC-FOUNDER-NOTE",
+      "title": "iPhone Notes / Founder Confession Letter Static Ad",
+      "mediaType": "image",
+      "structureMode": "Static Native UI Screenshot / Letter (No Video Slices)",
+      "hasSlices": false,
+      "sourceRef": "coreyhaines31/marketingskills Tier-S Unicorn Cold Traffic Scaler",
+      "durationSec": 0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Looks like a native personal iPhone Note in the middle of polished ads, triggering immediate reading reflex.",
+      "persuasionEngine": "Authentic 'why we built this because big brick brands ignored our community' story + small product inset photo at bottom right.",
+      "audioMechanism": "Silent static feed.",
+      "captionsTimeline": [
+        "Title: Why big brick brands ignored [Niche] fans for 40 years...",
+        "Body: 4 short punchy lines on building all 30 real icons + Day-31 combiner",
+        "Corner Photo: Real box + top 3 builds on desk"
+      ],
+      "frameByFrameBeats": [
+        "Native Notes header -> highlighted yellow phrase -> 4-bullet confession -> real product corner inset."
+      ],
+      "cloneVariables": [
+        "{{AUDIENCE_COMMUNITY_STORY}}",
+        "{{3_ICONIC_DOOR_NAMES}}",
+        "{{CORNER_PRODUCT_PHOTO}}"
+      ],
+      "questionsToAskOnClone": [],
+      "formatScope": "universal",
+      "targetStoreSlug": null
+    },
+    {
+      "id": "UNI-VID-1TO1-VIRAL-REMAKE",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "1:1 Viral Reel Shot-for-Shot Remake + Physical Mechanism Proof",
+      "mediaType": "video",
+      "structureMode": "Multi-Cut Causal Beat Sheet (4–5 Cuts · 12–16s)",
+      "hasSlices": true,
+      "sourceRef": "100%-Frame Native Video Watcher (643/643 Frames · IG Reel DgY5K0tRqeC)",
+      "durationSec": 15.5,
+      "previewVideoUrl": "/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Opens mid-action on the #1 visual disbelief moment in the first 2.0s (e.g. hand swiping straight through empty air above a floating item) before showing the exact hidden mechanism.",
+      "persuasionEngine": "Resolves buyer skepticism ('how does that actually work?') with close-up hands-on assembly proof, 60-second setup, and dramatic payoff + bundle CTA.",
+      "audioMechanism": "-16 LUFS natural room foley + tactile hardware clicks — zero synthetic music loops.",
+      "captionsTimeline": [
+        "0.0s–2.6s: How is this floating off the wall with ZERO clips?",
+        "2.6s–5.6s: Mounts flush to any wall in 60 seconds",
+        "5.6s–8.6s: Stack 1–4 N52 magnets for your item's exact weight",
+        "8.6s–12.0s: Slips 100% hidden inside — nothing shows outside",
+        "12.0s–15.5s: Save up to 30% + Free Shipping on 2+ · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "Beat 1 (0–2.6s): Visual disbelief thumbstop + immediate empty-air hand swipe proof.",
+        "Beat 2 (2.6–5.6s): 60-second slide-lock wall mount / effortless setup.",
+        "Beat 3 (5.6–8.6s): Close-up hands loading core hardware over consistent desk mat.",
+        "Beat 4 (8.6–12.0s): Tucking hidden mechanism inside hero product.",
+        "Beat 5 (12.0–15.5s): Evening ambient LED payoff spin + verified bundle offer."
+      ],
+      "cloneVariables": [
+        "{{MASTER_ROOM_PLATE_M0}}",
+        "{{HERO_PRODUCT_SKU}}",
+        "{{MECHANISM_PROOF_CLOSEUP}}",
+        "{{VERIFIED_BUNDLE_OFFER}}"
+      ],
+      "questionsToAskOnClone": [
+        "Which viral Reel URL or saved benchmark should lock the cut timestamps?"
+      ]
+    },
+    {
+      "id": "UNI-VID-CLEAN-AESTHETIC",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "Clean Regular Aesthetic Room Showcase (Calm Daylight → Cozy Evening Glow)",
+      "mediaType": "video",
+      "structureMode": "3-Cut Minimalist Aesthetic Showcase (Zero Voiceover · 12s)",
+      "hasSlices": true,
+      "sourceRef": "Organic Interior / Desk-Setup Aesthetic Benchmark",
+      "durationSec": 12.5,
+      "previewVideoUrl": "/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Calm, aspirational sunlit room framing (sheer white curtains, clean desk mat, natural window light) where the product speaks for itself with zero loud ad gimmicks.",
+      "persuasionEngine": "Lets design-conscious shoppers picture the exact piece elevating their own bedroom or desk in both morning daylight and cozy evening lighting.",
+      "audioMechanism": "Quiet natural room ambience (-16 LUFS) — native organic feel that blends seamlessly into Reels & TikTok feeds.",
+      "captionsTimeline": [
+        "0.0s–4.5s: Cleanest room upgrade I made this year",
+        "4.5s–8.2s: Pure 22mm mid-air float · Zero bulky stands",
+        "8.2s–12.5s: Matte Black & Matte White · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1 (0–4.5s): Fixed-camera morning window light solo showcase.",
+        "Cut 2 (4.5–8.2s): Gentle hand interaction proving real physical presence.",
+        "Cut 3 (8.2–12.5s): Cozy evening ambient light transformation."
+      ],
+      "cloneVariables": [
+        "{{SUNLIT_ROOM_PLATE}}",
+        "{{HERO_FINISH}}",
+        "{{EVENING_AMBIENT_PLATE}}"
+      ],
+      "questionsToAskOnClone": [
+        "Daylight-only or Daylight-to-Evening transition?"
+      ]
+    },
+    {
+      "id": "UNI-VID-PROBLEM-TOSS-UPGRADE",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "Clunky Old Alternative vs. Clean Instant Upgrade (\"Push Old Clutter Aside\")",
+      "mediaType": "video",
+      "structureMode": "Multi-Cut Problem → Solution Contrast (4 Cuts · 13s)",
+      "hasSlices": true,
+      "sourceRef": "Direct-Response Problem/Solution Winner",
+      "durationSec": 13.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "First 2s shows the ugly, bulky, desk-hogging old way everyone hates and physically pushes it out of frame.",
+      "persuasionEngine": "Visceral visual relief when the sleek, zero-clutter upgrade takes its place in 60 seconds.",
+      "audioMechanism": "Plastic clatter on old clutter -> crisp satisfying click on new upgrade.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Tired of bulky plastic display boxes eating desk space?",
+        "3.0s–8.5s: Mounts flush on the wall — 100% open desk underneath",
+        "8.5s–13.0s: Upgrade your wall in 60 seconds · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "0–3s: Show cluttered desk / clunky C-frame stand & slide it out of frame.",
+        "3–7s: Snap clean upgrade into place.",
+        "7–13s: Wide clean desk reveal + offer CTA."
+      ],
+      "cloneVariables": [
+        "{{OLD_CLUNKY_ALTERNATIVE}}",
+        "{{CLEAN_UPGRADE_REVEAL}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "UNI-VID-ASMR-UNBOX-60S-SETUP",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "Tactile EVA-Box ASMR Unboxing → 60-Second Effortless Setup",
+      "mediaType": "video",
+      "structureMode": "Fast Tactile ASMR (5–6 Cuts · 14s)",
+      "hasSlices": true,
+      "sourceRef": "Saved 6-Beat Core Modular UGC Pack (FIXED-01..06)",
+      "durationSec": 14.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Crisp gift-box lid lift exposing custom precision-cut EVA foam hardware tray in the first 1.2s.",
+      "persuasionEngine": "Premium packaging eliminates 'cheap dropship toy' fear and proves everything needed is in the box.",
+      "audioMechanism": "Close-mic lid slide, aluminum clink, magnet snap, level lock.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Everything inside the [Brand] starter box",
+        "3.0s–9.5s: 60-second slide-lock mount — zero wiring mess",
+        "9.5s–14.0s: Ships with 90-Day Guarantee · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Lift matte retail box lid on desk mat.",
+        "Cut 2: Lift hardware & included accessories from EVA foam slots.",
+        "Cut 3–4: 60-second install & first activation.",
+        "Cut 5: Final room reveal."
+      ],
+      "cloneVariables": [
+        "{{EVA_BOX_FLATLAY}}",
+        "{{INSTALL_CLIP}}",
+        "{{HERO_ACTIVATION}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "UNI-VID-EMOTIONAL-GIFT-HOOK",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "\"Don't Show This to [Gift Recipient]…\" Emotional Keepsake & Gift Reveal",
+      "mediaType": "video",
+      "structureMode": "3-Cut Emotional Gift Hook (11s)",
+      "hasSlices": true,
+      "sourceRef": "Q4 / Evergreen Gifting Angle Scaler",
+      "durationSec": 11.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Reverse-psychology gift callout targeting partners, parents, and collectors hunting for a non-generic gift.",
+      "persuasionEngine": "Positions an $89+ order as an unforgettable personal keepsake display rather than a utility purchase.",
+      "audioMechanism": "Warm room tone + soft tactile placement.",
+      "captionsTimeline": [
+        "0.0s–3.2s: If you don't know what to gift someone who has everything…",
+        "3.2s–8.0s: Float their favorite photo, keepsake, or collectible in mid-air",
+        "8.0s–11.0s: Bundle 2+ & Save up to 30% · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "0–3.2s: Hands preparing sentimental keepsake / photo / collectible.",
+        "3.2–8s: Mid-air / illuminated hero reveal.",
+        "8–11s: Gift box + bundle savings callout."
+      ],
+      "cloneVariables": [
+        "{{RECIPIENT_NICHE}}",
+        "{{KEEPSAKE_OBJECT}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "UNI-VID-COMMENT-SKEPTIC-PROOF",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "Top Skeptic Comment Reply → Live Uncut Physical Proof Test",
+      "mediaType": "video",
+      "structureMode": "Comment Bubble Hook + 3-Cut Physical Stress Test (12s)",
+      "hasSlices": true,
+      "sourceRef": "TikTok / Reels Organic Reply-to-Comment Converter",
+      "durationSec": 12.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Real buyer question at top ('Does it actually hold heavy items or is there a hidden stand?') answered immediately with hands-on proof.",
+      "persuasionEngine": "Turns the biggest comment-section objection into your highest-converting retargeting and cold-proof ad.",
+      "audioMechanism": "Natural hands-on demo audio.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Replying to: 'How much weight can it actually hold?'",
+        "3.0s–9.0s: Live test from 95g keepsakes up to 779g high-tops",
+        "9.0s–12.0s: Test yours risk-free for 90 days · [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "0–3s: Skeptic question callout over live setup.",
+        "3–9s: Direct physical stress/gap/weight demonstration.",
+        "9–12s: Guarantee + URL."
+      ],
+      "cloneVariables": [
+        "{{SKEPTIC_QUESTION}}",
+        "{{LIVE_PHYSICAL_TEST}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "UNI-VID-MULTI-USE-EXPLAINER",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "Fast Multi-Use-Case B-Roll Montage (1 Core Product × 6 Buyer Niches)",
+      "mediaType": "video",
+      "structureMode": "6-Cut Rapid Niche Expansion Montage (15s)",
+      "hasSlices": true,
+      "sourceRef": "Meta Andromeda Broad-Targeting Multi-Persona Ad",
+      "durationSec": 15.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Cycles across 6 completely different hobbies/keepsakes in 15s so broad-targeting algorithms hook sneaker, watch, family, sports, and decor buyers from one creative.",
+      "persuasionEngine": "Maximizes perceived versatility and inspires multi-unit bundle orders (1 for bedroom, 1 for office/hallway).",
+      "audioMechanism": "Clean rhythmic 2.5s cut cadence with natural room sound.",
+      "captionsTimeline": [
+        "0.0s–3.0s: One wall bar. Six ways people are using it:",
+        "3.0s–12.0s: 1. Sneakers · 2. Watches · 3. Family Photos · 4. Baseballs · 5. Nightlights · 6. Plushies",
+        "12.0s–15.0s: Pick your add-on kit at [StoreURL]"
+      ],
+      "frameByFrameBeats": [
+        "6 crisp 2.2s shots showcasing 6 distinct items on the same locked product hardware."
+      ],
+      "cloneVariables": [
+        "{{6_USE_CASE_CLIPS}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "UNI-STATIC-4PT-BENEFIT-HERO",
+      "formatScope": "universal",
+      "targetStoreSlug": null,
+      "title": "4-Point Anatomical Engineering Callout Hero Static (Meta / PMax Scaler)",
+      "mediaType": "image",
+      "structureMode": "Static 1:1 / 4:5 Annotated Product Hero (No Video Slices)",
+      "hasSlices": false,
+      "sourceRef": "coreyhaines31/marketingskills Paid Static Hero",
+      "durationSec": 0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/04_How_Strength_Adjusts_1x1.jpg",
+      "scrollStopMechanism": "Clean architectural product photo with 4 crisp callout lines explaining the hidden engineering at a glance.",
+      "persuasionEngine": "Gives high-intent Meta & Google Shopping clickers instant spec clarity before landing on the PDP.",
+      "audioMechanism": "Silent static feed / story placement.",
+      "captionsTimeline": [
+        "Headline: Architectural Wall Display — Zero Visible Stands",
+        "4 Callouts: Core Mechanism · Build Material · Easy Install · 90-Day Guarantee"
+      ],
+      "frameByFrameBeats": [
+        "Center hero hardware + 4 balanced pointer badges."
+      ],
+      "cloneVariables": [
+        "{{HERO_1X1_IMAGE}}",
+        "{{4_ENGINEERING_CALLOUTS}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-AIRGAP-SWIPE",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #1: 22 mm Pure Empty Air-Gap Hand/Sheet Swipe Proof",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Physics Proof (3–4 Cuts · 12s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-01 / FMT-09",
+      "durationSec": 12.0,
+      "previewVideoUrl": "/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Open palm or clear sheet glides straight across the 22 mm air gap between the glowing Matte Black bar and the 90°-vertical spinning sneaker.",
+      "persuasionEngine": "Instantly destroys 'hidden string or clear acrylic rod' skepticism in 2 seconds flat.",
+      "audioMechanism": "Quiet natural bedroom room tone.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Zero strings. Zero clear rods. Just 22mm of pure empty air.",
+        "3.0s–9.0s: Dual-Hall 1,000 Hz sensor holds items steady 24/7",
+        "9.0s–12.0s: Matte Black & Matte White · pheeloa.com"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Hand swipes through 22mm air gap above floating high-top.",
+        "Cut 2: Close-up 360° mid-air rotation under flat warm-3000K diffuser.",
+        "Cut 3: Full room desk/wall perspective + CTA."
+      ],
+      "cloneVariables": [
+        "{{BAR_FINISH}}",
+        "{{FLOATING_SNEAKER_OR_ADDON}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-HIDDEN-COLLAR-CUP",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #2: Stack 3 Silver N52 Discs in Recessed Cup → Hidden Inside Ankle Collar",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Mechanism Demo (4 Cuts · 14s)",
+      "hasSlices": true,
+      "sourceRef": "IG Reel DgY5K0tRqeC F10–F11 Mechanism Upgrade",
+      "durationSec": 14.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/step_01_drop_magnets_1x1.jpg",
+      "scrollStopMechanism": "Satisfying metallic clink of silver N52 discs dropping into the CNC aluminum cup, then disappearing completely inside the shoe heel.",
+      "persuasionEngine": "Shows why zero ugly clips ever touch or crease the outside leather of a prized sneaker.",
+      "audioMechanism": "Crisp N52 magnet click + fabric brush foley.",
+      "captionsTimeline": [
+        "0.0s–3.5s: Why nothing clamps onto the outside of your shoe:",
+        "3.5s–9.5s: Recessed magnet cup slips inside the heel — upward pull locks it tight",
+        "9.5s–14.0s: Includes Cup + 6 Silver N52 Discs (45–779g) · pheeloa.com"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Drop 3 silver N52 discs into Ø30mm Recessed Inner Cup on peach desk mat.",
+        "Cut 2: Tuck cup inside high-top ankle collar.",
+        "Cut 3: Hold 22mm below bar until 1,000 Hz Auto-Zero catches.",
+        "Cut 4: Clean 90°-vertical mid-air spin."
+      ],
+      "cloneVariables": [
+        "{{DISC_COUNT_1_TO_4}}",
+        "{{SHOE_STYLE}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-LIGHTS-OFF-RGBIC",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #3: Empty Bar → Float Item → Walk Away & Click Room Lights Off (RGBIC Glow)",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Day-to-Night Lighting Reveal (3 Cuts · 12s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-06 / FMT-07",
+      "durationSec": 12.0,
+      "previewVideoUrl": "/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Dramatic contrast when bedroom lights click off and the bar's flush 235.5 mm frosted bottom diffuser spotlights the floating item in mid-air.",
+      "persuasionEngine": "Sells both collector display utility AND high-vibe bedroom/gaming ambient lighting in one clip.",
+      "audioMechanism": "Wall light switch click + quiet room tone.",
+      "captionsTimeline": [
+        "0.0s–4.0s: Looks clean in daylight…",
+        "4.0s–9.0s: …wait until the room lights turn off",
+        "9.0s–12.0s: Warm 3000K + 16M RGBIC Colors · pheeloa.com"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Sunlit room float lock.",
+        "Cut 2: Hand clicks wall switch; room plunges dark.",
+        "Cut 3: Flush RGBIC / 3000K lens bathes rotating sneaker in mid-air."
+      ],
+      "cloneVariables": [
+        "{{LED_COLOR_MODE}}",
+        "{{FLOATING_ITEM}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-WATCH-POD-GALLERY",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #4: Centered-Top-Magnet Watch Showcase Pod → 3-Bar Collector Wall Pull-Back",
+      "mediaType": "video",
+      "structureMode": "Pheeloa High-AOV Bundle Driver (3 Cuts · 13s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-13 (<5 Gauss Permalloy Watch Pod)",
+      "durationSec": 13.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/kit_07b_watch_cuff_floating_1x1.jpg",
+      "scrollStopMechanism": "Mechanical watch floating dead-level inside a crystal-clear showcase pod with 1 centered top-roof magnet and dial facing straight forward.",
+      "persuasionEngine": "Permalloy-80 (<5 Gauss) shielding answers mechanical watch owners' #1 magnet worry while the 3-bar pull-back drives 2-Bar & 4-Bar bundle checkout.",
+      "audioMechanism": "Soft Alcantara pillow seating + room ambience.",
+      "captionsTimeline": [
+        "0.0s–4.0s: Mechanical watch collectors asked if it's safe for movements:",
+        "4.0s–9.0s: Permalloy-80 shielded pod keeps dial below 5 Gauss — floats dead-level",
+        "9.0s–13.0s: Build a 2–4 Bar Watch Wall (Save up to 30%) · pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Place watch on charcoal Alcantara pillow inside Centered-Top-Magnet Watch Pod.",
+        "Cut 2: Float pod dead-level 22mm under Matte Black bar.",
+        "Cut 3: Pull back to multi-bar closet gallery."
+      ],
+      "cloneVariables": [
+        "{{WATCH_STYLE}}",
+        "{{BUNDLE_SIZE}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-CRYSTAL-NIGHTLIGHT",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #5: Peaceful Warm-3000K Floating 3D Crystal Devotional Nightlight",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Faith & Bedside Gift Angle (3 Cuts · 12s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-14 (PHL-FAITH-PRISM $24 Add-On)",
+      "durationSec": 12.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/kit_11b_faith_prism_floating_1x1.jpg",
+      "scrollStopMechanism": "240g solid optical crystal 3D laser-etched Good Shepherd prism floating silently in mid-air and glowing golden under the bar's warm 3000K downlight.",
+      "persuasionEngine": "Unlocks Christian/faith gifting and peaceful bedside nightlight buyers with a ready-to-add $24 companion SKU.",
+      "audioMechanism": "Peaceful quiet evening room tone.",
+      "captionsTimeline": [
+        "0.0s–4.0s: Most peaceful bedside nightlight we've ever put up",
+        "4.0s–9.0s: 3D laser-etched optical crystal prism floats 22mm under warm 3000K light",
+        "9.0s–12.0s: Wall Bar + Crystal Prism Add-On ($24) · pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Close-up of bevel-edged 3D crystal prism with 1 centered flush top magnet.",
+        "Cut 2: Gentle two-hand release 22mm under warm-3000K bar.",
+        "Cut 3: Golden refracted evening glow beside bed."
+      ],
+      "cloneVariables": [
+        "{{BAR_FINISH}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-PHOTO-DOUBLE-SIDED",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #6: Double-Sided 4×6 / 5×7 Family & Pet Crystal Photo Block 360° Spin",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Mass-Market Family/Pet Gift Angle (3 Cuts · 12s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-11 (PHL-PHOTO-4X6 $19 & 5X7 $26)",
+      "durationSec": 12.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/kit_05b_5x7_floating_inroom_1x1.jpg",
+      "scrollStopMechanism": "Floating crystal photo frame slowly turns 180° in mid-air to reveal a second wedding, baby, or pet photo on the reverse side.",
+      "persuasionEngine": "Broadens Pheeloa beyond collectors to every parent, couple, and pet owner shopping for meaningful home decor.",
+      "audioMechanism": "Warm natural living-room ambience.",
+      "captionsTimeline": [
+        "0.0s–3.5s: Two favorite memories floating in mid-air",
+        "3.5s–8.5s: Slide two 4×6 or 5×7 prints back-to-back — rotates 360° under warm 3000K light",
+        "8.5s–12.0s: Photo Frame Add-Ons from $19 · pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Slide two photos back-to-back into magnetic clear acrylic block.",
+        "Cut 2: Center top flush magnet locks 22mm under Wall Bar.",
+        "Cut 3: Slow 180° rotation showing Side A -> Side B."
+      ],
+      "cloneVariables": [
+        "{{PHOTO_THEME_WEDDING_BABY_PET}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-COLLECTOR-CUBE-FLOAT",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #7: Dust-Free Clear Collector Cube Floating Baseballs & Figurines",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Sports & Figurine Showcase (3 Cuts · 12s)",
+      "hasSlices": true,
+      "sourceRef": "PHL-CUBE-VITRINE ($22 Add-On)",
+      "durationSec": 12.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/kit_12b_display_cube_floating_1x1.jpg",
+      "scrollStopMechanism": "Stitched leather baseball floating sealed inside a crystal-clear dust-proof acrylic cube across 22 mm of empty air.",
+      "persuasionEngine": "Shows sports & figurine collectors how to float items that have no hollow heel—zero glue or magnets touching the collectible itself.",
+      "audioMechanism": "Snap-fit base click + quiet room tone.",
+      "captionsTimeline": [
+        "0.0s–3.5s: How to float a signed baseball or figurine without touching it:",
+        "3.5s–8.5s: Seal inside the Clear Collector Cube ($22) — 1 centered top-roof magnet floats it level",
+        "8.5s–12.0s: Explore all 11 Add-Ons · pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Place baseball on clear ring seat & snap charcoal base shut.",
+        "Cut 2: Hold top-roof magnet 22mm under Matte Black bar.",
+        "Cut 3: Dust-free 360° mid-air display."
+      ],
+      "cloneVariables": [
+        "{{CUBE_ITEM_BASEBALL_OR_FIGURINE}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-BABY-SHOE-KEEPSAKE",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #8: Baby's First Shoe Floating Under Warm-3000K Nursery Light",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Nursery & Parent Keepsake Hook (3 Cuts · 11s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-12",
+      "durationSec": 11.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Tiny 95g baby bootie floating effortlessly with just 1 silver N52 disc under soft warm-3000K nursery light.",
+      "persuasionEngine": "High-share emotional parent hook using hardware already included in every starter bar box.",
+      "audioMechanism": "Quiet nursery room tone.",
+      "captionsTimeline": [
+        "0.0s–3.5s: Instead of leaving baby's first shoes in a closet box…",
+        "3.5s–8.0s: 1 tiny N52 magnet floats 95g keepsake shoes under warm 3000K light",
+        "8.0s–11.0s: Included in every Pheeloa Wall Bar · pheeloa.com"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: Drop 1 N52 disc inside tiny heel.",
+        "Cut 2: Float 22mm under Matte White or Matte Black bar.",
+        "Cut 3: Warm nursery wide shot."
+      ],
+      "cloneVariables": [
+        "{{BAR_FINISH}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-WEIGHT-LADDER-SWAP",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #9: 95g Plushie → 265g Cube → 779g High-Top (1-to-4 N52 Disc Weight Ladder)",
+      "mediaType": "video",
+      "structureMode": "Pheeloa Interactive Weight-Slider Proof (4 Cuts · 15s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa V12/V14 Weight Slider Live Demo",
+      "durationSec": 15.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/04_How_Strength_Adjusts_1x1.jpg",
+      "scrollStopMechanism": "Side-by-side escalation showing the exact same wall bar floating a 95g plushie (1 disc), 265g cube (2 discs), and 779g size-14 sneaker (4 discs).",
+      "persuasionEngine": "Answers 'will it drop a heavy shoe or pull a light plushie up too hard?' by demonstrating modular 1-to-4 disc tuning + live weight calculator on pheeloa.com/kits.",
+      "audioMechanism": "Crisp magnet stack clicks.",
+      "captionsTimeline": [
+        "0.0s–3.5s: 1 Disc = 95g Plushie · 2 Discs = 265g Display Cube",
+        "3.5s–10.5s: 3–4 Discs = 300g–779g High-Top Sneakers (6 Discs Included in Box)",
+        "10.5s–15.0s: Slide your item's weight live at pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "Cut 1: 1 disc -> floating plushie.",
+        "Cut 2: 2 discs -> floating watch pod / photo block.",
+        "Cut 3: 3–4 discs -> floating high-top sneaker.",
+        "Cut 4: Live g/lb weight slider on mobile screen."
+      ],
+      "cloneVariables": [
+        "{{3_WEIGHT_TIERS}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "PHL-FMT-MIDSPIN-MATCHCUT",
+      "formatScope": "product_specific",
+      "targetStoreSlug": "floating-wall-pod",
+      "title": "Pheeloa Maglev #10: 360° Mid-Spin Optical Match-Cut Across 5 Collectibles",
+      "mediaType": "video",
+      "structureMode": "Pheeloa High-Retention Loop (5 Match-Cuts · 11s)",
+      "hasSlices": true,
+      "sourceRef": "Pheeloa Canonical FMT-03 / FMT-04",
+      "durationSec": 11.0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/media/pheeloa/03_InRoom_Lifestyle_1x1.jpg",
+      "scrollStopMechanism": "Locked tripod on the exact same Matte Black bar while the spinning item match-cuts seamlessly every 90° of rotation from sneaker -> watch pod -> photo block -> crystal prism -> collector cube.",
+      "persuasionEngine": "Ultra-high rewatch loop rate + instant showcase of the entire 11-add-on ecosystem.",
+      "audioMechanism": "Subtle whoosh/room cut sync.",
+      "captionsTimeline": [
+        "0.0s–3.0s: Swap what floats on your wall in 2 seconds",
+        "3.0s–8.5s: Sneakers · Watches · Family Photos · Baseballs · Nightlights",
+        "8.5s–11.0s: Grab Extra Quick-Swap Cups ($12) · pheeloa.com/kits"
+      ],
+      "frameByFrameBeats": [
+        "5 locked-camera match-cuts aligned to the exact same M0 wall bar."
+      ],
+      "cloneVariables": [
+        "{{5_ROTATING_ITEMS}}"
+      ],
+      "questionsToAskOnClone": []
+    },
+    {
+      "id": "FMT-VID-FIRE-REVEAL",
+      "title": "Niche-Silhouette Flash-Paper Burn → Loose Bricks Assembly",
+      "mediaType": "video",
+      "structureMode": "Hybrid Continuous 12s Hook + 8 Fast Payoff Cuts",
+      "hasSlices": true,
+      "sourceRef": "IG Reel Dfs2BVPOHtF (Verified V4 9.4/10 & 9.8/10 PASS)",
+      "durationSec": 18.5,
+      "previewVideoUrl": "/api/command-os/media?source=dfs2&rel=final%2FMuslimeem-Dfs2BVPOHtF-1to1-SmartRemake.mp4&v=5",
+      "previewImageUrl": null,
+      "scrollStopMechanism": "Tight locked close-up of a gift-ribboned collector box with an embossed white niche-shaped flash-paper window; a real wooden match strikes the bottom striker strip at 0.4s and burns top-to-bottom for 11s without cutting away.",
+      "persuasionEngine": "Extreme open-loop curiosity (viewers cannot scroll until the fire finishes revealing what is underneath the paper) followed immediately at the 12.20s music drop by tactile proof: numbered doors, loose real bricks in a crinkle bag, and palm-sized 3D hero build.",
+      "audioMechanism": "0.0s–12.2s rising suspense track + real match strike/flame crackle; 12.20s hard beat drop synchronized to full 30-door tray reveal.",
+      "captionsTimeline": [
+        "0.0s–12.2s: The only gift [Audience] / open with fire",
+        "12.2s–14.2s: 30 numbered doors of / [Niche] heritage builds",
+        "14.2s–16.4s: Open Day [N]: real loose / interlocking bricks inside",
+        "16.4s–18.5s: Loose bricks in every door / Day [N] builds the [Hero Icon]"
+      ],
+      "frameByFrameBeats": [
+        "0.00s–1.80s (Beat 1): Tight horizontal box hold; match strikes bottom arrow strip and ignites top of white niche silhouette.",
+        "1.80s–12.20s (Beat 2 — Continuous 0-Cut Hold): Camera stays 100% locked while flame consumes 100% of white paper to expose numbered inner doors.",
+        "12.20s–14.23s (Beats 3–6): Beat-drop snap open on vanity counter -> full 30-door grid -> macro push-in on target door number.",
+        "14.23s–16.43s (Beats 7–8): Thumb peels door flap left -> hands lift clear crinkle polybag of loose unassembled bricks from empty slot.",
+        "16.43s–18.50s (Beats 9–10): Final roof/crest brick clicks onto palm-sized 3D build beside loose bricks -> ring-light hero hold."
+      ],
+      "cloneVariables": [
+        "{{BRAND_BOX_COLOR_AND_LOGO}}",
+        "{{NICHE_DIE_CUT_SILHOUETTE}} (e.g. Mihrab Arch, Liberty Torch, Maple Leaf, Soccer Trophy)",
+        "{{HERO_DOOR_NUMBER_AND_3D_BUILD}}",
+        "{{AUDIENCE_NOUN}}"
+      ],
+      "questionsToAskOnClone": [
+        "What iconic silhouette shape should the white flash-paper burn window take for this brand?",
+        "Which of the 30 doors is the #1 hero build we should assemble in the final 2 seconds?"
+      ],
+      "formatScope": "product_specific",
+      "targetStoreSlug": "brick-advent"
+    },
+    {
+      "id": "FMT-STATIC-30DOOR-GRID",
+      "title": "30-Door Visual Breakdown Grid Static Ad (Zero Slices)",
+      "mediaType": "image",
+      "structureMode": "Static Image Layout (No Video Slices)",
+      "hasSlices": false,
+      "sourceRef": "coreyhaines31/marketingskills S-Tier Cold Scaler (STATIC-S02)",
+      "durationSec": 0,
+      "previewVideoUrl": null,
+      "previewImageUrl": "/api/command-os/media?source=generatedAds&rel=islam-arab-world-30d-static-s02-1796687345155.jpg",
+      "scrollStopMechanism": "High-density collector curiosity: shoppers zoom in to inspect all 30 miniature recognizable builds surrounding the open box.",
+      "persuasionEngine": "Instant value justification ($89 / 30 builds = under $3 per build + Day-31 combiner) in one single glance without needing video watch time.",
+      "audioMechanism": "Silent static feed / story placement.",
+      "captionsTimeline": [
+        "Top Headline: 30 Days of Buildable [Niche] Icons Legacy Brands Never Made",
+        "Badge Callout: Loose Bricks + Step Guide in Every Door · Combines on Day 31",
+        "Bottom Bar: Limited First Edition · Ships Protected"
+      ],
+      "frameByFrameBeats": [
+        "Top 20%: Bold high-contrast audience callout headline.",
+        "Center 60%: Real collector box surrounded by crisp 3D CAD renders of top hero builds.",
+        "Bottom 20%: Price-per-day value anchor + clear offer badge."
+      ],
+      "cloneVariables": [
+        "{{BRAND_HEADLINE}}",
+        "{{DOOR_GUIDE_3D_SHEET}}",
+        "{{PRICE_ANCHOR_BADGE}}"
+      ],
+      "questionsToAskOnClone": [],
+      "formatScope": "product_specific",
+      "targetStoreSlug": "brick-advent"
+    }
+  ]
+}

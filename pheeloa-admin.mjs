@@ -228,15 +228,6 @@ function renderWorkshopTab(d) {
               <td style="padding:8px;"><strong>$16.00</strong></td>
             </tr>
             <tr style="border-bottom:1px solid #e4e4e7;">
-              <td style="padding:8px;"><code>PHL-GAME-CRADLE</code></td>
-              <td style="padding:8px;"><strong>Wireless Gaming Controller Floating Top-Arch Cradle</strong><br><span style="color:#64748b;">Anodized Matte-Black Aluminum &amp; Silicone Center-Bridge Cradle + Centered Top Ø30×16 mm Cup &amp; 2× N52 Discs</span></td>
-              <td style="padding:8px;"><strong>148 × 92 × 86 mm</strong><br>(5.83 × 3.62 × 3.39 in)</td>
-              <td style="padding:8px;"><strong>94 g</strong> (3.32 oz)</td>
-              <td style="padding:8px;"><strong>165 × 110 × 100 mm</strong><br><strong>145 g</strong> (5.11 oz)</td>
-              <td style="padding:8px;">36 pcs · 515×350×320 mm · 5.9 kg</td>
-              <td style="padding:8px;"><strong>$18.00</strong></td>
-            </tr>
-            <tr style="border-bottom:1px solid #e4e4e7;">
               <td style="padding:8px;"><code>PHL-FAITH-PRISM</code></td>
               <td style="padding:8px;"><strong>3D Crystal-Etched Devotional Nightlight Floating Block</strong><br><span style="color:#64748b;">Bevel-Edged Optical Crystal Prism + Subsurface 3D Good Shepherd Etching + 1× Centered Flush Top Ø22×6 mm N52 Magnet</span></td>
               <td style="padding:8px;"><strong>80 × 50 × 115 mm</strong><br>(3.15 × 1.97 × 4.53 in)</td>
