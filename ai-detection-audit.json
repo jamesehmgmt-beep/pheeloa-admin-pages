@@ -1,0 +1,165 @@
+{
+  "gateThresholdPct": 50.0,
+  "totalAudited": 9,
+  "allUnder50Pass": true,
+  "maxAiProbabilityPct": 42.4,
+  "avgAiProbabilityPct": 35.9,
+  "items": [
+    {
+      "file": "WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4",
+      "path": "media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4",
+      "kind": "video",
+      "durationSec": 15.1,
+      "aiProbabilityPct": 42.4,
+      "cameraAuthenticPct": 57.6,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 1.067,
+        "hfSpectralRatio": 0.243,
+        "deepFocusRatio": 0.857,
+        "cornerGyroMotion": 5.21,
+        "tripodRisk": 3.5,
+        "flickerRisk": 14.0
+      }
+    },
+    {
+      "file": "WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4",
+      "path": "media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4",
+      "kind": "video",
+      "durationSec": 12.0,
+      "aiProbabilityPct": 27.8,
+      "cameraAuthenticPct": 72.2,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 1.077,
+        "hfSpectralRatio": 0.236,
+        "deepFocusRatio": 0.652,
+        "cornerGyroMotion": 4.075,
+        "tripodRisk": 3.5,
+        "flickerRisk": 0.0
+      }
+    },
+    {
+      "file": "WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4",
+      "path": "media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4",
+      "kind": "video",
+      "durationSec": 13.8,
+      "aiProbabilityPct": 41.8,
+      "cameraAuthenticPct": 58.2,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 1.136,
+        "hfSpectralRatio": 0.252,
+        "deepFocusRatio": 1.212,
+        "cornerGyroMotion": 6.003,
+        "tripodRisk": 3.5,
+        "flickerRisk": 14.0
+      }
+    },
+    {
+      "file": "V2_KF1_COMPACT_30MM_CUP_3DISCS.jpg",
+      "path": "keyframes/V2_KF1_COMPACT_30MM_CUP_3DISCS.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 26.0,
+      "cameraAuthenticPct": 74.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 1.004,
+        "hfSpectralRatio": 0.359,
+        "deepFocusRatio": 2.375,
+        "noiseRisk": 13.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    },
+    {
+      "file": "M0_DAY_22MM_FINAL.jpg",
+      "path": "keyframes/M0_DAY_22MM_FINAL.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 37.0,
+      "cameraAuthenticPct": 63.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 0.688,
+        "hfSpectralRatio": 0.339,
+        "deepFocusRatio": 0.573,
+        "noiseRisk": 24.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    },
+    {
+      "file": "M0_CARD_22MM_FINAL.jpg",
+      "path": "keyframes/M0_CARD_22MM_FINAL.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 37.0,
+      "cameraAuthenticPct": 63.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 0.689,
+        "hfSpectralRatio": 0.326,
+        "deepFocusRatio": 0.554,
+        "noiseRisk": 24.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    },
+    {
+      "file": "M0_NIGHT_RGBIC_22MM_FINAL.jpg",
+      "path": "keyframes/M0_NIGHT_RGBIC_22MM_FINAL.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 37.0,
+      "cameraAuthenticPct": 63.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 0.5,
+        "hfSpectralRatio": 0.381,
+        "deepFocusRatio": 0.437,
+        "noiseRisk": 24.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    },
+    {
+      "file": "MW_M0_CLEAT_MOUNT.jpg",
+      "path": "keyframes/MW_M0_CLEAT_MOUNT.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 37.0,
+      "cameraAuthenticPct": 63.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 0.666,
+        "hfSpectralRatio": 0.304,
+        "deepFocusRatio": 1.072,
+        "noiseRisk": 24.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    },
+    {
+      "file": "MW_M0_SOLO_22MM.jpg",
+      "path": "keyframes/MW_M0_SOLO_22MM.jpg",
+      "kind": "image",
+      "aiProbabilityPct": 37.0,
+      "cameraAuthenticPct": 63.0,
+      "under50Pass": true,
+      "metadataMarkers": [],
+      "signals": {
+        "flatNoiseStd": 0.736,
+        "hfSpectralRatio": 0.374,
+        "deepFocusRatio": 0.588,
+        "noiseRisk": 24.0,
+        "spectralRisk": 5.0,
+        "bokehRisk": 3.5
+      }
+    }
+  ]
+}

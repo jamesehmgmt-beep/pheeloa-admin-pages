@@ -1,0 +1,176 @@
+{
+  "updatedAt": "2026-12-11T01:32:00.000Z",
+  "globalRules": {
+    "maxAiProbabilityPct": 50.0,
+    "requireFinalDesignLockedBeforeSpend": true,
+    "defaultPublishMode": "review_before_posting",
+    "dailyRunTimeLocal": "09:30 America/Toronto",
+    "openbotRoutineId": "bec4d69d-f411-4d4f-9372-dd43c510c5d5"
+  },
+  "presets": [
+    {
+      "id": "AUTO-MATCH",
+      "name": "Auto-Match Best Preset From My 1-Line Brief",
+      "scope": "universal",
+      "durationSec": 14,
+      "cuts": [
+        "0.0-2.8s: 3-component scroll-stop visual proof hook",
+        "2.8-6.0s: Close-up hands showing physical mechanism",
+        "6.0-10.0s: Live working activation & skeptic test",
+        "10.0-14.0s: Room fit + direct storefront CTA"
+      ],
+      "audioRule": "Matched real room foley (-16 LUFS, zero stock music)",
+      "cameraRule": "24mm iPhone deep f/8 focus + handheld OIS micro-sway (<50% AI gate)"
+    },
+    {
+      "id": "UNI-VID-1TO1-VIRAL-REMAKE",
+      "name": "Preset A — 5-Cut 1:1 Viral Hover & Skeptic Proof (15s)",
+      "scope": "universal",
+      "durationSec": 15,
+      "cuts": [
+        "0.0-3.1s: 22mm thin-card empty air-gap pass (thumbstop)",
+        "3.1-5.7s: Flush wall bar mount (zero brackets)",
+        "5.7-8.5s: Stack 3x silver N52 discs into compact 30mm cup",
+        "8.5-11.4s: Tuck 30mm cup hidden inside item collar/recess",
+        "11.4-15.1s: Night RGBIC spotlight float + bundle offer CTA"
+      ],
+      "audioRule": "Real room tone + metallic N52 clink foley (-16 LUFS)",
+      "cameraRule": "Locked M0 room plate + 24mm OIS gyro breath + CMOS grain"
+    },
+    {
+      "id": "UNI-VID-ASMR-UNBOX-60S-SETUP",
+      "name": "Preset B — 4-Cut Silent ASMR Snap & Live Working Demo (14s)",
+      "scope": "universal",
+      "durationSec": 14,
+      "cuts": [
+        "0.0-3.3s: Seat Satin Wall Bar flush onto wall cleat (tactile click)",
+        "3.3-6.4s: Snap 3x silver N52 discs into compact 30mm cup (metallic clink)",
+        "6.4-9.6s: Slip 30mm cup hidden inside high-top ankle collar",
+        "9.6-13.8s: Finger-nudge & release live 22mm mid-air working hover"
+      ],
+      "audioRule": "100% zero-voice ASMR foley (clicks, magnetic snap, suede brush)",
+      "cameraRule": "Locked M0 finish plate + 24mm deep room focus (<50% AI gate)"
+    },
+    {
+      "id": "UNI-VID-CLEAN-AESTHETIC",
+      "name": "Preset C — 3-Cut Calm Bedroom Aesthetic Showcase (12s)",
+      "scope": "universal",
+      "durationSec": 12,
+      "cuts": [
+        "0.0-4.0s: Sunlit sheer-curtain morning 90°-plumb solo float",
+        "4.0-7.8s: Close-up 22mm thin-card pure empty air-gap glide",
+        "7.8-12.0s: Dark night cyan-violet RGBIC bedroom spotlight"
+      ],
+      "audioRule": "Quiet sunlit & night bedroom room tone (-16 LUFS)",
+      "cameraRule": "24mm architectural iPhone framing + CMOS sensor grain"
+    },
+    {
+      "id": "FMT-VID-SINGLE-TAKE-321",
+      "name": "Preset D — \"3, 2, 1\" Full-Room Makeover Cloth-Pull Hook (12s)",
+      "scope": "universal",
+      "durationSec": 12,
+      "cuts": [
+        "0.0-4.0s: Far-back 3-person \"Three, two, one!\" velvet cloth whip reveal",
+        "4.0-8.0s: Close-up hands opening & activating core hero product",
+        "8.0-12.0s: Full room display payoff + direct domain CTA"
+      ],
+      "audioRule": "Spoken \"3, 2, 1!\" + cloth whoosh + room ambience",
+      "cameraRule": "4K Start + End frame lock on Google Flow"
+    },
+    {
+      "id": "PHL-FMT-PHOTO-DOUBLE-SIDED",
+      "name": "Preset E — Gifting Reaction + 360° Double-Sided Photo Float (14s)",
+      "scope": "pheeloa",
+      "durationSec": 14,
+      "cuts": [
+        "0.0-3.2s: Sliding two 4x6 family/pet photos back-to-back into acrylic block",
+        "3.2-6.8s: Lifting acrylic block into 22mm magnetic catch zone & releasing hands",
+        "6.8-10.5s: 360° mid-air spin revealing Photo A -> Photo B under warm 3000K light",
+        "10.5-14.0s: Loved-one hallway reaction + gifting bundle CTA"
+      ],
+      "audioRule": "Natural room reaction + acrylic click foley",
+      "cameraRule": "Centered top flush magnet lock + 24mm handheld smartphone feel"
+    },
+    {
+      "id": "PHL-FMT-WEIGHT-LADDER-SWAP",
+      "name": "Preset F — 1-Second 3-Item Mid-Air Quick-Swap Rotation (13s)",
+      "scope": "pheeloa",
+      "durationSec": 13,
+      "cuts": [
+        "0.0-3.2s: Pull floating sneaker off magnetic field in 1 second",
+        "3.2-6.5s: Snap Watch Showcase Pod into the exact same 22mm hover spot",
+        "6.5-9.8s: Swap in Clear Collector Display Cube / Photo Block",
+        "9.8-13.0s: 3-Cup Pro Rotation Pack flat-lay + pheeloa.com CTA"
+      ],
+      "audioRule": "Crisp 1.0x real-time swap foley, zero speed-warping",
+      "cameraRule": "Fixed room tripod + post handheld OIS micro-sway (<50% AI gate)"
+    }
+  ],
+  "brands": [
+    {
+      "storeSlug": "floating-wall-pod",
+      "brandName": "Pheeloa Floating Wall",
+      "domain": "pheeloa.com",
+      "productType": "Outward 260mm Magnetic Floating Wall Bar + 11 Add-Ons",
+      "finalDesignLocked": true,
+      "finalDesignNote": "Matte Black & Matte White 260×112×55mm sharp-90 bars + 30mm inner cup locked",
+      "autoPilotEnabled": true,
+      "dailyVideosPerDay": 2,
+      "defaultPresetId": "UNI-VID-ASMR-UNBOX-60S-SETUP",
+      "publishMode": "review_before_posting",
+      "readyVideosCount": 3
+    },
+    {
+      "storeSlug": "usa-america-250-patriots-30d",
+      "brandName": "USA Heritage 30-Door Brick Calendar",
+      "domain": "stinkatron.com/?brand=usa-america-250-patriots-30d",
+      "productType": "30-Door Stock-LDraw Interlocking-Brick Calendar",
+      "finalDesignLocked": true,
+      "finalDesignNote": "30 doors + Day-31 combiner verified (<=7 characters rule enforced)",
+      "autoPilotEnabled": false,
+      "dailyVideosPerDay": 1,
+      "defaultPresetId": "FMT-VID-SINGLE-TAKE-321",
+      "publishMode": "review_before_posting",
+      "readyVideosCount": 0
+    },
+    {
+      "storeSlug": "muslim-islamic-heritage-30d",
+      "brandName": "Muslimeem 30-Door Brick Calendar",
+      "domain": "stinkatron.com/?brand=muslim-islamic-heritage-30d",
+      "productType": "30-Door Stock-LDraw Interlocking-Brick Calendar",
+      "finalDesignLocked": true,
+      "finalDesignNote": "31 builds + Pilot ads verified (9.4/10 QA)",
+      "autoPilotEnabled": false,
+      "dailyVideosPerDay": 1,
+      "defaultPresetId": "FMT-VID-SINGLE-TAKE-321",
+      "publishMode": "review_before_posting",
+      "readyVideosCount": 1
+    },
+    {
+      "storeSlug": "canada-true-north-30d",
+      "brandName": "Canada Heritage 30-Door Brick Calendar",
+      "domain": "stinkatron.com/?brand=canada-true-north-30d",
+      "productType": "30-Door Stock-LDraw Interlocking-Brick Calendar",
+      "finalDesignLocked": true,
+      "finalDesignNote": "30 doors + Day-31 combiner verified in stock LDraw parts",
+      "autoPilotEnabled": false,
+      "dailyVideosPerDay": 1,
+      "defaultPresetId": "UNI-VID-ASMR-UNBOX-60S-SETUP",
+      "publishMode": "review_before_posting",
+      "readyVideosCount": 0
+    },
+    {
+      "storeSlug": "jewish-heritage-festival-30d",
+      "brandName": "Jewish Heritage 30-Door Brick Calendar",
+      "domain": "stinkatron.com/?brand=jewish-heritage-festival-30d",
+      "productType": "30-Door Stock-LDraw Interlocking-Brick Calendar",
+      "finalDesignLocked": true,
+      "finalDesignNote": "30 doors + Day-31 combiner verified in stock LDraw parts",
+      "autoPilotEnabled": false,
+      "dailyVideosPerDay": 1,
+      "defaultPresetId": "UNI-VID-1TO1-VIRAL-REMAKE",
+      "publishMode": "review_before_posting",
+      "readyVideosCount": 0
+    }
+  ]
+}

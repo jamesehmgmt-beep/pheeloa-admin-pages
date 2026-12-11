@@ -3,374 +3,587 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pheeloa Video Ad Studio — Watch &amp; QC Ready MP4s, Daily Auto-Pilot &amp; Ad Concept Queue</title>
+  <title>Pheeloa Studio — Videos, Presets &amp; Auto-Pilot</title>
   <style>
     :root {
-      --bg: #090d16;
-      --panel: #111827;
-      --panel2: #1e293b;
-      --ink: #f8fafc;
-      --muted: #94a3b8;
-      --line: #334155;
-      --green: #22c55e;
-      --cyan: #38bdf8;
-      --amber: #f59e0b;
+      --bg: #f6f9fc;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --ink: #0a2540;
+      --text: #425466;
+      --muted: #697386;
+      --line: #e3e8ee;
+      --line-strong: #d8dee4;
+      --accent: #635bff;
+      --accent-hover: #524af2;
+      --accent-soft: #f0eeff;
+      --green-ink: #027a48;
+      --green-bg: #ecfdf3;
+      --green-line: #abefc6;
+      --amber-ink: #b54708;
+      --amber-bg: #fffaeb;
+      --amber-line: #fedf89;
+      --shadow-card: 0 1px 3px rgba(50, 50, 93, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+      --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     html, body { max-width: 100%; overflow-x: hidden; }
     body {
+      margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: Inter, system-ui, -apple-system, sans-serif;
-      margin: 0;
-      line-height: 1.48;
-      overflow-wrap: break-word;
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
-    .topbar *, .box *, .brief-bar > * { min-width: 0; max-width: 100%; }
+    .topbar *, .card *, .brief-grid > * { min-width: 0; max-width: 100%; }
+
+    /* Stripe Topbar */
     .topbar {
-      background: #0f172a;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
-      padding: 13px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
       position: sticky;
       top: 0;
       z-index: 30;
     }
     body.is-embed .topbar { display: none; }
-    .title-row {
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-row {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      font-size: 1.08rem;
-      font-weight: 800;
     }
-    .pill-green {
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: .75rem;
-      font-weight: 800;
-      padding: 4px 11px;
-      border-radius: 999px;
-      background: rgba(34, 197, 94, .16);
-      color: #4ade80;
-      border: 1px solid rgba(34, 197, 94, .42);
+      justify-content: center;
+      flex-shrink: 0;
     }
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #22c55e;
-      box-shadow: 0 0 8px #22c55e;
-    }
-    .nav-btns { display: flex; flex-wrap: wrap; gap: 8px; }
-    .btn {
-      background: var(--panel2);
+    .brand-title {
+      font-size: 15px;
+      font-weight: 600;
       color: var(--ink);
-      border: 1px solid var(--line);
-      border-radius: 9px;
-      padding: 8px 13px;
+      letter-spacing: -0.01em;
+    }
+    .nav-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    /* Stripe Buttons & Badges */
+    .btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      padding: 7px 12px;
       min-height: 36px;
-      font-size: .82rem;
-      font-weight: 700;
+      font-size: 13px;
+      font-weight: 500;
+      font-family: inherit;
       text-decoration: none;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
+      box-shadow: 0 1px 1px rgba(0, 0, 0, 0.03);
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
     }
-    .btn:hover { border-color: var(--cyan); }
-    .btn-green { background: #16a34a; border-color: #22c55e; color: #fff; }
-    .btn-blue { background: #0284c7; border-color: #38bdf8; color: #fff; }
-    .btn-amber { background: rgba(245, 158, 11, .16); border-color: rgba(245, 158, 11, .5); color: #fcd34d; }
+    .btn:hover {
+      background: var(--surface-subtle);
+      border-color: #c1c9d2;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 1px 2px rgba(10, 37, 64, 0.14);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #ffffff;
+    }
+    .btn-success {
+      background: var(--green-bg);
+      border-color: var(--green-line);
+      color: var(--green-ink);
+    }
+    .btn.is-active {
+      background: var(--accent-soft);
+      border-color: rgba(99, 91, 255, 0.35);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .badge-green {
+      background: var(--green-bg);
+      color: var(--green-ink);
+      border-color: var(--green-line);
+    }
+    .badge-neutral {
+      background: #f2f4f7;
+      color: #344054;
+      border-color: #e4e7ec;
+    }
+    .badge-purple {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: rgba(99, 91, 255, 0.24);
+    }
+
+    /* Layout */
     .wrap {
-      max-width: 1320px;
+      max-width: 1240px;
       width: 100%;
       margin: 0 auto;
-      padding: 16px 14px 48px;
+      padding: 24px 20px 56px;
       display: grid;
-      gap: 18px;
+      gap: 20px;
     }
-    .box {
-      background: var(--panel);
+    body.is-embed .wrap {
+      padding: 12px 12px 32px;
+    }
+    .card {
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 15px;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
       display: grid;
-      gap: 14px;
-      min-width: 0;
+      gap: 16px;
     }
-    .box-head {
+    .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       flex-wrap: wrap;
       gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
     }
-    .step-kicker {
-      font-size: .73rem;
-      font-weight: 800;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-      color: var(--cyan);
-    }
-    .box h2 {
-      margin: 3px 0 0;
-      font-size: 1.15rem;
+    .section-head h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
     }
     .sub {
-      font-size: .85rem;
+      margin: 3px 0 0;
+      font-size: 13px;
       color: var(--muted);
-      margin: 2px 0 0;
     }
+
+    /* Video Grid */
     .video-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
       gap: 16px;
     }
     .vid-card {
-      background: #0b1220;
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 13px;
-      padding: 13px;
+      border-radius: 8px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      min-width: 0;
+      transition: border-color 0.15s ease;
     }
-    .vid-card.qc-approved { border-color: #22c55e; box-shadow: 0 0 0 1px rgba(34,197,94,.25); }
-    .vid-card.qc-flagged { border-color: #f59e0b; }
+    .vid-card.qc-approved {
+      border-color: var(--green-line);
+      box-shadow: 0 0 0 1px var(--green-line);
+    }
+    .vid-card.qc-flagged {
+      border-color: var(--amber-line);
+    }
+    .vid-meta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .vid-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.35;
+    }
     .vid-player {
       width: 100%;
-      max-width: 276px;
+      max-width: 245px;
       aspect-ratio: 9 / 16;
       object-fit: contain;
-      background: #000;
-      border-radius: 10px;
-      border: 1px solid #1e293b;
+      background: #0a2540;
+      border-radius: 8px;
+      border: 1px solid var(--line);
       display: block;
-      margin: 0 auto;
+      margin: 2px auto;
     }
-    .tag {
-      display: inline-block;
-      font-size: .7rem;
-      font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, .15);
-      color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, .35);
+    details.script-drawer {
+      background: var(--surface-subtle);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 7px 10px;
+      font-size: 12.5px;
     }
-    .how-grid {
+    details.script-drawer summary {
+      cursor: pointer;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .beat-mini {
+      margin: 6px 0 0;
+      padding-left: 16px;
+      color: var(--text);
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-      gap: 12px;
+      gap: 3px;
     }
-    .how-step {
-      background: #0b1220;
-      border: 1px solid rgba(148, 163, 184, .22);
-      border-radius: 11px;
-      padding: 12px 14px;
-      font-size: .84rem;
-      min-width: 0;
+    .vid-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 4px;
     }
-    .how-step strong { color: #4ade80; display: block; margin-bottom: 4px; }
-    .brief-bar {
+    .qc-note {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Form & Blueprint */
+    .brief-grid {
       display: grid;
-      grid-template-columns: 190px 150px 1fr auto;
-      gap: 9px;
-      background: #0b1220;
-      padding: 12px;
-      border-radius: 12px;
-      border: 1px solid rgba(56, 189, 248, .35);
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+      gap: 10px;
     }
-    @media (max-width: 860px) {
-      .brief-bar { grid-template-columns: 1fr; }
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 4px;
     }
     .input, select.input {
-      background: #111827;
-      color: #fff;
-      border: 1px solid var(--line);
-      border-radius: 9px;
-      padding: 9px 12px;
-      min-height: 38px;
-      font-size: .85rem;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      padding: 8px 10px;
+      min-height: 36px;
+      font-size: 13.5px;
+      font-family: inherit;
       width: 100%;
+      outline: none;
+      transition: border-color 0.12s ease, box-shadow 0.12s ease;
     }
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    .input:focus, select.input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.14);
     }
-    .btn.is-active {
-      background: #0284c7;
-      border-color: #38bdf8;
-      color: #fff;
+    .brief-submit-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items: center;
     }
+    .preset-preview {
+      background: var(--surface-subtle);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--text);
+      display: grid;
+      gap: 5px;
+    }
+
+    /* Clean Stripe Table / Rows for Brand Auto-Pilot */
+    .brand-list {
+      display: grid;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .brand-row-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.2fr) auto auto;
+      gap: 12px;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand-row-item:last-child { border-bottom: none; }
+    .brand-name { font-weight: 600; color: var(--ink); font-size: 13.5px; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+
+    /* Format Library Grid */
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
     .concept-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
       gap: 12px;
     }
     .concept-card {
-      background: #0b1220;
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 13px;
+      border-radius: 8px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 10px;
-      min-width: 0;
     }
     .concept-card.in-queue {
-      border-color: rgba(34, 197, 94, .6);
-      background: rgba(20, 83, 45, .14);
+      border-color: rgba(99, 91, 255, 0.45);
+      background: #fcfbff;
     }
+
     .toast {
       position: fixed;
       bottom: 18px;
       right: 18px;
-      background: #065f46;
-      color: #ecfdf5;
-      border: 1px solid #34d399;
-      padding: 10px 15px;
-      border-radius: 10px;
-      font-size: .84rem;
-      font-weight: 700;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
       display: none;
       z-index: 90;
-      box-shadow: 0 8px 24px rgba(0,0,0,.45);
+      box-shadow: 0 10px 25px rgba(10, 37, 64, 0.22);
+    }
+
+    @media (max-width: 720px) {
+      .wrap { padding: 14px 10px 40px; }
+      .topbar-inner { padding: 10px 10px; }
+      .card { padding: 14px 12px; }
+      .brief-submit-row { grid-template-columns: 1fr; }
+      .brand-row-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 12px;
+      }
+      .btn { white-space: normal; text-align: center; }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
-    <div class="title-row">
-      <span>🎬 Pheeloa Video QC &amp; Auto-Pilot Studio</span>
-      <span class="pill-green"><span class="dot"></span> Auto-Pilot ON · Daily 9:30 AM</span>
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <span class="brand-mark">P</span>
+        <span class="brand-title">Pheeloa Video &amp; Ad Studio</span>
+        <span class="badge badge-green" id="auditSummaryPill">3 videos ready</span>
+      </div>
+      <nav class="nav-btns">
+        <a class="btn" href="/ads.html">Ad Archive</a>
+        <a class="btn" href="https://admin.pheeloa.com/">Brand Admin</a>
+        <a class="btn btn-primary" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">Open Store &nearr;</a>
+      </nav>
     </div>
-    <nav class="nav-btns">
-      <a class="btn" href="/ads.html">📱 Full Ad Vault</a>
-      <a class="btn" href="https://admin.pheeloa.com/">🛠️ Pheeloa Admin</a>
-      <a class="btn btn-blue" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">pheeloa.com/kits ↗</a>
-    </nav>
   </header>
 
   <main class="wrap">
-    <!-- BOX 1: WATCH, QC & DOWNLOAD FINISHED VIDEOS -->
-    <section class="box" style="border-color:rgba(56,189,248,.48);">
-      <div class="box-head">
+    <!-- SECTION 1: 3 READY 9:16 VIDEOS -->
+    <section class="card">
+      <div class="section-head">
         <div>
-          <div class="step-kicker">BOX 1 · READY TO WATCH &amp; QC (NOTHING POSTS WITHOUT YOUR APPROVAL)</div>
-          <h2>📱 Finished 9:16 Video Ads — Watch, Approve or Flag Issues</h2>
-          <p class="sub">Press play to inspect the real hover gap, clean unbranded sneaker, and audio. Download any approved MP4 or tell me in chat if you want a tweak.</p>
+          <h2>Videos ready for review</h2>
+          <p class="sub">Watch directly below, approve for launch, or download clean MP4s (including Video 3 for supplier engineers).</p>
         </div>
-        <span class="pill-green"><span class="dot"></span> 2 Wave-1 Matte Black Videos Ready</span>
+        <span class="badge badge-green">Camera-authentic (&lt;50% AI)</span>
       </div>
 
       <div class="video-grid">
+        <!-- VIDEO 1 -->
         <article class="vid-card" id="qcCardAd01">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span class="tag">AD #1 · 1:1 VIRAL HOVER PROOF (5 CUTS)</span>
-            <span id="qcStatusAd01" style="font-size:.75rem;font-weight:700;color:#94a3b8;">Awaiting Your QC</span>
+          <div class="vid-meta-top">
+            <span class="badge badge-neutral">Video 1 &middot; Matte Black</span>
+            <span class="badge badge-green" id="scoreAd01">Passed (42.4%)</span>
           </div>
-          <strong style="font-size:.96rem;">High-Top Sneaker + Matte Black Wall Bar (Viral Remake · 15s)</strong>
-          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=142" src="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=142"></video>
-          <div style="font-size:.8rem;color:var(--muted);">
-            <strong>5 Cuts:</strong> 22mm thin-card air-gap proof → 60s flush right-wall cleat slide → 3× silver N52 discs into compact 30mm cup → hidden ankle-collar tuck → night RGBIC glow.
+          <div class="vid-title">5-Cut Viral Hover &amp; 22mm Air-Gap Proof (15s)</div>
+          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160"></video>
+          <details class="script-drawer">
+            <summary>Shot list (5 cuts)</summary>
+            <ol class="beat-mini">
+              <li><strong>0.0–3.1s:</strong> White card glides through 22mm air gap.</li>
+              <li><strong>3.1–5.7s:</strong> Flush right-wall Matte Black bar.</li>
+              <li><strong>5.7–8.5s:</strong> Stack 3 silver N52 discs into 30mm cup.</li>
+              <li><strong>8.5–11.4s:</strong> Tuck cup hidden inside ankle collar.</li>
+              <li><strong>11.4–15.1s:</strong> Upright night RGBIC float + bundle offer.</li>
+            </ol>
+          </details>
+          <div class="vid-actions">
+            <button class="btn btn-primary" type="button" data-qc-btn="Ad01" data-qc-val="approved">Approve</button>
+            <button class="btn" type="button" data-qc-btn="Ad01" data-qc-val="flagged">Request tweak</button>
+            <a class="btn" href="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160" download="PHEELOA_VID01_MATTE_BLACK_VIRAL_9x16.mp4">Download</a>
           </div>
-          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;">
-            <a class="btn btn-blue" href="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=142" download="PHEELOA_AD01_VIRAL_REMAKE_9x16.mp4">⬇ Download MP4</a>
-            <button class="btn" type="button" data-copy-caption="Zero strings. Zero shelves. Just 22mm of pure empty air floating your favorite rotation mid-air. Mounts flush in 60 seconds — shop the Matte Black Floating Wall Bar at pheeloa.com">📋 Copy Caption</button>
-            <button class="btn btn-green" type="button" data-qc-btn="Ad01" data-qc-val="approved">✓ Approve</button>
-            <button class="btn btn-amber" type="button" data-qc-btn="Ad01" data-qc-val="flagged">⚑ Needs Tweak</button>
-          </div>
+          <div class="qc-note" id="qcStatusAd01">Awaiting review</div>
         </article>
 
+        <!-- VIDEO 2 -->
         <article class="vid-card" id="qcCardAd02">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span class="tag" style="color:#6ee7b7;border-color:rgba(52,211,153,.4);background:rgba(16,185,129,.14);">AD #2 · CLEAN REGULAR AESTHETIC (3 CUTS)</span>
-            <span id="qcStatusAd02" style="font-size:.75rem;font-weight:700;color:#94a3b8;">Awaiting Your QC</span>
+          <div class="vid-meta-top">
+            <span class="badge badge-neutral">Video 2 &middot; Matte Black</span>
+            <span class="badge badge-green" id="scoreAd02">Passed (27.8%)</span>
           </div>
-          <strong style="font-size:.96rem;">Calm Bedroom Aesthetic: Morning Daylight → Air-Gap Proof → Night RGBIC (12s)</strong>
-          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=142" src="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=142"></video>
-          <div style="font-size:.8rem;color:var(--muted);">
-            <strong>3 Cuts:</strong> Sunlit sheer-curtain 90°-plumb float above peach desk mat → clean 22mm thin-card air-gap glide → dark night cyan-violet RGBIC spotlight float.
+          <div class="vid-title">Bedroom Aesthetic: Daylight to Night RGBIC (12s)</div>
+          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160"></video>
+          <details class="script-drawer">
+            <summary>Shot list (3 cuts)</summary>
+            <ol class="beat-mini">
+              <li><strong>0.0–4.0s:</strong> Morning daylight upright float.</li>
+              <li><strong>4.0–7.8s:</strong> Close-up 22mm empty air-gap card pass.</li>
+              <li><strong>7.8–12.0s:</strong> Night cyan-violet RGBIC spotlight float.</li>
+            </ol>
+          </details>
+          <div class="vid-actions">
+            <button class="btn btn-primary" type="button" data-qc-btn="Ad02" data-qc-val="approved">Approve</button>
+            <button class="btn" type="button" data-qc-btn="Ad02" data-qc-val="flagged">Request tweak</button>
+            <a class="btn" href="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160" download="PHEELOA_VID02_MATTE_BLACK_AESTHETIC_9x16.mp4">Download</a>
           </div>
-          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;">
-            <a class="btn btn-blue" href="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=142" download="PHEELOA_AD02_CLEAN_AESTHETIC_9x16.mp4">⬇ Download MP4</a>
-            <button class="btn" type="button" data-copy-caption="Turn your wall into a quiet floating gallery. 22mm pure empty air by day, soft ambient RGBIC spotlight by night — pheeloa.com">📋 Copy Caption</button>
-            <button class="btn btn-green" type="button" data-qc-btn="Ad02" data-qc-val="approved">✓ Approve</button>
-            <button class="btn btn-amber" type="button" data-qc-btn="Ad02" data-qc-val="flagged">⚑ Needs Tweak</button>
+          <div class="qc-note" id="qcStatusAd02">Awaiting review</div>
+        </article>
+
+        <!-- VIDEO 3 -->
+        <article class="vid-card" id="qcCardAd03">
+          <div class="vid-meta-top">
+            <span class="badge badge-purple">Video 3 &middot; Matte White</span>
+            <span class="badge badge-green" id="scoreAd03">Passed (41.8%)</span>
           </div>
+          <div class="vid-title">Silent ASMR Setup &amp; Working Demo (14s)</div>
+          <video class="vid-player" controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE2_AD03_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160"></video>
+          <details class="script-drawer">
+            <summary>Shot list (4 cuts &middot; supplier-ready)</summary>
+            <ol class="beat-mini">
+              <li><strong>0.0–3.3s:</strong> Matte White bar clicks flush onto wall cleat.</li>
+              <li><strong>3.3–6.2s:</strong> Snap 3 silver N52 discs into 30mm inner cup.</li>
+              <li><strong>6.2–9.2s:</strong> Tuck cup hidden inside high-top collar.</li>
+              <li><strong>9.2–13.8s:</strong> Finger tap &amp; steady upright 22mm float.</li>
+            </ol>
+          </details>
+          <div class="vid-actions">
+            <button class="btn btn-primary" type="button" data-qc-btn="Ad03" data-qc-val="approved">Approve</button>
+            <button class="btn" type="button" data-qc-btn="Ad03" data-qc-val="flagged">Request tweak</button>
+            <a class="btn" href="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160" download="PHEELOA_VID03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4">Download</a>
+          </div>
+          <div class="qc-note" id="qcStatusAd03">Ready for launch &amp; supplier engineers</div>
         </article>
       </div>
     </section>
 
-    <!-- BOX 2: HOW AUTO-PILOT WORKS + 1-LINE CUSTOM BRIEF -->
-    <section class="box" style="border-color:rgba(34,197,94,.42);">
-      <div class="box-head">
+    <!-- SECTION 2: CREATE VIDEO FROM PRESET -->
+    <section class="card">
+      <div class="section-head">
         <div>
-          <div class="step-kicker" style="color:#4ade80;">BOX 2 · DAILY AUTO-PILOT + 1-LINE CUSTOM AD MAKER</div>
-          <h2>🤖 How Your Videos Get Made Automatically (Zero Manual Building)</h2>
-        </div>
-        <span class="pill-green"><span class="dot"></span> Google Flow Video Maker Connected</span>
-      </div>
-
-      <div class="how-grid">
-        <div class="how-step">
-          <strong>1. Auto-Pilot Runs Every Morning (9:30 AM)</strong>
-          It automatically grabs your next checked Ad Concept from Box 3, uses your locked Pheeloa product photos, renders &amp; quality-checks a multi-cut 9:16 MP4, and places it in Box 1.
-        </div>
-        <div class="how-step">
-          <strong>2. Want a Specific Reel Remade?</strong>
-          Paste any TikTok/IG Reel link or a 1-sentence idea below (or just send it in OpenBot chat). I watch every frame, swap in Pheeloa hardware, and hand you the finished MP4.
-        </div>
-        <div class="how-step">
-          <strong>3. Your Only Job Is 30-Second QC</strong>
-          You never build prompts or stitch clips. Just watch the finished video in Box 1, click <em>Approve</em> &amp; download to post, or tell me in 1 line what to adjust.
+          <h2>Create video from preset</h2>
+          <p class="sub">Choose a preset and write one line. Cut timing, hardware reference photos, and camera rules fill in automatically.</p>
         </div>
       </div>
 
-      <form class="brief-bar" id="quickBriefForm">
-        <select class="input" id="briefItem" aria-label="Floating Item">
-          <option value="High-Top Sneaker">High-Top Sneaker (Core)</option>
-          <option value="4x6 Floating Photo Block">4×6 Family Photo Block</option>
-          <option value="5x7 Panoramic Photo Frame">5×7 Panoramic Photo Frame</option>
-          <option value="Watch Floating Showcase Pod">Watch Floating Showcase Pod</option>
-          <option value="Collector Trading Card Frame">Collector Trading Card Frame</option>
-          <option value="Clear Collector Display Cube">Clear Collector Display Cube</option>
-          <option value="3D Devotional Crystal Prism">3D Devotional Crystal Prism</option>
-        </select>
-        <select class="input" id="briefFinish" aria-label="Wall Bar Finish">
-          <option value="Matte Black">Matte Black Bar</option>
-          <option value="Matte White">Matte White Bar</option>
-        </select>
-        <input class="input" id="briefText" type="text" placeholder="Paste any TikTok / IG Reel URL or type a 1-sentence ad idea (e.g. 'Float a watch in dark bedroom with RGBIC glow')…" required>
-        <button class="btn btn-green" type="submit">▶ Queue Video Ad</button>
+      <form id="quickBriefForm" style="display:grid;gap:12px;">
+        <div class="brief-grid">
+          <div>
+            <label class="field-label" for="briefBrand">Brand</label>
+            <select class="input" id="briefBrand">
+              <option value="floating-wall-pod">Pheeloa Floating Wall</option>
+              <option value="usa-america-250-patriots-30d">USA Heritage Brick Calendar</option>
+              <option value="muslim-islamic-heritage-30d">Muslimeem Brick Calendar</option>
+              <option value="canada-true-north-30d">Canada Heritage Brick Calendar</option>
+              <option value="jewish-heritage-festival-30d">Jewish Heritage Brick Calendar</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="briefPreset">Preset format</label>
+            <select class="input" id="briefPreset"></select>
+          </div>
+          <div>
+            <label class="field-label" for="briefItem">Product / item</label>
+            <select class="input" id="briefItem">
+              <option value="Matte White Bar + High-Top Sneaker">Matte White + High-Top Sneaker</option>
+              <option value="Matte Black Bar + High-Top Sneaker">Matte Black + High-Top Sneaker</option>
+              <option value="4x6 Double-Sided Photo Block">4x6 Family Photo Block</option>
+              <option value="5x7 Panoramic Photo Frame">5x7 Panoramic Photo Frame</option>
+              <option value="Watch Floating Showcase Pod">Watch Floating Showcase Pod</option>
+              <option value="Collector Trading Card Frame">Collector Trading Card Frame</option>
+              <option value="Clear Collector Display Cube">Clear Collector Display Cube</option>
+              <option value="30-Door Collector Calendar Box">30-Door Collector Calendar Box</option>
+            </select>
+          </div>
+        </div>
+        <div class="brief-submit-row">
+          <input class="input" id="briefText" type="text" placeholder="One-line brief or reference Reel link (e.g. '4x6 family photo spinning 360° as an anniversary gift')" required>
+          <button class="btn btn-primary" type="submit">Queue video</button>
+        </div>
       </form>
-      <div id="customQueuedList" style="display:none;font-size:.82rem;color:#86efac;background:rgba(22,163,74,.12);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:9px;"></div>
+
+      <div class="preset-preview" id="presetBlueprintBox"></div>
+      <div id="customQueuedList" style="display:none;font-size:13px;color:var(--green-ink);background:var(--green-bg);border:1px solid var(--green-line);padding:10px 12px;border-radius:6px;"></div>
     </section>
 
-    <!-- BOX 3: PICK WHICH AD CONCEPTS AUTO-PILOT MAKES -->
-    <section class="box">
-      <div class="box-head">
+    <!-- SECTION 3: PER-BRAND AUTO-PILOT -->
+    <section class="card">
+      <div class="section-head">
         <div>
-          <div class="step-kicker">BOX 3 · CHOOSE YOUR AUTO-PILOT AD CONCEPTS (<span id="activeCountLabel">5</span> CHECKED FOR AUTO-PILOT)</div>
-          <h2>🎬 Ad Concept Library — Whole-Empire Formats + Pheeloa-Specific Ideas</h2>
-          <p class="sub">Click any concept card to turn it <strong>ON</strong> or <strong>OFF</strong> for your daily 9:30 AM Auto-Pilot queue.</p>
+          <h2>Auto-Pilot by brand</h2>
+          <p class="sub">Control daily automated video generation independently for each brand once its final product design is locked.</p>
+        </div>
+        <span class="badge badge-neutral">Runs daily at 9:30 AM</span>
+      </div>
+
+      <div class="brand-list" id="brandAutoGrid"></div>
+    </section>
+
+    <!-- SECTION 4: FORMAT LIBRARY -->
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>Ad format library (<span id="activeCountLabel">5</span> active)</h2>
+          <p class="sub">Select which formats stay in your daily Auto-Pilot rotation.</p>
         </div>
         <div class="filter-tabs" id="scopeTabs">
-          <button class="btn is-active" type="button" data-scope="all">All Pheeloa-Ready (22)</button>
-          <button class="btn" type="button" data-scope="universal">Universal Format Library (12)</button>
-          <button class="btn" type="button" data-scope="pheeloa">Pheeloa Product-Specific (10)</button>
+          <button class="btn is-active" type="button" data-scope="all">Pheeloa-Ready (22)</button>
+          <button class="btn" type="button" data-scope="universal">Universal (12)</button>
+          <button class="btn" type="button" data-scope="pheeloa">Pheeloa-Specific (10)</button>
+          <button class="btn" type="button" data-scope="brick">Brick Calendars (14)</button>
         </div>
       </div>
 
@@ -385,19 +598,22 @@
       document.body.classList.add("is-embed");
     }
 
-    const STORAGE_QUEUE_KEY = "pheeloa_autopilot_concepts_v142";
-    const STORAGE_QC_KEY = "pheeloa_video_qc_v142";
-    const STORAGE_BRIEFS_KEY = "pheeloa_custom_briefs_v142";
+    const STORAGE_QUEUE_KEY = "pheeloa_autopilot_concepts_v150";
+    const STORAGE_QC_KEY = "pheeloa_video_qc_v150";
+    const STORAGE_BRIEFS_KEY = "pheeloa_custom_briefs_v150";
+    const STORAGE_BRANDS_KEY = "empire_per_brand_autopilot_v150";
     const DEFAULT_ON = [
       "UNI-VID-1TO1-VIRAL-REMAKE",
+      "UNI-VID-ASMR-UNBOX-60S-SETUP",
       "UNI-VID-CLEAN-AESTHETIC",
       "PHL-FMT-AIRGAP-SWIPE",
-      "PHL-FMT-HIDDEN-COLLAR-CUP",
       "PHL-FMT-PHOTO-DOUBLE-SIDED"
     ];
 
     let activeScope = "all";
     let allConcepts = [];
+    let presetBlueprints = [];
+    let brandConfigs = [];
     let queuedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_QUEUE_KEY) || JSON.stringify(DEFAULT_ON)));
     let qcMap = JSON.parse(localStorage.getItem(STORAGE_QC_KEY) || "{}");
 
@@ -406,26 +622,23 @@
       el.textContent = msg;
       el.style.display = "block";
       clearTimeout(toast._t);
-      toast._t = setTimeout(() => { el.style.display = "none"; }, 2800);
+      toast._t = setTimeout(() => { el.style.display = "none"; }, 2600);
     }
 
     function applyQcUi() {
-      for (const id of ["Ad01", "Ad02"]) {
+      for (const id of ["Ad01", "Ad02", "Ad03"]) {
         const card = document.getElementById(`qcCard${id}`);
         const lbl = document.getElementById(`qcStatus${id}`);
         if (!card || !lbl) continue;
         card.classList.remove("qc-approved", "qc-flagged");
         if (qcMap[id] === "approved") {
           card.classList.add("qc-approved");
-          lbl.textContent = "✓ Approved for Posting";
-          lbl.style.color = "#4ade80";
+          lbl.textContent = "Approved for launch";
+          lbl.style.color = "var(--green-ink)";
         } else if (qcMap[id] === "flagged") {
           card.classList.add("qc-flagged");
-          lbl.textContent = "⚑ Flagged for Tweak";
-          lbl.style.color = "#fbbf24";
-        } else {
-          lbl.textContent = "Awaiting Your QC";
-          lbl.style.color = "#94a3b8";
+          lbl.textContent = "Flagged for revision";
+          lbl.style.color = "var(--amber-ink)";
         }
       }
     }
@@ -437,20 +650,75 @@
         qcMap[id] = val;
         localStorage.setItem(STORAGE_QC_KEY, JSON.stringify(qcMap));
         applyQcUi();
-        toast(val === "approved" ? `${id} marked Approved ✓` : `${id} marked Needs Tweak — tell OpenBot in chat what to adjust`);
+        toast(val === "approved" ? `${id} approved` : `${id} flagged for revision`);
       });
     });
 
-    document.querySelectorAll("[data-copy-caption]").forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(btn.dataset.copyCaption);
-          toast("Copied ready-to-post caption ✓");
-        } catch {
-          toast("Caption ready to copy");
-        }
+    function renderPresetBlueprint() {
+      const sel = document.getElementById("briefPreset");
+      const p = presetBlueprints.find((x) => x.id === sel.value) || presetBlueprints[0];
+      const box = document.getElementById("presetBlueprintBox");
+      if (!p || !box) return;
+      box.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+          <strong style="color:var(--ink);">${p.name}</strong>
+          <span class="badge badge-neutral">${p.durationSec}s &middot; ${p.cameraRule}</span>
+        </div>
+        <div><strong>Shot sequence:</strong> ${p.cuts.join(" &rarr; ")}</div>
+        <div style="color:var(--muted);font-size:12px;"><strong>Audio:</strong> ${p.audioRule} &middot; <strong>Hardware lock:</strong> Master M0 plates</div>
+      `;
+    }
+
+    function renderBrandSwitchboard() {
+      const grid = document.getElementById("brandAutoGrid");
+      if (!grid) return;
+      grid.innerHTML = brandConfigs.map((b, idx) => {
+        const on = Boolean(b.autoPilotEnabled);
+        return `
+          <div class="brand-row-item">
+            <div>
+              <div class="brand-name">${b.brandName}</div>
+              <div class="brand-sub">${b.productType}</div>
+            </div>
+            <div>
+              <span class="badge badge-green">Design locked</span>
+              <div class="brand-sub" style="margin-top:2px;">${b.finalDesignNote}</div>
+            </div>
+            <div>
+              <select class="input" style="min-width:130px;padding:6px 10px;font-size:12.5px;" data-brand-pace="${idx}" aria-label="Daily pace for ${b.brandName}">
+                <option value="1" ${b.dailyVideosPerDay === 1 ? "selected" : ""}>1 video / day</option>
+                <option value="2" ${b.dailyVideosPerDay === 2 ? "selected" : ""}>2 videos / day</option>
+                <option value="3" ${b.dailyVideosPerDay === 3 ? "selected" : ""}>3 videos / day</option>
+              </select>
+            </div>
+            <div>
+              <button class="btn ${on ? "btn-primary" : ""}" type="button" data-brand-toggle="${idx}">
+                ${on ? "Active" : "Paused"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-brand-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const i = Number(btn.dataset.brandToggle);
+          brandConfigs[i].autoPilotEnabled = !brandConfigs[i].autoPilotEnabled;
+          localStorage.setItem(STORAGE_BRANDS_KEY, JSON.stringify(brandConfigs));
+          renderBrandSwitchboard();
+          toast(`${brandConfigs[i].brandName}: ${brandConfigs[i].autoPilotEnabled ? "Active" : "Paused"}`);
+        });
       });
-    });
+      grid.querySelectorAll("[data-brand-pace]").forEach((sel) => {
+        sel.addEventListener("change", () => {
+          const i = Number(sel.dataset.brandPace);
+          brandConfigs[i].dailyVideosPerDay = Number(sel.value);
+          localStorage.setItem(STORAGE_BRANDS_KEY, JSON.stringify(brandConfigs));
+          renderBrandSwitchboard();
+          toast(`${brandConfigs[i].brandName} set to ${sel.value}/day`);
+        });
+      });
+    }
 
     function renderCustomBriefs() {
       const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
@@ -460,20 +728,21 @@
         return;
       }
       box.style.display = "block";
-      box.innerHTML = `<strong>Queued Custom Briefs (${list.length}):</strong> ` +
-        list.slice(0, 3).map((b) => `[${b.finish} · ${b.item}] "${b.text}"`).join("  ·  ");
+      box.innerHTML = `<strong>Queued (${list.length}):</strong> ` +
+        list.slice(0, 3).map((b) => `${b.item} — "${b.text}"`).join(" &middot; ");
     }
 
     document.getElementById("quickBriefForm").addEventListener("submit", async (e) => {
       e.preventDefault();
+      const brand = document.getElementById("briefBrand").value;
+      const preset = document.getElementById("briefPreset").value;
       const item = document.getElementById("briefItem").value;
-      const finish = document.getElementById("briefFinish").value;
       const text = document.getElementById("briefText").value.trim();
       if (!text) return;
 
       const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
-      list.unshift({ item, finish, text, at: new Date().toISOString() });
-      localStorage.setItem(STORAGE_BRIEFS_KEY, JSON.stringify(list.slice(0, 20)));
+      list.unshift({ brand, preset, item, text, at: new Date().toISOString() });
+      localStorage.setItem(STORAGE_BRIEFS_KEY, JSON.stringify(list.slice(0, 25)));
       document.getElementById("briefText").value = "";
       renderCustomBriefs();
 
@@ -482,46 +751,45 @@
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            formatId: "UNI-VID-1TO1-VIRAL-REMAKE",
-            targetStoreSlug: "floating-wall-pod",
-            customAngle: `${finish} + ${item}: ${text}`
+            formatId: preset === "AUTO-MATCH" ? "UNI-VID-ASMR-UNBOX-60S-SETUP" : preset,
+            targetStoreSlug: brand,
+            customAngle: `[${preset}] ${item}: ${text}`
           })
         });
       } catch {}
-      toast("Queued custom video brief for Auto-Pilot ✓");
+      toast("Video brief queued");
     });
 
     function renderConcepts() {
-      const validIds = new Set(allConcepts.filter((f) => f.targetStoreSlug !== "brick-advent").map((f) => f.id));
-      if (validIds.size > 0) {
-        queuedSet = new Set([...queuedSet].filter((id) => validIds.has(id)));
+      const validPheeloaIds = new Set(allConcepts.filter((f) => f.targetStoreSlug !== "brick-advent").map((f) => f.id));
+      if (validPheeloaIds.size > 0) {
+        queuedSet = new Set([...queuedSet].filter((id) => validPheeloaIds.has(id)));
       }
       document.getElementById("activeCountLabel").textContent = String(queuedSet.size);
+
       const filtered = allConcepts.filter((f) => {
-        if (f.targetStoreSlug === "brick-advent") return false;
         if (activeScope === "universal") return f.formatScope === "universal";
         if (activeScope === "pheeloa") return f.targetStoreSlug === "floating-wall-pod";
-        return true;
+        if (activeScope === "brick") return f.formatScope === "universal" || f.targetStoreSlug === "brick-advent";
+        return f.targetStoreSlug !== "brick-advent";
       });
 
       const grid = document.getElementById("conceptGrid");
       grid.innerHTML = filtered.map((f) => {
         const on = queuedSet.has(f.id);
-        const scopeBadge = f.formatScope === "universal"
-          ? `<span class="tag">Universal Format</span>`
-          : `<span class="tag" style="color:#6ee7b7;border-color:rgba(52,211,153,.4);background:rgba(16,185,129,.14);">Pheeloa Specific</span>`;
+        const scopeLabel = f.formatScope === "universal" ? "Universal" : (f.targetStoreSlug === "brick-advent" ? "Brick Calendar" : "Pheeloa");
         return `
           <div class="concept-card ${on ? "in-queue" : ""}">
             <div style="display:grid;gap:6px;">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-                ${scopeBadge}
-                <span style="font-size:.72rem;color:var(--muted);">${f.mediaType === "video" ? "9:16 Video" : "Static Ad"}</span>
+                <span class="badge ${on ? "badge-purple" : "badge-neutral"}">${scopeLabel}</span>
+                <span style="font-size:12px;color:var(--muted);">${f.mediaType === "video" ? "9:16 Video" : "Static"}</span>
               </div>
-              <strong style="font-size:.92rem;">${f.title}</strong>
-              <div style="font-size:.8rem;color:var(--muted);">${f.hookPattern || f.summary || ""}</div>
+              <strong style="font-size:13.5px;color:var(--ink);">${f.title}</strong>
+              <div style="font-size:12.5px;color:var(--muted);">${f.hookPattern || f.summary || ""}</div>
             </div>
-            <button class="btn ${on ? "btn-green" : ""}" type="button" data-toggle-id="${f.id}">
-              ${on ? "✓ In Auto-Pilot Queue" : "+ Add to Auto-Pilot"}
+            <button class="btn ${on ? "btn-primary" : ""}" type="button" data-toggle-id="${f.id}">
+              ${on ? "In rotation" : "Add to rotation"}
             </button>
           </div>
         `;
@@ -532,10 +800,10 @@
           const id = btn.dataset.toggleId;
           if (queuedSet.has(id)) {
             queuedSet.delete(id);
-            toast("Removed from Auto-Pilot queue");
+            toast("Removed from rotation");
           } else {
             queuedSet.add(id);
-            toast("Added to daily Auto-Pilot queue ✓");
+            toast("Added to daily rotation");
             try {
               await fetch("/api/command-os/formats/clone", {
                 method: "POST",
@@ -561,13 +829,39 @@
     async function boot() {
       applyQcUi();
       renderCustomBriefs();
+
       try {
-        const r = await fetch("/format-library.json?v=142");
-        const j = await r.json();
-        allConcepts = Array.isArray(j) ? j : (j.formats || []);
-      } catch {
-        allConcepts = [];
-      }
+        const [fmtRes, brandRes, auditRes] = await Promise.all([
+          fetch("/format-library.json?v=160"),
+          fetch("/per-brand-autopilot.json?v=160"),
+          fetch("/ai-detection-audit.json?v=160").catch(() => null)
+        ]);
+        const fmtJson = await fmtRes.json();
+        allConcepts = Array.isArray(fmtJson) ? fmtJson : (fmtJson.formats || []);
+
+        const brandJson = await brandRes.json();
+        presetBlueprints = brandJson.presets || [];
+        const savedBrands = JSON.parse(localStorage.getItem(STORAGE_BRANDS_KEY) || "null");
+        brandConfigs = Array.isArray(savedBrands) && savedBrands.length ? savedBrands : (brandJson.brands || []);
+
+        const presetSel = document.getElementById("briefPreset");
+        presetSel.innerHTML = presetBlueprints.map((p) => `<option value="${p.id}">${p.name}</option>`).join("");
+        presetSel.addEventListener("change", renderPresetBlueprint);
+        renderPresetBlueprint();
+        renderBrandSwitchboard();
+
+        if (auditRes && auditRes.ok) {
+          const audit = await auditRes.json();
+          const byFile = Object.fromEntries((audit.items || []).map((it) => [it.file, it]));
+          const s1 = byFile["WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4"];
+          const s2 = byFile["WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4"];
+          const s3 = byFile["WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4"];
+          if (s1) document.getElementById("scoreAd01").textContent = `Passed (${s1.aiProbabilityPct}% AI)`;
+          if (s2) document.getElementById("scoreAd02").textContent = `Passed (${s2.aiProbabilityPct}% AI)`;
+          if (s3) document.getElementById("scoreAd03").textContent = `Passed (${s3.aiProbabilityPct}% AI)`;
+          document.getElementById("auditSummaryPill").textContent = `3 videos ready · avg ${audit.avgAiProbabilityPct}% AI`;
+        }
+      } catch {}
       renderConcepts();
     }
     boot();
