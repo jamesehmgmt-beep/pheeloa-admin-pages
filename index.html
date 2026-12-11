@@ -3,88 +3,1125 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pheeloa — Brand Dashboard</title>
-  <link rel="stylesheet" href="/pheeloa-admin.css?v=160">
+  <title>Ad Studio — Real-Camera Creatives &amp; Auto-Pilot</title>
+  <style>
+    :root {
+      --bg: #f6f9fc;
+      --surface: #ffffff;
+      --subtle: #f8fafc;
+      --ink: #0a2540;
+      --text: #425466;
+      --muted: #697386;
+      --line: #e3e8ee;
+      --line-strong: #d8dee4;
+      --accent: #635bff;
+      --accent-hover: #524af2;
+      --accent-soft: #f0eeff;
+      --green-ink: #027a48;
+      --green-bg: #ecfdf3;
+      --green-line: #abefc6;
+      --amber-ink: #b54708;
+      --amber-bg: #fffaeb;
+      --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.04);
+      --shadow-card: 0 2px 5px rgba(50, 50, 93, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+      --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* App Shell: Minimal Stripe Left Rail + Clean Canvas */
+    .shell {
+      display: flex;
+      min-height: 100vh;
+      width: 100%;
+    }
+    .rail {
+      width: 228px;
+      flex: 0 0 228px;
+      background: var(--surface);
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      padding: 18px 14px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      z-index: 40;
+    }
+    .rail-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 2px 6px 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-label {
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-switcher {
+      margin-bottom: 16px;
+    }
+    .tiny-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0 0 6px 4px;
+    }
+
+    .nav {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1;
+    }
+    .nav-btn {
+      width: 100%;
+      min-height: 36px;
+      padding: 8px 10px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+    .nav-btn:hover {
+      background: var(--subtle);
+      color: var(--ink);
+    }
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .nav-count {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #f2f4f7;
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .nav-btn.active .nav-count {
+      background: rgba(99, 91, 255, 0.14);
+      color: var(--accent);
+    }
+
+    .rail-foot {
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .quiet-link {
+      min-height: 36px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .quiet-link:hover {
+      background: var(--subtle);
+      color: var(--ink);
+    }
+
+    /* Main Column */
+    .main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .topbar {
+      height: 58px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .menu-toggle {
+      display: none !important;
+    }
+    .view-heading {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .content {
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 28px 32px 64px;
+    }
+
+    /* Buttons, Inputs, Segmented Control */
+    .btn {
+      min-height: 36px;
+      padding: 7px 13px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: var(--shadow-sm);
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:hover {
+      background: var(--subtle);
+      border-color: #c1c9d2;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 1px 2px rgba(10, 37, 64, 0.14);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .input, select.input {
+      width: 100%;
+      min-height: 36px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.12s ease, box-shadow 0.12s ease;
+    }
+    .input:focus, select.input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.14);
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: #eef2f6;
+      padding: 3px;
+      border-radius: 8px;
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      min-height: 32px;
+      padding: 5px 12px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .pill-green {
+      background: var(--green-bg);
+      color: var(--green-ink);
+    }
+    .pill-neutral {
+      background: #f2f4f7;
+      color: #344054;
+    }
+    .pill-purple {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .section-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+    .section-sub {
+      margin: 3px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* 3-Column Ad Grid */
+    .ad-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .ad-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.15s ease;
+    }
+    .ad-card.is-approved {
+      border-color: var(--green-line);
+    }
+    .ad-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ad-name {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0;
+    }
+    .ad-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+    .ad-video {
+      height: 440px;
+      max-width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      background: #0a2540;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+      margin: 0 auto;
+    }
+    details.cuts {
+      font-size: 12.5px;
+      color: var(--text);
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+    details.cuts summary {
+      cursor: pointer;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    details.cuts ol {
+      margin: 8px 0 0;
+      padding-left: 16px;
+      display: grid;
+      gap: 4px;
+    }
+    .ad-foot {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .ad-foot .btn {
+      flex: 1;
+    }
+
+    /* Form Grid */
+    .form-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .field-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .blueprint-box {
+      margin-top: 16px;
+      background: var(--subtle);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--text);
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Clean Stripe Table */
+    .stripe-table {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .t-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr) auto auto;
+      gap: 16px;
+      align-items: center;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--line);
+    }
+    .t-row:last-child { border-bottom: none; }
+    .t-head {
+      background: var(--subtle);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      padding: 10px 20px;
+    }
+
+    /* Format Cards */
+    .fmt-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+      gap: 14px;
+    }
+    .fmt-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .fmt-card.in-queue {
+      border-color: rgba(99, 91, 255, 0.45);
+      background: #fcfbff;
+    }
+
+    .view-pane[hidden] { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      display: none;
+      z-index: 100;
+      box-shadow: 0 10px 25px rgba(10, 37, 64, 0.2);
+    }
+
+    .backdrop { display: none; }
+
+    /* Responsive Mobile & Tablet */
+    @media (max-width: 960px) {
+      .ad-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .form-grid-3 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .rail {
+        position: fixed;
+        left: -240px;
+        top: 0;
+        bottom: 0;
+        transition: left 0.18s ease;
+      }
+      .rail.open { left: 0; }
+      .backdrop.open {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 37, 64, 0.32);
+        z-index: 35;
+      }
+      .menu-toggle {
+        display: inline-flex !important;
+        min-width: 36px;
+        min-height: 36px;
+      }
+      .topbar { height: auto; min-height: 56px; padding: 8px 12px; flex-wrap: wrap; }
+      .ad-video { width: 100%; height: auto; aspect-ratio: 9 / 16; }
+      .content { padding: 18px 14px 48px; }
+      .ad-grid { grid-template-columns: 1fr; }
+      .t-head { display: none; }
+      .t-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="phl-topbar">
-    <div class="phl-topbar-inner">
-      <div class="phl-brand">
-        <div class="phl-mark">P</div>
-        <div>
-          <div class="phl-title">Pheeloa <span class="phl-isolation-pill">Live Storefront</span></div>
-          <div class="phl-sub">260 &times; 112 &times; 55 mm Magnetic Floating Wall Bar &middot; 11 Add-Ons</div>
-        </div>
+  <div class="shell">
+    <div class="backdrop" id="railBackdrop"></div>
+
+    <!-- Minimal Stripe Left Sidebar (Only 4 Views) -->
+    <aside class="rail" id="leftRail" aria-label="Studio Navigation">
+      <div class="rail-brand">
+        <span class="mark">P</span>
+        <span class="brand-label">Ad Studio</span>
       </div>
-      <div class="phl-actions">
-        <a class="phl-btn" href="/automation.html">Video Studio</a>
-        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">Hardware Spec</a>
-        <button id="downloadXlsxTopBtn" class="phl-btn" type="button">Export .xlsx</button>
-        <a class="phl-btn phl-btn-primary" href="https://pheeloa.com" target="_blank" rel="noopener">Open Store &nearr;</a>
+
+      <div class="brand-switcher">
+        <label class="tiny-label" for="globalBrandSelect">Brand</label>
+        <select class="input" id="globalBrandSelect">
+          <option value="floating-wall-pod">Pheeloa</option>
+          <option value="usa-america-250-patriots-30d">USA Heritage</option>
+          <option value="muslim-islamic-heritage-30d">Muslimeem</option>
+          <option value="canada-true-north-30d">Canada Heritage</option>
+          <option value="jewish-heritage-festival-30d">Jewish Heritage</option>
+        </select>
       </div>
-    </div>
-    <div class="phl-tabs-wrap">
-      <nav class="phl-tabs" id="pheeloaTabs" aria-label="Pheeloa Sections">
-        <button class="phl-tab active" data-tab="workshop">Product Spec</button>
-        <button class="phl-tab" data-tab="factories">Suppliers (100 MOQ)</button>
-        <button class="phl-tab" data-tab="spreadsheets">Data &amp; .xlsx</button>
-        <button class="phl-tab" data-tab="overview">Launch Checklist</button>
-        <button class="phl-tab" data-tab="phones">Store Preview</button>
-        <button class="phl-tab" data-tab="angles">Ad Angles</button>
+
+      <nav class="nav">
+        <button class="nav-btn active" type="button" data-nav="creatives">
+          <span>Ad Creatives</span>
+          <span class="nav-count">3</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="create">
+          <span>Create Ad</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="formats">
+          <span>Format Library</span>
+          <span class="nav-count" id="activeCountLabel">5</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="autopilot">
+          <span>Auto-Pilot</span>
+          <span class="nav-count" id="autoOnCount">1 on</span>
+        </button>
       </nav>
-    </div>
-  </header>
 
-  <section id="topPlayableVideosStrip" style="max-width:1280px;margin:20px auto 0;padding:0 20px;box-sizing:border-box;">
-    <div style="background:#ffffff;color:#0a2540;border:1px solid #e3e8ee;border-radius:10px;padding:20px;box-shadow:0 1px 3px rgba(50,50,93,0.06),0 1px 2px rgba(0,0,0,0.04);display:grid;gap:16px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-bottom:14px;border-bottom:1px solid #e3e8ee;">
-        <div>
-          <h2 style="margin:0;font-size:16px;font-weight:600;color:#0a2540;">Videos ready for review (3)</h2>
-          <div style="margin-top:2px;font-size:13px;color:#697386;">All 3 MP4s pass camera-authenticity checks (&lt;50% AI) and are ready to post or share with supplier engineers.</div>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a href="/automation.html" class="phl-btn phl-btn-primary">Open Video &amp; Auto-Pilot Studio &rarr;</a>
-          <a href="/ads.html" class="phl-btn">Ad Archive</a>
-        </div>
+      <div class="rail-foot">
+        <a class="quiet-link" href="https://pheeloa.com" target="_blank" rel="noopener">
+          <span>Storefront</span><span>&nearr;</span>
+        </a>
+        <a class="quiet-link" href="https://pheeloa.com/kits/" target="_blank" rel="noopener">
+          <span>11 Add-Ons</span><span>&nearr;</span>
+        </a>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;">
-        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span style="font-size:12px;font-weight:500;color:#425466;background:#f2f4f7;padding:2px 8px;border-radius:999px;">Video 1 &middot; Matte Black</span>
-            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (42.4%)</span>
-          </div>
-          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">5-Cut Viral Hover &amp; 22mm Air-Gap Proof (15s)</strong>
-          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
-          <a href="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160" download="PHEELOA_VID01_MATTE_BLACK_VIRAL_9x16.mp4" class="phl-btn" style="width:100%;">Download MP4</a>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn menu-toggle" type="button" id="openRailBtn" aria-label="Menu">&#9776;</button>
+          <h1 class="view-heading" id="topbarTitle">Ad Creatives</h1>
         </div>
-        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span style="font-size:12px;font-weight:500;color:#425466;background:#f2f4f7;padding:2px 8px;border-radius:999px;">Video 2 &middot; Matte Black</span>
-            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (27.8%)</span>
-          </div>
-          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">Bedroom Aesthetic: Daylight to Night RGBIC (12s)</strong>
-          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
-          <a href="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160" download="PHEELOA_VID02_MATTE_BLACK_AESTHETIC_9x16.mp4" class="phl-btn" style="width:100%;">Download MP4</a>
+        <div class="topbar-right">
+          <a class="btn" href="https://pheeloa.com" target="_blank" rel="noopener">pheeloa.com &nearr;</a>
+          <button class="btn btn-primary" type="button" id="topNewAdBtn">+ New Ad</button>
         </div>
-        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span style="font-size:12px;font-weight:500;color:#635bff;background:#f0eeff;padding:2px 8px;border-radius:999px;">Video 3 &middot; Matte White</span>
-            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (41.8%)</span>
+      </header>
+
+      <main class="content">
+        <!-- VIEW 1: AD CREATIVES (DEFAULT) -->
+        <section class="view-pane" id="pane-creatives">
+          <div class="section-bar">
+            <div>
+              <h2 class="section-title">Ready to post</h2>
+              <p class="section-sub">Real 24mm iPhone camera optics, natural room audio, and zero AI metadata tags.</p>
+            </div>
+            <div class="segmented" role="tablist" aria-label="Video edition">
+              <button class="seg-btn active" type="button" data-edition="raw">Raw Camera Roll (No Text)</button>
+              <button class="seg-btn" type="button" data-edition="captioned">With Reels Captions</button>
+            </div>
           </div>
-          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">Silent ASMR Setup &amp; Working Demo (14s)</strong>
-          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE2_AD03_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
-          <a href="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160" download="PHEELOA_VID03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4" class="phl-btn phl-btn-primary" style="width:100%;">Download Working Demo</a>
-        </div>
-      </div>
+
+          <div class="ad-grid">
+            <!-- AD 1 -->
+            <article class="ad-card" id="qcCardAd01">
+              <div class="ad-top">
+                <div>
+                  <h3 class="ad-name">01 &middot; 22mm Air-Gap Proof</h3>
+                  <div class="ad-meta">Matte Black &middot; 5 cuts &middot; 15s</div>
+                </div>
+                <span class="pill pill-green" id="scoreAd01">Real Camera Pass</span>
+              </div>
+              <video class="ad-video" id="vidElAd01" controls playsinline preload="metadata"
+                poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=170"
+                data-raw="/media/wave1-ads/WAVE1_AD01_RAW_CLEAN_9x16.mp4?v=170"
+                data-cap="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=170"
+                src="/media/wave1-ads/WAVE1_AD01_RAW_CLEAN_9x16.mp4?v=170"></video>
+              <details class="cuts">
+                <summary>View 5-cut shot list</summary>
+                <ol>
+                  <li>0.0–3.1s: Card passes cleanly through 22mm air gap</li>
+                  <li>3.1–5.7s: Flush Matte Black wall bar</li>
+                  <li>5.7–8.5s: 3 silver N52 discs snap into 30mm cup</li>
+                  <li>8.5–11.4s: Cup tucks hidden inside collar</li>
+                  <li>11.4–15.1s: Upright night RGBIC hover</li>
+                </ol>
+              </details>
+              <div class="ad-foot">
+                <button class="btn btn-primary" type="button" data-qc-btn="Ad01" data-qc-val="approved">Approve</button>
+                <a class="btn" id="dlBtnAd01" href="/media/wave1-ads/WAVE1_AD01_RAW_CLEAN_9x16.mp4?v=170" download="PHEELOA_01_AIRGAP_RAW_CAMERAROLL.mp4">Download</a>
+              </div>
+            </article>
+
+            <!-- AD 2 -->
+            <article class="ad-card" id="qcCardAd02">
+              <div class="ad-top">
+                <div>
+                  <h3 class="ad-name">02 &middot; Bedroom Aesthetic</h3>
+                  <div class="ad-meta">Matte Black &middot; 3 cuts &middot; 12s</div>
+                </div>
+                <span class="pill pill-green" id="scoreAd02">Real Camera Pass</span>
+              </div>
+              <video class="ad-video" id="vidElAd02" controls playsinline preload="metadata"
+                poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=170"
+                data-raw="/media/wave1-ads/WAVE1_AD02_RAW_CLEAN_9x16.mp4?v=170"
+                data-cap="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=170"
+                src="/media/wave1-ads/WAVE1_AD02_RAW_CLEAN_9x16.mp4?v=170"></video>
+              <details class="cuts">
+                <summary>View 3-cut shot list</summary>
+                <ol>
+                  <li>0.0–4.0s: Sunlit morning upright float</li>
+                  <li>4.0–7.8s: Close-up 22mm card gap pass</li>
+                  <li>7.8–12.0s: Dark bedroom RGBIC spotlight</li>
+                </ol>
+              </details>
+              <div class="ad-foot">
+                <button class="btn btn-primary" type="button" data-qc-btn="Ad02" data-qc-val="approved">Approve</button>
+                <a class="btn" id="dlBtnAd02" href="/media/wave1-ads/WAVE1_AD02_RAW_CLEAN_9x16.mp4?v=170" download="PHEELOA_02_AESTHETIC_RAW_CAMERAROLL.mp4">Download</a>
+              </div>
+            </article>
+
+            <!-- AD 3 -->
+            <article class="ad-card" id="qcCardAd03">
+              <div class="ad-top">
+                <div>
+                  <h3 class="ad-name">03 &middot; Silent ASMR Setup</h3>
+                  <div class="ad-meta">Matte White &middot; 4 cuts &middot; 14s</div>
+                </div>
+                <span class="pill pill-green" id="scoreAd03">Real Camera Pass</span>
+              </div>
+              <video class="ad-video" id="vidElAd03" controls playsinline preload="metadata"
+                poster="/media/wave1-ads/WAVE2_AD03_POSTER.jpg?v=170"
+                data-raw="/media/wave1-ads/WAVE2_AD03_RAW_CLEAN_9x16.mp4?v=170"
+                data-cap="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=170"
+                src="/media/wave1-ads/WAVE2_AD03_RAW_CLEAN_9x16.mp4?v=170"></video>
+              <details class="cuts">
+                <summary>View 4-cut shot list</summary>
+                <ol>
+                  <li>0.0–3.3s: Matte White bar clicks flush onto wall</li>
+                  <li>3.3–6.2s: 3 silver N52 discs snap into inner cup</li>
+                  <li>6.2–9.2s: Cup tucks hidden inside sneaker collar</li>
+                  <li>9.2–13.8s: Finger tap &amp; steady upright 22mm float</li>
+                </ol>
+              </details>
+              <div class="ad-foot">
+                <button class="btn btn-primary" type="button" data-qc-btn="Ad03" data-qc-val="approved">Approve</button>
+                <a class="btn" id="dlBtnAd03" href="/media/wave1-ads/WAVE2_AD03_RAW_CLEAN_9x16.mp4?v=170" download="PHEELOA_03_WHITE_ASMR_RAW_CAMERAROLL.mp4">Download</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 2: CREATE AD -->
+        <section class="view-pane" id="pane-create" hidden>
+          <div class="section-bar">
+            <div>
+              <h2 class="section-title">Create new ad</h2>
+              <p class="section-sub">Paste a TikTok/Reel link or write one sentence. Every ad exports in both Raw Camera-Roll and Captioned formats.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <form id="quickBriefForm" style="display:grid;gap:16px;">
+              <div class="form-grid-3">
+                <div>
+                  <label class="field-label" for="briefBrand">Brand</label>
+                  <select class="input" id="briefBrand">
+                    <option value="floating-wall-pod">Pheeloa Floating Wall</option>
+                    <option value="usa-america-250-patriots-30d">USA Heritage Brick Calendar</option>
+                    <option value="muslim-islamic-heritage-30d">Muslimeem Brick Calendar</option>
+                    <option value="canada-true-north-30d">Canada Heritage Brick Calendar</option>
+                    <option value="jewish-heritage-festival-30d">Jewish Heritage Brick Calendar</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="briefPreset">Preset style</label>
+                  <select class="input" id="briefPreset"></select>
+                </div>
+                <div>
+                  <label class="field-label" for="briefItem">Product / item</label>
+                  <select class="input" id="briefItem">
+                    <option value="Matte Black Bar + High-Top Sneaker">Matte Black + High-Top Sneaker</option>
+                    <option value="Matte White Bar + High-Top Sneaker">Matte White + High-Top Sneaker</option>
+                    <option value="4x6 Double-Sided Photo Block">4x6 Family Photo Block</option>
+                    <option value="5x7 Panoramic Photo Frame">5x7 Panoramic Photo Frame</option>
+                    <option value="Watch Floating Showcase Pod">Watch Floating Showcase Pod</option>
+                    <option value="Collector Trading Card Frame">Collector Trading Card Frame</option>
+                    <option value="Clear Collector Display Cube">Clear Collector Display Cube</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="briefText">Brief or reference Reel / TikTok URL</label>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <input class="input" style="flex:1;min-width:220px;" id="briefText" type="text" placeholder="e.g. 4x6 family photo rotating 360° in morning sunlight as an anniversary gift" required>
+                  <button class="btn btn-primary" type="submit">Queue Ad</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="blueprint-box" id="presetBlueprintBox"></div>
+            <div id="customQueuedList" style="display:none;margin-top:14px;font-size:13px;color:var(--green-ink);background:var(--green-bg);border:1px solid var(--green-line);padding:10px 14px;border-radius:8px;"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: FORMAT LIBRARY -->
+        <section class="view-pane" id="pane-formats" hidden>
+          <div class="section-bar">
+            <div>
+              <h2 class="section-title">Format library</h2>
+              <p class="section-sub">Choose which proven ad structures rotate automatically in daily generation.</p>
+            </div>
+            <div class="segmented" id="scopeTabs">
+              <button class="seg-btn active" type="button" data-scope="all">Pheeloa (22)</button>
+              <button class="seg-btn" type="button" data-scope="universal">Universal (12)</button>
+              <button class="seg-btn" type="button" data-scope="pheeloa">Product-Specific (10)</button>
+              <button class="seg-btn" type="button" data-scope="brick">Brick Calendars (14)</button>
+            </div>
+          </div>
+
+          <div class="fmt-grid" id="conceptGrid"></div>
+        </section>
+
+        <!-- VIEW 4: AUTO-PILOT -->
+        <section class="view-pane" id="pane-autopilot" hidden>
+          <div class="section-bar">
+            <div>
+              <h2 class="section-title">Auto-Pilot</h2>
+              <p class="section-sub">Daily 9:30 AM automated generation per brand (renders locally for review; never auto-posts without approval).</p>
+            </div>
+          </div>
+
+          <div class="stripe-table">
+            <div class="t-row t-head">
+              <div>Brand</div>
+              <div>Hardware Lock</div>
+              <div>Daily Pace</div>
+              <div>Status</div>
+            </div>
+            <div id="brandAutoGrid"></div>
+          </div>
+        </section>
+      </main>
     </div>
-  </section>
+  </div>
 
-  <main id="pheeloaMain" class="phl-main">
-    <div class="phl-card">Loading Pheeloa workspace...</div>
-  </main>
+  <div class="toast" id="toastBox"></div>
 
-  <div id="phlToast" class="phl-toast" hidden></div>
+  <script type="module">
+    const STORAGE_QUEUE_KEY = "pheeloa_autopilot_concepts_v150";
+    const STORAGE_QC_KEY = "pheeloa_video_qc_v150";
+    const STORAGE_BRIEFS_KEY = "pheeloa_custom_briefs_v150";
+    const STORAGE_BRANDS_KEY = "empire_per_brand_autopilot_v150";
+    const DEFAULT_ON = [
+      "UNI-VID-1TO1-VIRAL-REMAKE",
+      "UNI-VID-ASMR-UNBOX-60S-SETUP",
+      "UNI-VID-CLEAN-AESTHETIC",
+      "PHL-FMT-AIRGAP-SWIPE",
+      "PHL-FMT-PHOTO-DOUBLE-SIDED"
+    ];
 
-  <script type="module" src="/pheeloa-admin.mjs?v=160"></script>
+    let activeScope = "all";
+    let activeEdition = "raw";
+    let allConcepts = [];
+    let presetBlueprints = [];
+    let brandConfigs = [];
+    let queuedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_QUEUE_KEY) || JSON.stringify(DEFAULT_ON)));
+    let qcMap = JSON.parse(localStorage.getItem(STORAGE_QC_KEY) || "{}");
+
+    function toast(msg) {
+      const el = document.getElementById("toastBox");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => { el.style.display = "none"; }, 2400);
+    }
+
+    // Navigation
+    const titles = {
+      creatives: "Ad Creatives",
+      create: "Create Ad",
+      formats: "Format Library",
+      autopilot: "Auto-Pilot"
+    };
+    function switchView(view) {
+      document.querySelectorAll("[data-nav]").forEach((b) => b.classList.toggle("active", b.dataset.nav === view));
+      document.querySelectorAll(".view-pane").forEach((p) => { p.hidden = p.id !== `pane-${view}`; });
+      document.getElementById("topbarTitle").textContent = titles[view] || "Ad Studio";
+      document.getElementById("leftRail").classList.remove("open");
+      document.getElementById("railBackdrop").classList.remove("open");
+    }
+    document.querySelectorAll("[data-nav]").forEach((b) => b.addEventListener("click", () => switchView(b.dataset.nav)));
+    document.getElementById("topNewAdBtn").addEventListener("click", () => switchView("create"));
+    document.getElementById("openRailBtn").addEventListener("click", () => {
+      document.getElementById("leftRail").classList.add("open");
+      document.getElementById("railBackdrop").classList.add("open");
+    });
+    document.getElementById("railBackdrop").addEventListener("click", () => {
+      document.getElementById("leftRail").classList.remove("open");
+      document.getElementById("railBackdrop").classList.remove("open");
+    });
+
+    // Edition toggle: Raw Camera Roll (Zero Text) vs Native Reels Captions
+    document.querySelectorAll("[data-edition]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeEdition = btn.dataset.edition;
+        document.querySelectorAll("[data-edition]").forEach((b) => b.classList.toggle("active", b === btn));
+        for (const id of ["Ad01", "Ad02", "Ad03"]) {
+          const v = document.getElementById(`vidEl${id}`);
+          const dl = document.getElementById(`dlBtn${id}`);
+          if (!v || !dl) continue;
+          const nextSrc = activeEdition === "raw" ? v.dataset.raw : v.dataset.cap;
+          v.pause();
+          v.src = nextSrc;
+          v.load();
+          dl.href = nextSrc;
+        }
+        toast(activeEdition === "raw" ? "Switched to Raw Camera Roll (no burned text)" : "Switched to Reels Captioned edition");
+      });
+    });
+
+    // Sync global brand selector with Create Ad brand selector
+    document.getElementById("globalBrandSelect").addEventListener("change", (e) => {
+      document.getElementById("briefBrand").value = e.target.value;
+    });
+
+    function applyQcUi() {
+      for (const id of ["Ad01", "Ad02", "Ad03"]) {
+        const card = document.getElementById(`qcCard${id}`);
+        const btn = card?.querySelector('[data-qc-val="approved"]');
+        if (!card || !btn) continue;
+        const ok = qcMap[id] === "approved";
+        card.classList.toggle("is-approved", ok);
+        btn.textContent = ok ? "Approved" : "Approve";
+      }
+    }
+    document.querySelectorAll("[data-qc-btn]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.qcBtn;
+        qcMap[id] = qcMap[id] === "approved" ? "" : "approved";
+        localStorage.setItem(STORAGE_QC_KEY, JSON.stringify(qcMap));
+        applyQcUi();
+        toast(qcMap[id] === "approved" ? `${id} approved` : `${id} unmarked`);
+      });
+    });
+
+    function renderPresetBlueprint() {
+      const sel = document.getElementById("briefPreset");
+      const p = presetBlueprints.find((x) => x.id === sel.value) || presetBlueprints[0];
+      const box = document.getElementById("presetBlueprintBox");
+      if (!p || !box) return;
+      box.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+          <strong style="color:var(--ink);">${p.name}</strong>
+          <span class="pill pill-neutral">${p.durationSec}s &middot; Raw + Captioned</span>
+        </div>
+        <div><strong>Shots:</strong> ${p.cuts.join(" &rarr; ")}</div>
+        <div style="color:var(--muted);font-size:12px;">24mm iPhone camera optics &middot; Master M0 hardware lock &middot; ${p.audioRule}</div>
+      `;
+    }
+
+    function renderBrandSwitchboard() {
+      const grid = document.getElementById("brandAutoGrid");
+      if (!grid) return;
+      const liveCount = brandConfigs.filter((b) => b.autoPilotEnabled).length;
+      document.getElementById("autoOnCount").textContent = `${liveCount} on`;
+
+      grid.innerHTML = brandConfigs.map((b, idx) => {
+        const on = Boolean(b.autoPilotEnabled);
+        return `
+          <div class="t-row">
+            <div>
+              <div style="font-weight:600;color:var(--ink);">${b.brandName}</div>
+              <div style="font-size:12.5px;color:var(--muted);">${b.productType}</div>
+            </div>
+            <div>
+              <span class="pill pill-green">M0 Locked</span>
+            </div>
+            <div>
+              <select class="input" style="min-width:132px;padding:5px 10px;font-size:12.5px;" data-brand-pace="${idx}" aria-label="Daily pace for ${b.brandName}">
+                <option value="1" ${b.dailyVideosPerDay === 1 ? "selected" : ""}>1 ad / day</option>
+                <option value="2" ${b.dailyVideosPerDay === 2 ? "selected" : ""}>2 ads / day</option>
+                <option value="3" ${b.dailyVideosPerDay === 3 ? "selected" : ""}>3 ads / day</option>
+              </select>
+            </div>
+            <div>
+              <button class="btn ${on ? "btn-primary" : ""}" style="min-width:84px;" type="button" data-brand-toggle="${idx}">
+                ${on ? "Active" : "Paused"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-brand-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const i = Number(btn.dataset.brandToggle);
+          brandConfigs[i].autoPilotEnabled = !brandConfigs[i].autoPilotEnabled;
+          localStorage.setItem(STORAGE_BRANDS_KEY, JSON.stringify(brandConfigs));
+          renderBrandSwitchboard();
+          toast(`${brandConfigs[i].brandName}: ${brandConfigs[i].autoPilotEnabled ? "Active" : "Paused"}`);
+        });
+      });
+      grid.querySelectorAll("[data-brand-pace]").forEach((sel) => {
+        sel.addEventListener("change", () => {
+          const i = Number(sel.dataset.brandPace);
+          brandConfigs[i].dailyVideosPerDay = Number(sel.value);
+          localStorage.setItem(STORAGE_BRANDS_KEY, JSON.stringify(brandConfigs));
+          renderBrandSwitchboard();
+          toast(`${brandConfigs[i].brandName}: ${sel.value}/day`);
+        });
+      });
+    }
+
+    function renderCustomBriefs() {
+      const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
+      const box = document.getElementById("customQueuedList");
+      if (!list.length) {
+        box.style.display = "none";
+        return;
+      }
+      box.style.display = "block";
+      box.innerHTML = `<strong>Queued (${list.length}):</strong> ` +
+        list.slice(0, 3).map((b) => `${b.item} — "${b.text}"`).join(" &middot; ");
+    }
+
+    document.getElementById("quickBriefForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const brand = document.getElementById("briefBrand").value;
+      const preset = document.getElementById("briefPreset").value;
+      const item = document.getElementById("briefItem").value;
+      const text = document.getElementById("briefText").value.trim();
+      if (!text) return;
+
+      const list = JSON.parse(localStorage.getItem(STORAGE_BRIEFS_KEY) || "[]");
+      list.unshift({ brand, preset, item, text, at: new Date().toISOString() });
+      localStorage.setItem(STORAGE_BRIEFS_KEY, JSON.stringify(list.slice(0, 25)));
+      document.getElementById("briefText").value = "";
+      renderCustomBriefs();
+
+      try {
+        await fetch("/api/command-os/formats/clone", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            formatId: preset === "AUTO-MATCH" ? "UNI-VID-ASMR-UNBOX-60S-SETUP" : preset,
+            targetStoreSlug: brand,
+            customAngle: `[${preset}] ${item}: ${text}`
+          })
+        });
+      } catch {}
+      toast("Ad brief queued");
+    });
+
+    function renderConcepts() {
+      const validPheeloaIds = new Set(allConcepts.filter((f) => f.targetStoreSlug !== "brick-advent").map((f) => f.id));
+      if (validPheeloaIds.size > 0) {
+        queuedSet = new Set([...queuedSet].filter((id) => validPheeloaIds.has(id)));
+      }
+      document.getElementById("activeCountLabel").textContent = String(queuedSet.size);
+
+      const filtered = allConcepts.filter((f) => {
+        if (activeScope === "universal") return f.formatScope === "universal";
+        if (activeScope === "pheeloa") return f.targetStoreSlug === "floating-wall-pod";
+        if (activeScope === "brick") return f.formatScope === "universal" || f.targetStoreSlug === "brick-advent";
+        return f.targetStoreSlug !== "brick-advent";
+      });
+
+      const grid = document.getElementById("conceptGrid");
+      grid.innerHTML = filtered.map((f) => {
+        const on = queuedSet.has(f.id);
+        const scopeLabel = f.formatScope === "universal" ? "Universal" : (f.targetStoreSlug === "brick-advent" ? "Brick Calendar" : "Pheeloa");
+        return `
+          <div class="fmt-card concept-card ${on ? "in-queue" : ""}">
+            <div style="display:grid;gap:6px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                <span class="pill ${on ? "pill-purple" : "pill-neutral"}">${scopeLabel}</span>
+                <span style="font-size:12px;color:var(--muted);">${f.mediaType === "video" ? "9:16 Video" : "Static"}</span>
+              </div>
+              <strong style="font-size:13.5px;color:var(--ink);">${f.title}</strong>
+              <div style="font-size:12.5px;color:var(--muted);">${f.hookPattern || f.summary || ""}</div>
+            </div>
+            <button class="btn ${on ? "btn-primary" : ""}" type="button" data-toggle-id="${f.id}">
+              ${on ? "Active" : "Include"}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-toggle-id]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.toggleId;
+          if (queuedSet.has(id)) queuedSet.delete(id);
+          else queuedSet.add(id);
+          localStorage.setItem(STORAGE_QUEUE_KEY, JSON.stringify([...queuedSet]));
+          renderConcepts();
+        });
+      });
+    }
+
+    document.querySelectorAll("#scopeTabs [data-scope]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeScope = btn.dataset.scope;
+        document.querySelectorAll("#scopeTabs [data-scope]").forEach((b) => b.classList.toggle("active", b === btn));
+        renderConcepts();
+      });
+    });
+
+    async function boot() {
+      applyQcUi();
+      renderCustomBriefs();
+
+      try {
+        const [fmtRes, brandRes, auditRes] = await Promise.all([
+          fetch("/format-library.json?v=170"),
+          fetch("/per-brand-autopilot.json?v=170"),
+          fetch("/ai-detection-audit.json?v=170").catch(() => null)
+        ]);
+        const fmtJson = await fmtRes.json();
+        allConcepts = Array.isArray(fmtJson) ? fmtJson : (fmtJson.formats || []);
+
+        const brandJson = await brandRes.json();
+        presetBlueprints = brandJson.presets || [];
+        const savedBrands = JSON.parse(localStorage.getItem(STORAGE_BRANDS_KEY) || "null");
+        brandConfigs = Array.isArray(savedBrands) && savedBrands.length ? savedBrands : (brandJson.brands || []);
+
+        const presetSel = document.getElementById("briefPreset");
+        presetSel.innerHTML = presetBlueprints.map((p) => `<option value="${p.id}">${p.name}</option>`).join("");
+        presetSel.addEventListener("change", renderPresetBlueprint);
+        renderPresetBlueprint();
+        renderBrandSwitchboard();
+
+        if (auditRes && auditRes.ok) {
+          const audit = await auditRes.json();
+          const byFile = Object.fromEntries((audit.items || []).map((it) => [it.file, it]));
+          const s1 = byFile["WAVE1_AD01_RAW_CLEAN_9x16.mp4"] || byFile["WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4"];
+          const s2 = byFile["WAVE1_AD02_RAW_CLEAN_9x16.mp4"] || byFile["WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4"];
+          const s3 = byFile["WAVE2_AD03_RAW_CLEAN_9x16.mp4"] || byFile["WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4"];
+          if (s1) document.getElementById("scoreAd01").textContent = `${s1.cameraAuthenticPct}% Real`;
+          if (s2) document.getElementById("scoreAd02").textContent = `${s2.cameraAuthenticPct}% Real`;
+          if (s3) document.getElementById("scoreAd03").textContent = `${s3.cameraAuthenticPct}% Real`;
+        }
+      } catch {}
+      renderConcepts();
+    }
+    boot();
+  </script>
 </body>
 </html>

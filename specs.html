@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pheeloa — Brand Dashboard</title>
+  <link rel="stylesheet" href="/pheeloa-admin.css?v=160">
+</head>
+<body>
+  <header class="phl-topbar">
+    <div class="phl-topbar-inner">
+      <div class="phl-brand">
+        <div class="phl-mark">P</div>
+        <div>
+          <div class="phl-title">Pheeloa <span class="phl-isolation-pill">Live Storefront</span></div>
+          <div class="phl-sub">260 &times; 112 &times; 55 mm Magnetic Floating Wall Bar &middot; 11 Add-Ons</div>
+        </div>
+      </div>
+      <div class="phl-actions">
+        <a class="phl-btn" href="/automation.html">Video Studio</a>
+        <a class="phl-btn" href="/teardown.html" target="_blank" rel="noopener">Hardware Spec</a>
+        <button id="downloadXlsxTopBtn" class="phl-btn" type="button">Export .xlsx</button>
+        <a class="phl-btn phl-btn-primary" href="https://pheeloa.com" target="_blank" rel="noopener">Open Store &nearr;</a>
+      </div>
+    </div>
+    <div class="phl-tabs-wrap">
+      <nav class="phl-tabs" id="pheeloaTabs" aria-label="Pheeloa Sections">
+        <button class="phl-tab active" data-tab="workshop">Product Spec</button>
+        <button class="phl-tab" data-tab="factories">Suppliers (100 MOQ)</button>
+        <button class="phl-tab" data-tab="spreadsheets">Data &amp; .xlsx</button>
+        <button class="phl-tab" data-tab="overview">Launch Checklist</button>
+        <button class="phl-tab" data-tab="phones">Store Preview</button>
+        <button class="phl-tab" data-tab="angles">Ad Angles</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="topPlayableVideosStrip" style="max-width:1280px;margin:20px auto 0;padding:0 20px;box-sizing:border-box;">
+    <div style="background:#ffffff;color:#0a2540;border:1px solid #e3e8ee;border-radius:10px;padding:20px;box-shadow:0 1px 3px rgba(50,50,93,0.06),0 1px 2px rgba(0,0,0,0.04);display:grid;gap:16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-bottom:14px;border-bottom:1px solid #e3e8ee;">
+        <div>
+          <h2 style="margin:0;font-size:16px;font-weight:600;color:#0a2540;">Videos ready for review (3)</h2>
+          <div style="margin-top:2px;font-size:13px;color:#697386;">All 3 MP4s pass camera-authenticity checks (&lt;50% AI) and are ready to post or share with supplier engineers.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/automation.html" class="phl-btn phl-btn-primary">Open Video &amp; Auto-Pilot Studio &rarr;</a>
+          <a href="/ads.html" class="phl-btn">Ad Archive</a>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;">
+        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:12px;font-weight:500;color:#425466;background:#f2f4f7;padding:2px 8px;border-radius:999px;">Video 1 &middot; Matte Black</span>
+            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (42.4%)</span>
+          </div>
+          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">5-Cut Viral Hover &amp; 22mm Air-Gap Proof (15s)</strong>
+          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD01_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
+          <a href="/media/wave1-ads/WAVE1_AD01_HIGHTOP_VIRAL_REEL_REMAKE_9x16.mp4?v=160" download="PHEELOA_VID01_MATTE_BLACK_VIRAL_9x16.mp4" class="phl-btn" style="width:100%;">Download MP4</a>
+        </div>
+        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:12px;font-weight:500;color:#425466;background:#f2f4f7;padding:2px 8px;border-radius:999px;">Video 2 &middot; Matte Black</span>
+            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (27.8%)</span>
+          </div>
+          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">Bedroom Aesthetic: Daylight to Night RGBIC (12s)</strong>
+          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE1_AD02_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
+          <a href="/media/wave1-ads/WAVE1_AD02_HIGHTOP_REGULAR_AESTHETIC_9x16.mp4?v=160" download="PHEELOA_VID02_MATTE_BLACK_AESTHETIC_9x16.mp4" class="phl-btn" style="width:100%;">Download MP4</a>
+        </div>
+        <div style="background:#ffffff;border:1px solid #e3e8ee;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:12px;font-weight:500;color:#635bff;background:#f0eeff;padding:2px 8px;border-radius:999px;">Video 3 &middot; Matte White</span>
+            <span style="font-size:12px;font-weight:500;color:#027a48;background:#ecfdf3;padding:2px 8px;border-radius:999px;">Passed (41.8%)</span>
+          </div>
+          <strong style="font-size:13.5px;font-weight:600;color:#0a2540;">Silent ASMR Setup &amp; Working Demo (14s)</strong>
+          <video controls playsinline preload="metadata" poster="/media/wave1-ads/WAVE2_AD03_POSTER.jpg?v=160" src="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160" style="width:100%;max-width:225px;aspect-ratio:9/16;object-fit:contain;background:#0a2540;border-radius:8px;margin:0 auto;display:block;"></video>
+          <a href="/media/wave1-ads/WAVE2_AD03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4?v=160" download="PHEELOA_VID03_MATTE_WHITE_ASMR_WORKING_DEMO_9x16.mp4" class="phl-btn phl-btn-primary" style="width:100%;">Download Working Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="pheeloaMain" class="phl-main">
+    <div class="phl-card">Loading Pheeloa workspace...</div>
+  </main>
+
+  <div id="phlToast" class="phl-toast" hidden></div>
+
+  <script type="module" src="/pheeloa-admin.mjs?v=160"></script>
+</body>
+</html>
