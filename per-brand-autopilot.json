@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T01:32:00.000Z",
+  "updatedAt": "2026-12-12T15:18:31.247Z",
   "globalRules": {
-    "maxAiProbabilityPct": 50.0,
+    "maxAiProbabilityPct": 50,
     "requireFinalDesignLockedBeforeSpend": true,
     "defaultPublishMode": "review_before_posting",
     "dailyRunTimeLocal": "09:30 America/Toronto",
@@ -118,7 +118,7 @@
       "dailyVideosPerDay": 2,
       "defaultPresetId": "UNI-VID-ASMR-UNBOX-60S-SETUP",
       "publishMode": "review_before_posting",
-      "readyVideosCount": 3
+      "readyVideosCount": 5
     },
     {
       "storeSlug": "usa-america-250-patriots-30d",

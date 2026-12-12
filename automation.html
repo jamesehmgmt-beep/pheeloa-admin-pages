@@ -585,7 +585,7 @@
       <nav class="nav">
         <button class="nav-btn active" type="button" data-nav="creatives">
           <span>Ad Creatives</span>
-          <span class="nav-count">3</span>
+          <span class="nav-count">5</span>
         </button>
         <button class="nav-btn" type="button" data-nav="create">
           <span>Create Ad</span>
@@ -722,6 +722,64 @@
               <div class="ad-foot">
                 <button class="btn btn-primary" type="button" data-qc-btn="Ad03" data-qc-val="approved">Approve</button>
                 <a class="btn" id="dlBtnAd03" href="/media/wave1-ads/WAVE2_AD03_RAW_CLEAN_9x16.mp4?v=170" download="PHEELOA_03_WHITE_ASMR_RAW_CAMERAROLL.mp4">Download</a>
+              </div>
+            </article>
+
+            <!-- AD 4 -->
+            <article class="ad-card" id="qcCardAd04">
+              <div class="ad-top">
+                <div>
+                  <h3 class="ad-name">04 &middot; Double-Sided 4&times;6 Photo Gift</h3>
+                  <div class="ad-meta">Matte Black &middot; 4 cuts &middot; 14s</div>
+                </div>
+                <span class="pill pill-green" id="scoreAd04">Real Camera Pass</span>
+              </div>
+              <video class="ad-video" id="vidElAd04" controls playsinline preload="metadata"
+                poster="/media/wave1-ads/WAVE3_AD04_POSTER.jpg?v=180"
+                data-raw="/media/wave1-ads/WAVE3_AD04_RAW_CLEAN_9x16.mp4?v=180"
+                data-cap="/media/wave1-ads/WAVE3_AD04_PHOTO_DOUBLE_SIDED_GIFT_9x16.mp4?v=180"
+                src="/media/wave1-ads/WAVE3_AD04_RAW_CLEAN_9x16.mp4?v=180"></video>
+              <details class="cuts">
+                <summary>View 4-cut shot list</summary>
+                <ol>
+                  <li>0.0–3.3s: Slide 2 back-to-back 4&times;6 photos into crystal block</li>
+                  <li>3.3–6.7s: Catch 22mm mid-air magnetic lock &amp; release hands</li>
+                  <li>6.7–10.2s: Thin card glides cleanly across 22mm empty air gap</li>
+                  <li>10.2–13.8s: Warm 3000K night turn reveals Side-B dog portrait</li>
+                </ol>
+              </details>
+              <div class="ad-foot">
+                <button class="btn btn-primary" type="button" data-qc-btn="Ad04" data-qc-val="approved">Approve</button>
+                <a class="btn" id="dlBtnAd04" href="/media/wave1-ads/WAVE3_AD04_RAW_CLEAN_9x16.mp4?v=180" download="PHEELOA_04_PHOTO_GIFT_RAW_CAMERAROLL.mp4">Download</a>
+              </div>
+            </article>
+
+            <!-- AD 5 -->
+            <article class="ad-card" id="qcCardAd05">
+              <div class="ad-top">
+                <div>
+                  <h3 class="ad-name">05 &middot; 1-Sec 3-Item Quick-Swap</h3>
+                  <div class="ad-meta">Matte Black &middot; 4 cuts &middot; 13s</div>
+                </div>
+                <span class="pill pill-green" id="scoreAd05">Real Camera Pass</span>
+              </div>
+              <video class="ad-video" id="vidElAd05" controls playsinline preload="metadata"
+                poster="/media/wave1-ads/WAVE3_AD05_POSTER.jpg?v=180"
+                data-raw="/media/wave1-ads/WAVE3_AD05_RAW_CLEAN_9x16.mp4?v=180"
+                data-cap="/media/wave1-ads/WAVE3_AD05_QUICK_SWAP_3ITEM_ROTATION_9x16.mp4?v=180"
+                src="/media/wave1-ads/WAVE3_AD05_RAW_CLEAN_9x16.mp4?v=180"></video>
+              <details class="cuts">
+                <summary>View 4-cut shot list</summary>
+                <ol>
+                  <li>0.0–3.2s: Pull floating high-top sneaker off 22mm field in 1s</li>
+                  <li>3.2–6.5s: Snap Watch Showcase Pod into exact same 22mm hover</li>
+                  <li>6.5–9.9s: Quick-swap Clear Collector Display Cube into 22mm spot</li>
+                  <li>9.9–13.3s: 3-Cup Pro Rotation Pack N52 weight-ladder on peach mat</li>
+                </ol>
+              </details>
+              <div class="ad-foot">
+                <button class="btn btn-primary" type="button" data-qc-btn="Ad05" data-qc-val="approved">Approve</button>
+                <a class="btn" id="dlBtnAd05" href="/media/wave1-ads/WAVE3_AD05_RAW_CLEAN_9x16.mp4?v=180" download="PHEELOA_05_QUICKSWAP_RAW_CAMERAROLL.mp4">Download</a>
               </div>
             </article>
           </div>
@@ -883,7 +941,7 @@
       btn.addEventListener("click", () => {
         activeEdition = btn.dataset.edition;
         document.querySelectorAll("[data-edition]").forEach((b) => b.classList.toggle("active", b === btn));
-        for (const id of ["Ad01", "Ad02", "Ad03"]) {
+        for (const id of ["Ad01", "Ad02", "Ad03", "Ad04", "Ad05"]) {
           const v = document.getElementById(`vidEl${id}`);
           const dl = document.getElementById(`dlBtn${id}`);
           if (!v || !dl) continue;
@@ -903,7 +961,7 @@
     });
 
     function applyQcUi() {
-      for (const id of ["Ad01", "Ad02", "Ad03"]) {
+      for (const id of ["Ad01", "Ad02", "Ad03", "Ad04", "Ad05"]) {
         const card = document.getElementById(`qcCard${id}`);
         const btn = card?.querySelector('[data-qc-val="approved"]');
         if (!card || !btn) continue;
@@ -1117,6 +1175,10 @@
           if (s1) document.getElementById("scoreAd01").textContent = `${s1.cameraAuthenticPct}% Real`;
           if (s2) document.getElementById("scoreAd02").textContent = `${s2.cameraAuthenticPct}% Real`;
           if (s3) document.getElementById("scoreAd03").textContent = `${s3.cameraAuthenticPct}% Real`;
+          const s4 = byFile["WAVE3_AD04_RAW_CLEAN_9x16.mp4"] || byFile["WAVE3_AD04_PHOTO_DOUBLE_SIDED_GIFT_9x16.mp4"];
+          const s5 = byFile["WAVE3_AD05_RAW_CLEAN_9x16.mp4"] || byFile["WAVE3_AD05_QUICK_SWAP_3ITEM_ROTATION_9x16.mp4"];
+          if (s4 && document.getElementById("scoreAd04")) document.getElementById("scoreAd04").textContent = `${s4.cameraAuthenticPct}% Real`;
+          if (s5 && document.getElementById("scoreAd05")) document.getElementById("scoreAd05").textContent = `${s5.cameraAuthenticPct}% Real`;
         }
       } catch {}
       renderConcepts();
